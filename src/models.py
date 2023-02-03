@@ -1,0 +1,18 @@
+from enum import Enum
+# SVM
+from sklearn import svm
+# kNN
+from sklearn.neighbors import KNeighborsClassifier
+
+
+MODELS = Enum('kNN', 'DecisionTree_CART', 'SVM_rbf', 'SVM_poly', 'SVM_sigmoid', 'CNN', 'RNN', 'MLP' )
+
+class IntelligentModel:
+    _model = None
+
+
+    def __init__(self, model: MODELS):
+        self._model = model
+
+    def train(self, input, target):
+        pass
