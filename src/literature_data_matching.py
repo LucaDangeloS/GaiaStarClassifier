@@ -25,8 +25,8 @@ def get_hdf_file_keys(dir, filename):
     hdf = pd.HDFStore(f'{dir}{filename}')
     return (hdf, hdf.keys())
 
-lit_data, keys = get_hdf_file_keys(LITERATURE_DIR, f'{LIT_FILE}.h5')
-lit_data = lit_data.get(keys[1])
+# lit_data, keys = get_hdf_file_keys(LITERATURE_DIR, f'{LIT_FILE}.h5')
+# lit_data = lit_data.get(keys[1])
 
 
 def cross_match_w_filename(data: DataFrame, rvs_dir: str, rvs_file: str):
@@ -43,46 +43,45 @@ def cross_match(data: DataFrame, rvs: DataFrame):
 # Data cross-match with RVS
 OUTPUT_FILE = f'{MATCHED_DIR}/data_cross_match_rvs_V2.csv'
 
-# Post matching data process such as writing to output file and printing stats
-def cross_match_post(rvs_dir: str, rvs_file: str, n_iter: int):
+# Sequential
+def cross_match_seq(literature, rvs_dir: str, rvs_file: str, include_header: bool = False):
     try:
-        matched = cross_match_w_filename(lit_data_copy, rvs_dir, rvs_file)
-        with lock:
-            lit_data_copy = lit_data_copy[~lit_data_copy['source_id'].isin(matched['source_id'])]
+        matched = cross_match_w_filename(literature, rvs_dir, rvs_file)
 
-        print(f'Matched {len(matched)} rows, {len(lit_data_copy)} rows left.', flush=True)
-        if len(lit_data_copy) == 0:
-            return lit_data_copy
-        
-        # Write the matched data to a file
-        if n_iter > 0:
-            matched.to_csv(f'{OUTPUT_FILE}', mode='a', index=False, header=False)    
-        else:
-            matched.to_csv(f'{OUTPUT_FILE}', index=False, header=True)
-        return lit_data_copy
-    
+        matched.to_csv(f'{OUTPUT_FILE}', mode='a+', index=False, header=include_header)    
+
+        return literature[~literature['source_id'].isin(matched['source_id'])], len(matched)
+
     except Exception as e:
         print(f'\nError: {e}', file=sys.stderr, flush=True)
-        return lit_data_copy
-###########################
-
-def set_global(args):
-    global lit_data_copy
-    lit_data_copy = args
+        return literature, 0
 
 def main():
-    lit_data_copy = lit_data.copy()
-
-    with tqdm(total=len(os.listdir(RVS_DIR)), desc='Cross-matching RVS and literature data') as pbar:
-        with concurrent.futures.ProcessPoolExecutor(max_workers=10, initializer=set_global, initargs=(lit_data_copy,)) as executor:
-            futures = [
-                executor.submit(cross_match_post, RVS_DIR, rvs_file, n_iter)
-                for (rvs_file, n_iter) in zip(os.listdir(RVS_DIR), range(len(os.listdir(RVS_DIR))))
-            ]
-            for _ in concurrent.futures.as_completed(futures):
-                result = _.result()
-                with lock:
-                    pbar.set_postfix_str(f'Left: {len(result)} rows')
-                pbar.update(1)
+    lit_data, keys = get_hdf_file_keys(LITERATURE_DIR, f'{LIT_FILE}.h5')
+    lit_data = lit_data.get(keys[1])
+    # lit_data_copy = lit_data.copy(deep=True)
+    n_files = len(os.listdir(RVS_DIR))
+    
+    data_fields = {
+        'source_id': 'source_id',
+        'ra': 'ra',
+        'dec': 'dec',
+        'parallax': 'parallax',
+        'e_parallax': 'e_parallax',
+        'teff': 'teff',
+        'e_teff': 'e_teff',
+        'logg': 'logg',
+        'e_logg': 'e_logg',
+        'fe_h': 'fe_h',
+        'e_fe_h': 'e_fe_h',
+        'alpha_fe': 'alpha_fe',
+        'e_alpha_fe': 'e_alpha_fe',
+    }
+    lit_data.drop(columns=[col for col in lit_data.columns if col not in data_fields.values()], inplace=True)
+    lit_data.drop_duplicates(inplace=True, keep=False)
+    
+    for i, rvs_file in enumerate(os.listdir(RVS_DIR)):
+        lit_data, matched = cross_match_seq(lit_data, RVS_DIR, rvs_file, i == 0)
+        print(f'{matched} rows appended. {i+1}/{n_files}', flush=True)
 
 main()
