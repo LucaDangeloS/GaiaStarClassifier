@@ -16,9 +16,12 @@ LIT_FILE = 'All_surveys_selection_202011_APOGEEDR17'
 
 lock = threading.Lock()
 
+
 # Read data from csv
 def load_data(dir, filename):
-    return pd.read_csv(f'{dir}{filename}', comment='#', )
+    data = pd.read_csv(f'{dir}{filename}', comment='#', )
+    data['source_id'] = data['source_id'].apply(lambda x: x if pd.isnull(x) else str(int(x)))
+    return data
 
 # Read data from hdf5
 def get_hdf_file_keys(dir, filename):
@@ -59,7 +62,9 @@ def cross_match_seq(literature, rvs_dir: str, rvs_file: str, include_header: boo
 def main():
     lit_data, keys = get_hdf_file_keys(LITERATURE_DIR, f'{LIT_FILE}.h5')
     lit_data = lit_data.get(keys[1])
-    # lit_data_copy = lit_data.copy(deep=True)
+
+    lit_data['source_id'] = lit_data['source_id'].apply(lambda x: x if pd.isnull(x) else str(int(x)))
+
     n_files = len(os.listdir(RVS_DIR))
     
     data_fields = {
@@ -77,8 +82,10 @@ def main():
         'alpha_fe': 'alpha_fe',
         'e_alpha_fe': 'e_alpha_fe',
     }
+    print(lit_data['source_id'].dtype)
+    # lit_data['source_id'] = lit_data['source_id'].astype('str')
     lit_data.drop(columns=[col for col in lit_data.columns if col not in data_fields.values()], inplace=True)
-    lit_data.drop_duplicates(inplace=True, keep=False)
+    lit_data.drop_duplicates(inplace=True, subset=['source_id'], keep=False)
     
     for i, rvs_file in enumerate(os.listdir(RVS_DIR)):
         lit_data, matched = cross_match_seq(lit_data, RVS_DIR, rvs_file, i == 0)
