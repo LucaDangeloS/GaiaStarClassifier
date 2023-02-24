@@ -45,7 +45,7 @@ def cross_match(data: DataFrame, rvs: DataFrame):
     return pd.merge(data, rvs, sort=True, on=common, how='inner', suffixes=('_lit', '_rvs'))
 
 # Data cross-match with RVS
-OUTPUT_FILE = f'{MATCHED_DIR}/data_cross_match_rvs_V2.csv'
+OUTPUT_FILE = f'{MATCHED_DIR}/data_cross_match_rvs_V3.csv'
 
 # Sequential
 def cross_match_seq(literature, rvs_dir: str, rvs_file: str, include_header: bool = False):
