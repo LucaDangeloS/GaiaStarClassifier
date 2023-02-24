@@ -20,7 +20,11 @@ lock = threading.Lock()
 
 # Read data from csv
 def load_data(dir, filename):
-    data = pd.read_csv(f'{dir}{filename}', comment='#', quoting=csv.QUOTE_NONE)
+    try:
+        data = pd.read_csv(f'{dir}{filename}', comment='#', on_bad_lines='skip')
+    except Exception as e:
+        data = pd.read_csv(f'{dir}{filename}', comment='#', engine='python', on_bad_lines='skip')
+
     data['source_id'] = data['source_id'].apply(lambda x: x if pd.isnull(x) else str(int(x)))
     return data
 
@@ -52,7 +56,7 @@ def cross_match_seq(literature, rvs_dir: str, rvs_file: str, include_header: boo
     try:
         matched = cross_match_w_filename(literature, rvs_dir, rvs_file)
 
-        matched.to_csv(f'{OUTPUT_FILE}', mode='a+', index=False, header=include_header)    
+        matched.to_csv(f'{OUTPUT_FILE}', mode='a', index=False, header=include_header)    
 
         return literature[~literature['source_id'].isin(matched['source_id'])], len(matched)
 
@@ -84,10 +88,9 @@ def main():
         'e_alpha_fe': 'e_alpha_fe',
     }
 
-    # lit_data['source_id'] = lit_data['source_id'].astype('str')
     lit_data.drop(columns=[col for col in lit_data.columns if col not in data_fields.values()], inplace=True)
     lit_data.drop_duplicates(inplace=True, subset=['source_id'], keep=False)
-    
+
     for i, rvs_file in enumerate(os.listdir(RVS_DIR)):
         lit_data, matched = cross_match_seq(lit_data, RVS_DIR, rvs_file, i == 0)
         print(f'{matched} rows appended. {i+1}/{n_files}', flush=True)
