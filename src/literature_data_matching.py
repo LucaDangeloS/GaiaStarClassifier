@@ -1,4 +1,5 @@
 #!/usr/bin/python3
+import csv
 import threading
 import pandas as pd
 import sys
@@ -19,7 +20,7 @@ lock = threading.Lock()
 
 # Read data from csv
 def load_data(dir, filename):
-    data = pd.read_csv(f'{dir}{filename}', comment='#', )
+    data = pd.read_csv(f'{dir}{filename}', comment='#', quoting=csv.QUOTE_NONE)
     data['source_id'] = data['source_id'].apply(lambda x: x if pd.isnull(x) else str(int(x)))
     return data
 
@@ -82,7 +83,7 @@ def main():
         'alpha_fe': 'alpha_fe',
         'e_alpha_fe': 'e_alpha_fe',
     }
-    print(lit_data['source_id'].dtype)
+
     # lit_data['source_id'] = lit_data['source_id'].astype('str')
     lit_data.drop(columns=[col for col in lit_data.columns if col not in data_fields.values()], inplace=True)
     lit_data.drop_duplicates(inplace=True, subset=['source_id'], keep=False)
