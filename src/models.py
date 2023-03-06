@@ -14,7 +14,7 @@ from sklearn.neighbors import KNeighborsClassifier
 
 MODELS = Enum('kNN', 'DecisionTree_CART', 'SVM_rbf', 'SVM_poly', 'SVM_sigmoid', 'CNN', 'RNN', 'MLP' )
 
-class IntelligentModel:
+class Model:
     _model = None
 
 

@@ -1,65 +1,44 @@
-'''
- NAME:                simple_plot_9_python
- 
- DESCRIPTION:         Displays a Hertzsprung-Russell diagram.
-
- EXECUTION COMMAND:
-                      > python simple_plot_9_python
-
- INPUTS:              Six theoretical models M???Z14V0.dat.txt
-                      from http://obswww.unige.ch/Recherche/evol/
-
- OUTPUTS:             PDF file: python_plot.pdf
-
- NOTES:               change the input data. 
-                      change the output PDF name.
-
- AUTHOR:              Leonardo UBEDA
-                      Space Telescope Science Institute, USA 
- 
- REVISION HISTORY:
-                      Written by Leonardo UBEDA, Jan 2012. 
-
-'''
-
-# ------------------------ python code begins here
-
-# TODO: DIagrama de Kiel; Logg vs Teff
-
 #!/usr/bin/env python
 
-# name the output file 
-pdfname = 'python_plot.pdf'
-
-
-# import packages
 from numpy import *
 from pylab import *
 import matplotlib.pyplot as plt
 from matplotlib import *
+import pandas as pd
 
-# read input files: luminosity and effective temperature
-lum060, teff060 = loadtxt('M060Z14V0.dat.txt', usecols=(3, 4), unpack=True, skiprows=2)
+DATASET_DIR = '/mnt/2AB22067B2203A29/dataset/'
+MATCHED_DIR = f'{DATASET_DIR}matched/'
+MATCH_FILE = 'data_cross_match_rvs_V3.csv'
+
+OUTPUT_FILE = 'plot.pdf'
+# load data
+data = pd.read_csv(f'{MATCHED_DIR}/{MATCH_FILE}', comment='#', on_bad_lines='skip')
+
+teff, logg = data['teff'], data['logg']
+feh = data['fe_h']
+cm = plt.cm.get_cmap('jet')
 
 # create plot
-fig = plt.figure(figsize = (7,9), dpi = 120)
-plot = plt.plot(teff060, lum060, 'b-')
+fig = plt.figure(figsize = (16,9), dpi = 120)
 
-xlabel(r'$\log(T_{eff} [K])$')
-ylabel(r'$\log(L/L_{\odot})$')
-ylim([-0.5, 6.3])
-xlim([5.0, 3.4])
+# color list in function of feh
+c = np.interp(feh, (feh.min(), feh.max()), (-2.5, 1))
+
+plot = plt.scatter(teff, logg, c=c, vmin=-2.5, vmax=1, s=1, cmap=cm)
+
+# annotations
+xlabel(r'$T_{eff} [K]$')
+ylabel(r'$\log(g [cm/s^2])$')
+plt.colorbar(plot, label=r'$[Fe/H]$')
+xlim(8500, 3000)
+ylim(5, 0)
 
 # make some annotations
-txt = plt.text(4.35, 2.5, r'$5 M_{\odot}$', color ='blue')
-txt = plt.text(4.65, 4.4, r'$20 M_{\odot}$', color ='blue')
+
+# show plot
+plt.show()
 
 # close and save file 
-savefig(pdfname) 
+# savefig(OUTPUT_FILE)
 clf()
-
- 
-
-
-# ------------------------ python code ends here
 
