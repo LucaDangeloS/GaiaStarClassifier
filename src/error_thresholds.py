@@ -11,7 +11,7 @@ LOGG_ERR = 0.2
 
 # Feh
 # Hasta 0.15
-FEH_ER = 0.15
+FEH_ERR = 0.15
 
 # Gmag
 # Hasta 16.2

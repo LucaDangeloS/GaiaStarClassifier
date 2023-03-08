@@ -5,6 +5,7 @@ from pylab import *
 import matplotlib.pyplot as plt
 from matplotlib import *
 import pandas as pd
+from error_thresholds import FEH_ERR, LOGG_ERR, TEFF_ERR, GMAG_ERR
 
 DATASET_DIR = '/mnt/2AB22067B2203A29/dataset/'
 MATCHED_DIR = f'{DATASET_DIR}matched/'
