@@ -12,7 +12,7 @@ from sklearn.neighbors import KNeighborsClassifier
 # Abundance of alpha-elements (alpha/Fe)
 
 
-MODELS = Enum('kNN', 'DecisionTree_CART', 'SVM_rbf', 'SVM_poly', 'SVM_sigmoid', 'CNN', 'RNN', 'MLP' )
+MODELS = Enum('kNN', 'DecisionTree_CART', 'SVM_rbf', 'SVM_poly', 'SVM_sigmoid', 'CNN', 'RNN' )
 
 class Model:
     _model = None
