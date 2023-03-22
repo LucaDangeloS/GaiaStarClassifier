@@ -22,6 +22,9 @@ cm = plt.cm.get_cmap('jet')
 # create plot
 fig = plt.figure(figsize = (16,9), dpi = 120)
 
+# filter by max error thresholds
+data = data[(data['e_teff'] < TEFF_ERR) & (data['e_logg'] < LOGG_ERR) & (data['e_fe_h'] < FEH_ERR)]
+
 # color list in function of feh
 c = np.interp(feh, (feh.min(), feh.max()), (-2.5, 1))
 
