@@ -4,7 +4,6 @@ from sklearn import svm
 # kNN
 from sklearn.neighbors import KNeighborsClassifier
 
-# User distance as a parameter?
 # Parameters to get are:
 # Effective Temperature (teff)
 # Logarithm of the stellar surface gravity (logg)
