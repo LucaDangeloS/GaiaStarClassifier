@@ -20,13 +20,13 @@ def build_model(hp):
     )
     model.add(
         MaxPooling1D(
-            pool_size=hp.Int("pool_size_1", min_value=8, max_value=32, step=2),
+            pool_size=hp.Int("pool_size_1", min_value=2, max_value=12, step=2),
         )
     )
     model.add(
         Conv1D(
             hp.Int("filters_2", min_value=4, max_value=32, step=2), 
-            hp.Int("kernel_size_1", min_value=3, max_value=8, step=1), 
+            hp.Int("kernel_size_1", min_value=1, max_value=8, step=1), 
             padding="same", 
             activation="relu"
         )
@@ -44,7 +44,7 @@ def build_model(hp):
     Dense(
         # Tune number of units.
         # units=hp.Int("units_1", min_value=1024, max_value=2048, step=64),
-        units=hp.Int("units_2", min_value=2, max_value=16, step=1),
+        units=hp.Int("units_2", min_value=1, max_value=16, step=1),
         # Tune the activation function to use.
         activation="relu",
     )
