@@ -83,7 +83,7 @@ def build_model(hp):
 
 def train(training_x, val_x, training_y, val_y, random_state=None):
     # Hyperband ?
-    cv = KFold(n_splits=10, shuffle=True, random_state=random_state)
+    cv = KFold(n_splits=10, random_state=random_state, shuffle=True)
     early_stopping_cb = tf.keras.callbacks.EarlyStopping(monitor='val_loss', min_delta=0.001, patience=3, restore_best_weights=True, start_from_epoch=5, verbose=1)
 
     outer_cv = OuterCV(
@@ -96,7 +96,6 @@ def train(training_x, val_x, training_y, val_y, random_state=None):
         overwrite=True,
         directory="deep_learning",
         project_name="config_4",
-        multiprocess=True,
     )
     tuner = keras_tuner.GridSearch(
         hypermodel=build_model,
