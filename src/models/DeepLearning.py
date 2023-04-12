@@ -14,7 +14,7 @@ def build_model(hp):
     model.add(InputLayer(input_shape=(2401, 1)))
     model.add(
         Dense(
-            hp.Int("filters_1", min_value=32, max_value=100, step=2),
+            hp.Int("filters_1", min_value=16, max_value=100, step=2),
             activation="relu"
         ),
     )
@@ -25,7 +25,7 @@ def build_model(hp):
     )
     model.add(
         Conv1D(
-            hp.Int("filters_2", min_value=4, max_value=32, step=2), 
+            hp.Int("filters_2", min_value=4, max_value=64, step=2), 
             hp.Int("kernel_size_1", min_value=1, max_value=8, step=1), 
             padding="same", 
             activation="relu"
@@ -34,11 +34,6 @@ def build_model(hp):
     model.add(
         MaxPooling1D(
             pool_size=15,
-        )
-    )
-    model.add(
-        Reshape(
-            (500, 4)
         )
     )
     Dense(
@@ -51,13 +46,12 @@ def build_model(hp):
 
     model.add(
         MaxPooling1D(
-            pool_size=500,
+            pool_size=80,
         )
     )
-    # Tune whether to use dropout.
 
     # Define the optimizer learning rate as a hyperparameter.
-    learning_rate = hp.Float("lr", min_value=1e-4, max_value=10, sampling="log")
+    learning_rate = hp.Float("lr", min_value=1e-5, max_value=1, sampling="log")
     model.compile(
         optimizer=keras.optimizers.Adam(learning_rate=learning_rate),
         loss="mse",
@@ -69,6 +63,7 @@ def build_model(hp):
 
 
 def train(training_x, val_x, training_y, val_y):
+    # Hyperband
     cv = KFold(n_splits=10, shuffle=True)
     early_stopping_cb = tf.keras.callbacks.EarlyStopping(monitor='mae', min_delta=0.001, patience=3, restore_best_weights=True, start_from_epoch=5, verbose=1)
 
