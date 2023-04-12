@@ -36,12 +36,15 @@ def build_model(hp):
             pool_size=15,
         )
     )
-    Dense(
-        # Tune number of units.
-        # units=hp.Int("units_1", min_value=1024, max_value=2048, step=64),
-        units=hp.Int("units_2", min_value=1, max_value=16, step=1),
-        # Tune the activation function to use.
-        activation="relu",
+    dense_units = hp.Int("units_2", min_value=4, max_value=16, step=1)
+    model.add(
+            Dense(
+            # Tune number of units.
+            # units=hp.Int("units_1", min_value=1024, max_value=2048, step=64),
+            units=dense_units,
+            # Tune the activation function to use.
+            activation="relu",
+        )
     )
 
     model.add(
@@ -57,6 +60,14 @@ def build_model(hp):
         loss="mse",
         metrics=["mae", "mse"],
     )
+
+    print("Hyperparameters:")
+    print(f"filters_1={hp.get('filters_1')}")
+    print(f"pool_size_1={hp.get('pool_size_1')}")
+    print(f"filters_2={hp.get('filters_2')}")
+    print(f"kernel_size_1={hp.get('kernel_size_1')}")
+    print(f"units_2={dense_units}")
+    print(f"lr={learning_rate}")
 
     return model
 
@@ -76,16 +87,16 @@ def train(training_x, val_x, training_y, val_y):
         executions_per_trial=3,
         overwrite=True,
         directory="deep_learning",
+        project_name="config_3"
+    )
+    tuner = keras_tuner.GridSearch(
+        hypermodel=build_model,
+        objective="val_loss",
+        max_trials=5,
+        executions_per_trial=5,
+        overwrite=True,
+        directory="deep_learning",
         project_name="early_stopping_0.001"
     )
-    # tuner = keras_tuner.GridSearch(
-    #     hypermodel=build_model,
-    #     objective="val_loss",
-    #     max_trials=5,
-    #     executions_per_trial=5,
-    #     overwrite=True,
-    #     directory="deep_learning",
-    #     project_name="early_stopping_0.001"
-    # )
-    outer_cv.search_space_summary()
+    tuner.search_space_summary()
     outer_cv.search(training_x, val_x, epochs=200, validation_data=(training_y, val_y), callbacks=[early_stopping_cb])
