@@ -14,7 +14,7 @@ def build_model(hp):
     model.add(InputLayer(input_shape=(2401, 1)))
     model.add(
         Dense(
-            hp.Int("filters_1", min_value=100, max_value=140, step=2),
+            hp.Int("filters_1", min_value=32, max_value=100, step=2),
             activation="relu"
         ),
     )
@@ -25,7 +25,7 @@ def build_model(hp):
     )
     model.add(
         Conv1D(
-            hp.Int("filters_1", min_value=4, max_value=32, step=2), 
+            hp.Int("filters_2", min_value=4, max_value=32, step=2), 
             hp.Int("kernel_size_1", min_value=3, max_value=8, step=1), 
             padding="same", 
             activation="relu"
