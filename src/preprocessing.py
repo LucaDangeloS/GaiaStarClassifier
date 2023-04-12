@@ -141,11 +141,11 @@ class DataLoader():
         self.y = data[target_cols].values
         self.y = normalize_output(self.y)
 
-    def train_test_split(self, test_size=0.2):
-        self.x_train, self.x_test, self.y_train, self.y_test = train_test_split(self.x, self.y, test_size=test_size)
+    def train_test_split(self, test_size=0.2, random_state=None):
+        self.x_train, self.x_test, self.y_train, self.y_test = train_test_split(self.x, self.y, test_size=test_size, random_state=random_state)
 
-    def validation_split(self, val_size=0.2):
-        self.x_train, self.x_val, self.y_train, self.y_val = train_test_split(self.x_train, self.y_train, test_size=val_size)
+    def validation_split(self, val_size=0.2, random_state=None):
+        self.x_train, self.x_val, self.y_train, self.y_val = train_test_split(self.x_train, self.y_train, test_size=val_size, random_state=random_state)
         self.x_train = np.array(self.x_train)
         self.x_val = np.array(self.x_val)
         self.y_train = np.array(self.y_train)
