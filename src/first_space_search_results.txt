@@ -1,0 +1,8622 @@
+Results summary
+Results in deep_learning\config_4
+Showing 689 best trials
+Objective(name="val_loss", direction="min")
+
+Trial 0231 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 12
+dense_layer_2: 40
+lr: 0.03892257668228935
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0145
+Score: 0.017502520233392715
+
+Trial 0084 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 6
+dense_layer_2: 40
+lr: 0.10519485742558497
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01750458963215351
+
+Trial 0482 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 6
+dense_layer_2: 48
+lr: 0.06542096781193747
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017505750060081482
+
+Trial 0330 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 7
+dense_layer_2: 60
+lr: 0.043167942827933514
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017506424337625504
+
+Trial 0647 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 13
+dense_layer_2: 32
+lr: 0.09445583066925839
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.017512602731585503
+
+Trial 0435 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.022939970651017542
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 6
+tuner/round: 3
+tuner/trial_id: 0427
+Score: 0.017513999715447426
+
+Trial 0536 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 9
+dense_layer_2: 48
+lr: 0.046992071620981006
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 5
+tuner/round: 2
+tuner/trial_id: 0514
+Score: 0.017514629289507866
+
+Trial 0427 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.022939970651017542
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0384
+Score: 0.01751479133963585
+
+Trial 0530 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 5
+dense_layer_2: 40
+lr: 0.030636130483546607
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 5
+tuner/round: 2
+tuner/trial_id: 0507
+Score: 0.017519667744636536
+
+Trial 0596 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 3
+dense_layer_2: 8
+lr: 0.028828444252540865
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 4
+tuner/round: 2
+tuner/trial_id: 0581
+Score: 0.01752001792192459
+
+Trial 0172 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 8
+dense_layer_2: 32
+lr: 0.0487892819549149
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0029
+Score: 0.017521029338240623
+
+Trial 0637 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 5
+dense_layer_2: 40
+lr: 0.01978658556291393
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 3
+tuner/round: 2
+tuner/trial_id: 0634
+Score: 0.017523182556033134
+
+Trial 0641 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 12
+dense_layer_2: 16
+lr: 0.03460710685821207
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 3
+tuner/round: 2
+tuner/trial_id: 0632
+Score: 0.017523381859064102
+
+Trial 0609 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 3
+dense_layer_2: 8
+lr: 0.028828444252540865
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 4
+tuner/round: 4
+tuner/trial_id: 0604
+Score: 0.017524924129247665
+
+Trial 0484 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 3
+dense_layer_2: 20
+lr: 0.1257701846622558
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017526911571621895
+
+Trial 0288 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 5
+dense_layer_2: 60
+lr: 0.024060178631191968
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 7
+tuner/round: 7
+tuner/trial_id: 0285
+Score: 0.017527194693684578
+
+Trial 0374 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 11
+dense_layer_2: 36
+lr: 0.030748325007687885
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0362
+Score: 0.017528006806969643
+
+Trial 0437 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 6
+dense_layer_2: 52
+lr: 0.011217623505153786
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 6
+tuner/round: 3
+tuner/trial_id: 0420
+Score: 0.017529761418700218
+
+Trial 0543 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 4
+dense_layer_2: 16
+lr: 0.021388585536361845
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 5
+tuner/round: 3
+tuner/trial_id: 0529
+Score: 0.017531098797917366
+
+Trial 0433 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 7
+dense_layer_2: 36
+lr: 0.03414300365571262
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0377
+Score: 0.017533808946609497
+
+Trial 0450 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 3
+dense_layer_2: 28
+lr: 0.0416946959893726
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 6
+tuner/round: 4
+tuner/trial_id: 0440
+Score: 0.0175340473651886
+
+Trial 0465 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 5
+dense_layer_2: 40
+lr: 0.030636130483546607
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017534365877509117
+
+Trial 0515 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 4
+dense_layer_2: 16
+lr: 0.021388585536361845
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0485
+Score: 0.01753634586930275
+
+Trial 0281 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 6
+dense_layer_2: 40
+lr: 0.10519485742558497
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 7
+tuner/round: 5
+tuner/trial_id: 0273
+Score: 0.01753798872232437
+
+Trial 0542 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 5
+dense_layer_2: 40
+lr: 0.030636130483546607
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 5
+tuner/round: 3
+tuner/trial_id: 0530
+Score: 0.01753869839012623
+
+Trial 0216 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 8
+dense_layer_2: 32
+lr: 0.0487892819549149
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0172
+Score: 0.01753929816186428
+
+Trial 0271 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 15
+dense_layer_2: 24
+lr: 0.036632814323135365
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 7
+tuner/round: 4
+tuner/trial_id: 0256
+Score: 0.017540153115987778
+
+Trial 0688 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 5
+dense_layer_2: 20
+lr: 0.09594067428582828
+tuner/epochs: 200
+tuner/initial_epoch: 0
+tuner/bracket: 0
+tuner/round: 0
+Score: 0.017542630434036255
+
+Trial 0227 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 13
+dense_layer_2: 52
+lr: 0.029375342467115567
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0184
+Score: 0.017543507739901543
+
+Trial 0620 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 1
+dense_layer_2: 56
+lr: 0.0344227398331205
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.01754428818821907
+
+Trial 0529 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 4
+dense_layer_2: 16
+lr: 0.021388585536361845
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 5
+tuner/round: 2
+tuner/trial_id: 0515
+Score: 0.01754710078239441
+
+Trial 0663 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 10
+dense_layer_2: 12
+lr: 0.020455163117703342
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 2
+tuner/round: 2
+tuner/trial_id: 0659
+Score: 0.017550844699144363
+
+Trial 0028 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 12
+dense_layer_2: 40
+lr: 0.03892257668228935
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017550943419337273
+
+Trial 0652 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 8
+dense_layer_2: 32
+lr: 0.06166691893089217
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.017552781850099564
+
+Trial 0439 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 7
+dense_layer_2: 60
+lr: 0.043167942827933514
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 6
+tuner/round: 3
+tuner/trial_id: 0418
+Score: 0.017553161829710007
+
+Trial 0255 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 5
+dense_layer_2: 60
+lr: 0.024060178631191968
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0248
+Score: 0.017555274069309235
+
+Trial 0581 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 3
+dense_layer_2: 8
+lr: 0.028828444252540865
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0575
+Score: 0.0175564456731081
+
+Trial 0531 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.015060976526012255
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 5
+tuner/round: 2
+tuner/trial_id: 0508
+Score: 0.01755775325000286
+
+Trial 0180 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 10
+dense_layer_2: 20
+lr: 0.03711322182892042
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0131
+Score: 0.017557989805936813
+
+Trial 0507 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 5
+dense_layer_2: 40
+lr: 0.030636130483546607
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0465
+Score: 0.017559485509991646
+
+Trial 0612 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 6
+dense_layer_2: 44
+lr: 0.02866653751154164
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.01756059192121029
+
+Trial 0436 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 7
+dense_layer_2: 36
+lr: 0.03414300365571262
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 6
+tuner/round: 3
+tuner/trial_id: 0433
+Score: 0.017560726031661034
+
+Trial 0270 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 5
+dense_layer_2: 60
+lr: 0.024060178631191968
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 7
+tuner/round: 4
+tuner/trial_id: 0255
+Score: 0.017561689019203186
+
+Trial 0102 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 1
+dense_layer_2: 56
+lr: 0.23028927443395747
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01756194606423378
+
+Trial 0256 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 15
+dense_layer_2: 24
+lr: 0.036632814323135365
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0223
+Score: 0.017562005668878555
+
+Trial 0302 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 6
+dense_layer_2: 16
+lr: 0.03091880055131341
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017562981694936752
+
+Trial 0626 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 5
+dense_layer_2: 24
+lr: 0.01812146693055081
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.017564091831445694
+
+Trial 0583 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 7
+dense_layer_2: 4
+lr: 0.01131516994362798
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0571
+Score: 0.017566336318850517
+
+Trial 0362 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 11
+dense_layer_2: 36
+lr: 0.030748325007687885
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01757076382637024
+
+Trial 0375 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 3
+dense_layer_2: 28
+lr: 0.0416946959893726
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0318
+Score: 0.017572101205587387
+
+Trial 0248 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 5
+dense_layer_2: 60
+lr: 0.024060178631191968
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0179
+Score: 0.01757451519370079
+
+Trial 0420 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 6
+dense_layer_2: 52
+lr: 0.011217623505153786
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0388
+Score: 0.017575517296791077
+
+Trial 0619 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 10
+dense_layer_2: 28
+lr: 0.39587153842971584
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.01757609285414219
+
+Trial 0284 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 6
+dense_layer_2: 40
+lr: 0.10519485742558497
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 7
+tuner/round: 6
+tuner/trial_id: 0281
+Score: 0.017576957121491432
+
+Trial 0642 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 5
+dense_layer_2: 40
+lr: 0.01978658556291393
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 3
+tuner/round: 3
+tuner/trial_id: 0637
+Score: 0.01757732965052128
+
+Trial 0318 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 3
+dense_layer_2: 28
+lr: 0.0416946959893726
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01757846586406231
+
+Trial 0655 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 10
+dense_layer_2: 12
+lr: 0.020455163117703342
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.01757954992353916
+
+Trial 0356 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 1
+dense_layer_2: 44
+lr: 0.19179338799826853
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017579736188054085
+
+Trial 0052 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 6
+dense_layer_2: 48
+lr: 0.03792613338893929
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017580920830368996
+
+Trial 0634 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 5
+dense_layer_2: 40
+lr: 0.01978658556291393
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 3
+tuner/round: 1
+tuner/trial_id: 0627
+Score: 0.017581583932042122
+
+Trial 0575 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 3
+dense_layer_2: 8
+lr: 0.028828444252540865
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017581935971975327
+
+Trial 0548 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 5
+dense_layer_2: 40
+lr: 0.030636130483546607
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 5
+tuner/round: 4
+tuner/trial_id: 0542
+Score: 0.017582053318619728
+
+Trial 0598 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 4
+dense_layer_2: 56
+lr: 0.004299050680552859
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 4
+tuner/round: 2
+tuner/trial_id: 0591
+Score: 0.017583049833774567
+
+Trial 0440 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 3
+dense_layer_2: 28
+lr: 0.0416946959893726
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 6
+tuner/round: 3
+tuner/trial_id: 0415
+Score: 0.017583902925252914
+
+Trial 0508 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.015060976526012255
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0495
+Score: 0.01758446730673313
+
+Trial 0495 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.015060976526012255
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.0175861194729805
+
+Trial 0494 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 24
+lr: 0.06292877805988815
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.01759009063243866
+
+Trial 0175 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.03792193321512394
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0017
+Score: 0.017590714618563652
+
+Trial 0269 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 7
+dense_layer_2: 60
+lr: 0.02493039694734109
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0229
+Score: 0.017591264098882675
+
+Trial 0143 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 8
+dense_layer_2: 24
+lr: 0.03684848909999194
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01759154349565506
+
+Trial 0463 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 10
+dense_layer_2: 16
+lr: 0.011451683533604205
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017593136057257652
+
+Trial 0579 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 12
+dense_layer_2: 48
+lr: 0.06196153335264722
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.0175931453704834
+
+Trial 0422 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 10
+dense_layer_2: 56
+lr: 0.00021037451102716564
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0378
+Score: 0.01759430207312107
+
+Trial 0223 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 15
+dense_layer_2: 24
+lr: 0.036632814323135365
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0207
+Score: 0.01759485900402069
+
+Trial 0622 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 12
+dense_layer_2: 16
+lr: 0.03460710685821207
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.017595035955309868
+
+Trial 0449 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 7
+dense_layer_2: 36
+lr: 0.03414300365571262
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 6
+tuner/round: 4
+tuner/trial_id: 0436
+Score: 0.017596399411559105
+
+Trial 0591 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 4
+dense_layer_2: 56
+lr: 0.004299050680552859
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0566
+Score: 0.01759682595729828
+
+Trial 0617 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 15
+dense_layer_2: 56
+lr: 0.00010448886329256202
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.017598092555999756
+
+Trial 0198 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 12
+dense_layer_2: 40
+lr: 0.02399730114673691
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0110
+Score: 0.017598649486899376
+
+Trial 0289 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 7
+dense_layer_2: 36
+lr: 0.03414300365571262
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01759866252541542
+
+Trial 0486 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 4
+dense_layer_2: 16
+lr: 0.0022952785069731293
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017599960789084435
+
+Trial 0659 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 10
+dense_layer_2: 12
+lr: 0.020455163117703342
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 2
+tuner/round: 1
+tuner/trial_id: 0655
+Score: 0.017600316554307938
+
+Trial 0418 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 7
+dense_layer_2: 60
+lr: 0.043167942827933514
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0372
+Score: 0.017600562423467636
+
+Trial 0396 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 6
+dense_layer_2: 32
+lr: 0.0453650245112223
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0327
+Score: 0.017601551488041878
+
+Trial 0246 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 9
+dense_layer_2: 32
+lr: 0.02968459633616645
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0153
+Score: 0.017601709812879562
+
+Trial 0407 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 11
+dense_layer_2: 32
+lr: 0.00016411443960191697
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0324
+Score: 0.01760491356253624
+
+Trial 0671 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 6
+dense_layer_2: 48
+lr: 0.06474235495441416
+tuner/epochs: 100
+tuner/initial_epoch: 0
+tuner/bracket: 1
+tuner/round: 0
+Score: 0.01760529913008213
+
+Trial 0462 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 11
+dense_layer_2: 28
+lr: 0.00013762986393474656
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017605487257242203
+
+Trial 0544 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.015060976526012255
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 5
+tuner/round: 3
+tuner/trial_id: 0531
+Score: 0.01760588027536869
+
+Trial 0273 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 6
+dense_layer_2: 40
+lr: 0.10519485742558497
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 7
+tuner/round: 4
+tuner/trial_id: 0262
+Score: 0.017606060951948166
+
+Trial 0627 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 5
+dense_layer_2: 40
+lr: 0.01978658556291393
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.0176065806299448
+
+Trial 0534 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 11
+dense_layer_2: 28
+lr: 0.00013762986393474656
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 5
+tuner/round: 2
+tuner/trial_id: 0512
+Score: 0.01760689727962017
+
+Trial 0614 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 12
+dense_layer_2: 32
+lr: 0.00032604934706044854
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.017607472836971283
+
+Trial 0372 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 7
+dense_layer_2: 60
+lr: 0.043167942827933514
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0330
+Score: 0.017607619985938072
+
+Trial 0551 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.015060976526012255
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 5
+tuner/round: 5
+tuner/trial_id: 0549
+Score: 0.01760796271264553
+
+Trial 0608 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 9
+dense_layer_2: 56
+lr: 0.0001846584383684332
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 4
+tuner/round: 4
+tuner/trial_id: 0606
+Score: 0.01760893501341343
+
+Trial 0415 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 3
+dense_layer_2: 28
+lr: 0.0416946959893726
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0375
+Score: 0.017608996480703354
+
+Trial 0398 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 10
+dense_layer_2: 24
+lr: 0.007898720050559046
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0312
+Score: 0.01760970801115036
+
+Trial 0571 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 7
+dense_layer_2: 4
+lr: 0.01131516994362798
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017610138282179832
+
+Trial 0570 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 9
+dense_layer_2: 8
+lr: 0.0008184562418458713
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017610635608434677
+
+Trial 0455 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 3
+dense_layer_2: 28
+lr: 0.0416946959893726
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 6
+tuner/round: 6
+tuner/trial_id: 0452
+Score: 0.017611846327781677
+
+Trial 0658 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 8
+dense_layer_2: 32
+lr: 0.06166691893089217
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 2
+tuner/round: 1
+tuner/trial_id: 0652
+Score: 0.017612328752875328
+
+Trial 0388 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 6
+dense_layer_2: 52
+lr: 0.011217623505153786
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0309
+Score: 0.017613675445318222
+
+Trial 0148 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 8
+dense_layer_2: 24
+lr: 0.03684848909999194
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0143
+Score: 0.017613805830478668
+
+Trial 0262 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 6
+dense_layer_2: 40
+lr: 0.10519485742558497
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0240
+Score: 0.01761416345834732
+
+Trial 0600 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 9
+dense_layer_2: 56
+lr: 0.0001846584383684332
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 4
+tuner/round: 2
+tuner/trial_id: 0585
+Score: 0.01761489361524582
+
+Trial 0565 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 9
+dense_layer_2: 56
+lr: 0.0001846584383684332
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.01761496253311634
+
+Trial 0599 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 12
+dense_layer_2: 40
+lr: 0.00012082231472275724
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 4
+tuner/round: 2
+tuner/trial_id: 0587
+Score: 0.01761588081717491
+
+Trial 0221 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 6
+dense_layer_2: 56
+lr: 0.0007608211695617264
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0164
+Score: 0.017616504803299904
+
+Trial 0243 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.00048703265532136286
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0167
+Score: 0.01761709339916706
+
+Trial 0164 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 6
+dense_layer_2: 56
+lr: 0.0007608211695617264
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0034
+Score: 0.017617177218198776
+
+Trial 0297 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 10
+dense_layer_2: 56
+lr: 0.00021037451102716564
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017618771642446518
+
+Trial 0483 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 52
+lr: 0.046771088235096625
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017618859186768532
+
+Trial 0532 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 10
+dense_layer_2: 40
+lr: 0.00033970134812212816
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 5
+tuner/round: 2
+tuner/trial_id: 0517
+Score: 0.017619632184505463
+
+Trial 0657 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 13
+dense_layer_2: 32
+lr: 0.09445583066925839
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 2
+tuner/round: 1
+tuner/trial_id: 0647
+Score: 0.017620105296373367
+
+Trial 0260 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 15
+dense_layer_2: 36
+lr: 0.0003022342306867771
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0251
+Score: 0.01762024126946926
+
+Trial 0340 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 10
+dense_layer_2: 4
+lr: 0.0002817419964986374
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017621245235204697
+
+Trial 0676 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 4
+dense_layer_2: 24
+lr: 0.0004715399510003993
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 1
+tuner/round: 1
+tuner/trial_id: 0667
+Score: 0.017621396109461784
+
+Trial 0640 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 12
+dense_layer_2: 32
+lr: 0.00032604934706044854
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 3
+tuner/round: 2
+tuner/trial_id: 0635
+Score: 0.017621593549847603
+
+Trial 0090 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 4
+dense_layer_2: 20
+lr: 0.35935833671003375
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.0176217220723629
+
+Trial 0587 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 12
+dense_layer_2: 40
+lr: 0.00012082231472275724
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0573
+Score: 0.01762210577726364
+
+Trial 0667 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 4
+dense_layer_2: 24
+lr: 0.0004715399510003993
+tuner/epochs: 100
+tuner/initial_epoch: 0
+tuner/bracket: 1
+tuner/round: 0
+Score: 0.017623646184802055
+
+Trial 0274 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 15
+dense_layer_2: 36
+lr: 0.0003022342306867771
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 7
+tuner/round: 4
+tuner/trial_id: 0260
+Score: 0.01762407273054123
+
+Trial 0064 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 7
+dense_layer_2: 36
+lr: 0.02658958391056738
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017624197527766228
+
+Trial 0381 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 11
+dense_layer_2: 24
+lr: 0.06666629260464667
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0344
+Score: 0.017624881118535995
+
+Trial 0621 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 13
+dense_layer_2: 36
+lr: 0.0008642267145987646
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.017626171931624413
+
+Trial 0452 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 3
+dense_layer_2: 28
+lr: 0.0416946959893726
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 6
+tuner/round: 5
+tuner/trial_id: 0450
+Score: 0.017627524212002754
+
+Trial 0048 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 8
+dense_layer_2: 40
+lr: 0.00023151715228710208
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017627879977226257
+
+Trial 0550 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 5
+dense_layer_2: 40
+lr: 0.030636130483546607
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 5
+tuner/round: 5
+tuner/trial_id: 0548
+Score: 0.017627950757741928
+
+Trial 0568 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 12
+dense_layer_2: 12
+lr: 0.00010381380311929732
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.01762837916612625
+
+Trial 0158 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 7
+dense_layer_2: 16
+lr: 0.00018527197788326846
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0065
+Score: 0.0176285021007061
+
+Trial 0597 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 7
+dense_layer_2: 4
+lr: 0.01131516994362798
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 4
+tuner/round: 2
+tuner/trial_id: 0583
+Score: 0.017628615722060204
+
+Trial 0585 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 9
+dense_layer_2: 56
+lr: 0.0001846584383684332
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0565
+Score: 0.017630456015467644
+
+Trial 0517 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 10
+dense_layer_2: 40
+lr: 0.00033970134812212816
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0490
+Score: 0.0176317747682333
+
+Trial 0251 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 15
+dense_layer_2: 36
+lr: 0.0003022342306867771
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0174
+Score: 0.017632171511650085
+
+Trial 0457 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 9
+dense_layer_2: 48
+lr: 0.046992071620981006
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017632439732551575
+
+Trial 0292 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 15
+dense_layer_2: 32
+lr: 0.09198326376376792
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017633067443966866
+
+Trial 0660 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 15
+dense_layer_2: 52
+lr: 0.0003497915588604021
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 2
+tuner/round: 1
+tuner/trial_id: 0653
+Score: 0.017633480951189995
+
+Trial 0207 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 15
+dense_layer_2: 24
+lr: 0.036632814323135365
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0007
+Score: 0.017633847892284393
+
+Trial 0485 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 4
+dense_layer_2: 16
+lr: 0.021388585536361845
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.01763385720551014
+
+Trial 0633 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 15
+dense_layer_2: 56
+lr: 0.00010448886329256202
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 3
+tuner/round: 1
+tuner/trial_id: 0617
+Score: 0.017634065821766853
+
+Trial 0268 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 4
+dense_layer_2: 60
+lr: 0.0005277747456078653
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0247
+Score: 0.017634088173508644
+
+Trial 0171 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 14
+dense_layer_2: 24
+lr: 0.00020711876277015162
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0003
+Score: 0.017634257674217224
+
+Trial 0610 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 11
+dense_layer_2: 40
+lr: 0.013818332402338778
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.017634419724345207
+
+Trial 0456 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 3
+dense_layer_2: 36
+lr: 0.00018235828354092127
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 6
+tuner/round: 6
+tuner/trial_id: 0454
+Score: 0.017634939402341843
+
+Trial 0264 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 12
+dense_layer_2: 44
+lr: 0.0005296076400036078
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0228
+Score: 0.017635323107242584
+
+Trial 0613 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 4
+dense_layer_2: 56
+lr: 0.0007703396143713588
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.017635468393564224
+
+Trial 0146 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 1
+dense_layer_2: 56
+lr: 0.23028927443395747
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0102
+Score: 0.017635589465498924
+
+Trial 0134 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 2
+dense_layer_2: 28
+lr: 0.12180087942296168
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017635883763432503
+
+Trial 0606 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 9
+dense_layer_2: 56
+lr: 0.0001846584383684332
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 4
+tuner/round: 3
+tuner/trial_id: 0600
+Score: 0.01763603463768959
+
+Trial 0151 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 8
+dense_layer_2: 40
+lr: 0.00023151715228710208
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0048
+Score: 0.017636798322200775
+
+Trial 0545 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 11
+dense_layer_2: 28
+lr: 0.00013762986393474656
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 5
+tuner/round: 3
+tuner/trial_id: 0534
+Score: 0.01763700507581234
+
+Trial 0218 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.03792193321512394
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0175
+Score: 0.01763785444200039
+
+Trial 0683 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 14
+dense_layer_2: 20
+lr: 0.016099287535323106
+tuner/epochs: 200
+tuner/initial_epoch: 0
+tuner/bracket: 0
+tuner/round: 0
+Score: 0.017638102173805237
+
+Trial 0590 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 11
+dense_layer_2: 48
+lr: 0.004428016773515589
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0567
+Score: 0.017638495191931725
+
+Trial 0344 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 11
+dense_layer_2: 24
+lr: 0.06666629260464667
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017640111967921257
+
+Trial 0378 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 10
+dense_layer_2: 56
+lr: 0.00021037451102716564
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0297
+Score: 0.017640259116888046
+
+Trial 0263 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 7
+dense_layer_2: 16
+lr: 0.00018527197788326846
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0222
+Score: 0.017640545964241028
+
+Trial 0604 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 3
+dense_layer_2: 8
+lr: 0.028828444252540865
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 4
+tuner/round: 3
+tuner/trial_id: 0596
+Score: 0.017640601843595505
+
+Trial 0441 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 3
+dense_layer_2: 36
+lr: 0.00018235828354092127
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 6
+tuner/round: 3
+tuner/trial_id: 0423
+Score: 0.017642023041844368
+
+Trial 0390 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 3
+dense_layer_2: 36
+lr: 0.00018235828354092127
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0343
+Score: 0.017642520368099213
+
+Trial 0677 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 7
+dense_layer_2: 48
+lr: 0.00045513975629083776
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 1
+tuner/round: 1
+tuner/trial_id: 0672
+Score: 0.017642665654420853
+
+Trial 0315 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 4
+dense_layer_2: 24
+lr: 0.006849428305844978
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017643263563513756
+
+Trial 0451 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 3
+dense_layer_2: 36
+lr: 0.00018235828354092127
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 6
+tuner/round: 4
+tuner/trial_id: 0441
+Score: 0.0176442489027977
+
+Trial 0469 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 5
+dense_layer_2: 36
+lr: 0.0011064119879941126
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.01764446496963501
+
+Trial 0184 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 13
+dense_layer_2: 52
+lr: 0.029375342467115567
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0018
+Score: 0.017644885927438736
+
+Trial 0505 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 6
+dense_layer_2: 48
+lr: 0.06542096781193747
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0482
+Score: 0.017645282670855522
+
+Trial 0275 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 4
+dense_layer_2: 60
+lr: 0.0005277747456078653
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 7
+tuner/round: 4
+tuner/trial_id: 0268
+Score: 0.017645323649048805
+
+Trial 0573 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 12
+dense_layer_2: 40
+lr: 0.00012082231472275724
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017646074295043945
+
+Trial 0379 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 10
+dense_layer_2: 4
+lr: 0.0002817419964986374
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0340
+Score: 0.017646104097366333
+
+Trial 0310 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 6
+dense_layer_2: 20
+lr: 0.0005059286838244467
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017646266147494316
+
+Trial 0240 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 6
+dense_layer_2: 40
+lr: 0.10519485742558497
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0144
+Score: 0.017646366730332375
+
+Trial 0537 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 52
+lr: 0.046771088235096625
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 5
+tuner/round: 2
+tuner/trial_id: 0513
+Score: 0.01764637976884842
+
+Trial 0313 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.022939970651017542
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017646536231040955
+
+Trial 0512 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 11
+dense_layer_2: 28
+lr: 0.00013762986393474656
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0462
+Score: 0.01764656975865364
+
+Trial 0423 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 3
+dense_layer_2: 36
+lr: 0.00018235828354092127
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0390
+Score: 0.017646638676524162
+
+Trial 0329 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 11
+dense_layer_2: 20
+lr: 0.00012630912513284312
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017648620530962944
+
+Trial 0280 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 5
+dense_layer_2: 60
+lr: 0.024060178631191968
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 7
+tuner/round: 5
+tuner/trial_id: 0270
+Score: 0.017648696899414062
+
+Trial 0584 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 9
+dense_layer_2: 8
+lr: 0.0008184562418458713
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0570
+Score: 0.017649119719862938
+
+Trial 0607 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 12
+dense_layer_2: 40
+lr: 0.00012082231472275724
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 4
+tuner/round: 3
+tuner/trial_id: 0599
+Score: 0.01764942891895771
+
+Trial 0265 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 6
+dense_layer_2: 52
+lr: 0.00017801162815935618
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0233
+Score: 0.017650028690695763
+
+Trial 0653 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 15
+dense_layer_2: 52
+lr: 0.0003497915588604021
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.01765015535056591
+
+Trial 0490 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 10
+dense_layer_2: 40
+lr: 0.00033970134812212816
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017650213092565536
+
+Trial 0325 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 9
+dense_layer_2: 16
+lr: 0.00010410074995087325
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017650306224822998
+
+Trial 0301 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 11
+dense_layer_2: 20
+lr: 0.0003330804103556569
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017650853842496872
+
+Trial 0309 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 6
+dense_layer_2: 52
+lr: 0.011217623505153786
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01765119656920433
+
+Trial 0636 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 13
+dense_layer_2: 36
+lr: 0.0008642267145987646
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 3
+tuner/round: 1
+tuner/trial_id: 0621
+Score: 0.01765177957713604
+
+Trial 0541 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 9
+dense_layer_2: 48
+lr: 0.046992071620981006
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 5
+tuner/round: 3
+tuner/trial_id: 0536
+Score: 0.01765291765332222
+
+Trial 0303 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 12
+dense_layer_2: 20
+lr: 0.05081982303663561
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017653774470090866
+
+Trial 0222 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 7
+dense_layer_2: 16
+lr: 0.00018527197788326846
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0158
+Score: 0.017654187977313995
+
+Trial 0387 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 11
+dense_layer_2: 20
+lr: 0.0003330804103556569
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0301
+Score: 0.017654208466410637
+
+Trial 0522 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 14
+dense_layer_2: 20
+lr: 0.0012100927908991611
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0468
+Score: 0.01765434816479683
+
+Trial 0135 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 9
+dense_layer_2: 32
+lr: 0.02968459633616645
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01765441708266735
+
+Trial 0166 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 12
+dense_layer_2: 44
+lr: 0.0005296076400036078
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0079
+Score: 0.017654454335570335
+
+Trial 0651 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 6
+dense_layer_2: 32
+lr: 0.0002020442744908531
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.017655188217759132
+
+Trial 0382 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 4
+dense_layer_2: 24
+lr: 0.006849428305844978
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0315
+Score: 0.017655199393630028
+
+Trial 0056 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 4
+dense_layer_2: 12
+lr: 0.0028362950929491162
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017655840143561363
+
+Trial 0429 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 9
+dense_layer_2: 16
+lr: 0.00010410074995087325
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0386
+Score: 0.01765652745962143
+
+Trial 0384 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.022939970651017542
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0313
+Score: 0.01765669323503971
+
+Trial 0672 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 7
+dense_layer_2: 48
+lr: 0.00045513975629083776
+tuner/epochs: 100
+tuner/initial_epoch: 0
+tuner/bracket: 1
+tuner/round: 0
+Score: 0.01765689253807068
+
+Trial 0474 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 2
+dense_layer_2: 8
+lr: 0.007882410634789746
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017657093703746796
+
+Trial 0138 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 7
+dense_layer_2: 60
+lr: 0.02493039694734109
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017657408490777016
+
+Trial 0602 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 9
+dense_layer_2: 8
+lr: 0.0008184562418458713
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 4
+tuner/round: 2
+tuner/trial_id: 0584
+Score: 0.017657438293099403
+
+Trial 0253 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 8
+dense_layer_2: 32
+lr: 0.0487892819549149
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0216
+Score: 0.01765764132142067
+
+Trial 0514 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 9
+dense_layer_2: 48
+lr: 0.046992071620981006
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0457
+Score: 0.01765790954232216
+
+Trial 0228 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 12
+dense_layer_2: 44
+lr: 0.0005296076400036078
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0166
+Score: 0.017657965421676636
+
+Trial 0603 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 1
+dense_layer_2: 16
+lr: 0.0028007332577344676
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 4
+tuner/round: 2
+tuner/trial_id: 0594
+Score: 0.017658287659287453
+
+Trial 0096 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 6
+dense_layer_2: 32
+lr: 0.06018683626059955
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017658410593867302
+
+Trial 0343 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 3
+dense_layer_2: 36
+lr: 0.00018235828354092127
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01765921153128147
+
+Trial 0459 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 1
+dense_layer_2: 40
+lr: 0.0053590184628629235
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017659304663538933
+
+Trial 0155 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 7
+dense_layer_2: 60
+lr: 0.02493039694734109
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0138
+Score: 0.01766001433134079
+
+Trial 0513 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 52
+lr: 0.046771088235096625
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0483
+Score: 0.017660649493336678
+
+Trial 0347 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 3
+dense_layer_2: 60
+lr: 0.057756200413569735
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017660701647400856
+
+Trial 0401 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 11
+dense_layer_2: 20
+lr: 0.00023462970016826113
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0307
+Score: 0.017660820856690407
+
+Trial 0447 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 6
+dense_layer_2: 52
+lr: 0.011217623505153786
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 6
+tuner/round: 4
+tuner/trial_id: 0437
+Score: 0.017660973593592644
+
+Trial 0087 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 6
+dense_layer_2: 52
+lr: 0.00017801162815935618
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017661377787590027
+
+Trial 0616 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 9
+dense_layer_2: 28
+lr: 0.007104789645611827
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.017663389444351196
+
+Trial 0540 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 4
+dense_layer_2: 16
+lr: 0.0022952785069731293
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 5
+tuner/round: 2
+tuner/trial_id: 0511
+Score: 0.017663557082414627
+
+Trial 0386 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 9
+dense_layer_2: 16
+lr: 0.00010410074995087325
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0325
+Score: 0.01766367070376873
+
+Trial 0214 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 20
+lr: 0.016356125898069552
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0037
+Score: 0.017663732171058655
+
+Trial 0233 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 6
+dense_layer_2: 52
+lr: 0.00017801162815935618
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0157
+Score: 0.01766390912234783
+
+Trial 0405 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 15
+dense_layer_2: 28
+lr: 0.0008561545772838867
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0348
+Score: 0.017664041370153427
+
+Trial 0319 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 7
+dense_layer_2: 44
+lr: 0.0002790266051799644
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017664939165115356
+
+Trial 0400 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 10
+dense_layer_2: 24
+lr: 0.00042899692095052234
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0364
+Score: 0.017665648832917213
+
+Trial 0559 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 12
+dense_layer_2: 4
+lr: 0.0004059307519351239
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017665747553110123
+
+Trial 0527 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.00012587159057488265
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0470
+Score: 0.017665833234786987
+
+Trial 0065 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 7
+dense_layer_2: 16
+lr: 0.00018527197788326846
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017666149884462357
+
+Trial 0557 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 7
+dense_layer_2: 4
+lr: 0.005436402069675584
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017666447907686234
+
+Trial 0497 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 10
+dense_layer_2: 52
+lr: 0.005597283319867509
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017666881904006004
+
+Trial 0277 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 7
+dense_layer_2: 16
+lr: 0.00018527197788326846
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 7
+tuner/round: 4
+tuner/trial_id: 0263
+Score: 0.017667170614004135
+
+Trial 0395 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 10
+dense_layer_2: 52
+lr: 0.0006065070708335181
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0352
+Score: 0.017667289823293686
+
+Trial 0266 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 14
+dense_layer_2: 24
+lr: 0.00020711876277015162
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0224
+Score: 0.017668813467025757
+
+Trial 0278 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 6
+dense_layer_2: 52
+lr: 0.00017801162815935618
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 7
+tuner/round: 4
+tuner/trial_id: 0265
+Score: 0.017669163644313812
+
+Trial 0350 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 5
+dense_layer_2: 36
+lr: 0.0011266461758695776
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01766916923224926
+
+Trial 0042 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 11
+dense_layer_2: 56
+lr: 0.0403802440956854
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017669860273599625
+
+Trial 0419 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 10
+dense_layer_2: 24
+lr: 0.007898720050559046
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0398
+Score: 0.017670253291726112
+
+Trial 0567 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 11
+dense_layer_2: 48
+lr: 0.004428016773515589
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017670888453722
+
+Trial 0635 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 12
+dense_layer_2: 32
+lr: 0.00032604934706044854
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 3
+tuner/round: 1
+tuner/trial_id: 0614
+Score: 0.017671672627329826
+
+Trial 0046 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 7
+dense_layer_2: 8
+lr: 0.0010191668155377597
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017671745270490646
+
+Trial 0357 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 3
+dense_layer_2: 56
+lr: 0.07559607779712685
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017671989277005196
+
+Trial 0022 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 2
+dense_layer_2: 32
+lr: 0.0005417899839182101
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017672045156359673
+
+Trial 0488 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 5
+dense_layer_2: 60
+lr: 0.0012437386044251203
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017672650516033173
+
+Trial 0224 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 14
+dense_layer_2: 24
+lr: 0.00020711876277015162
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0171
+Score: 0.017672907561063766
+
+Trial 0234 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 36
+lr: 0.020302967202359155
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0212
+Score: 0.01767292246222496
+
+Trial 0434 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 6
+dense_layer_2: 20
+lr: 0.0005059286838244467
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0383
+Score: 0.01767313852906227
+
+Trial 0648 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 13
+dense_layer_2: 40
+lr: 0.0066749120640270535
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.017673620954155922
+
+Trial 0130 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 4
+dense_layer_2: 60
+lr: 0.0005277747456078653
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017674345523118973
+
+Trial 0352 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 10
+dense_layer_2: 52
+lr: 0.0006065070708335181
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017675738781690598
+
+Trial 0247 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 4
+dense_layer_2: 60
+lr: 0.0005277747456078653
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0162
+Score: 0.0176759772002697
+
+Trial 0566 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 4
+dense_layer_2: 56
+lr: 0.004299050680552859
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017676226794719696
+
+Trial 0043 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 2
+dense_layer_2: 40
+lr: 0.0011554004293724857
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017676424235105515
+
+Trial 0034 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 6
+dense_layer_2: 56
+lr: 0.0007608211695617264
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017678476870059967
+
+Trial 0521 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 5
+dense_layer_2: 60
+lr: 0.0012437386044251203
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0488
+Score: 0.01767965778708458
+
+Trial 0426 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 4
+dense_layer_2: 24
+lr: 0.006849428305844978
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0382
+Score: 0.017679737880825996
+
+Trial 0229 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 7
+dense_layer_2: 60
+lr: 0.02493039694734109
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0155
+Score: 0.01768016442656517
+
+Trial 0061 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 8
+dense_layer_2: 4
+lr: 0.0036914506444917354
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017680346965789795
+
+Trial 0549 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.015060976526012255
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 5
+tuner/round: 4
+tuner/trial_id: 0544
+Score: 0.017681080847978592
+
+Trial 0242 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 4
+dense_layer_2: 60
+lr: 0.006975727655114008
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0176
+Score: 0.017681458964943886
+
+Trial 0145 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 12
+dense_layer_2: 40
+lr: 0.03892257668228935
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0028
+Score: 0.017682570964097977
+
+Trial 0206 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 10
+dense_layer_2: 24
+lr: 0.003537518609371205
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0045
+Score: 0.01768273115158081
+
+Trial 0238 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 1
+dense_layer_2: 28
+lr: 0.005916081251725983
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0185
+Score: 0.01768294908106327
+
+Trial 0377 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 7
+dense_layer_2: 36
+lr: 0.03414300365571262
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0289
+Score: 0.017684679478406906
+
+Trial 0605 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 4
+dense_layer_2: 56
+lr: 0.004299050680552859
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 4
+tuner/round: 3
+tuner/trial_id: 0598
+Score: 0.017684979364275932
+
+Trial 0442 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 9
+dense_layer_2: 16
+lr: 0.00010410074995087325
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 6
+tuner/round: 3
+tuner/trial_id: 0429
+Score: 0.01768503524363041
+
+Trial 0327 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 6
+dense_layer_2: 32
+lr: 0.0453650245112223
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.0176857840269804
+
+Trial 0594 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 1
+dense_layer_2: 16
+lr: 0.0028007332577344676
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0554
+Score: 0.017686186358332634
+
+Trial 0383 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 6
+dense_layer_2: 20
+lr: 0.0005059286838244467
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0310
+Score: 0.017686527222394943
+
+Trial 0468 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 14
+dense_layer_2: 20
+lr: 0.0012100927908991611
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017686903476715088
+
+Trial 0454 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 3
+dense_layer_2: 36
+lr: 0.00018235828354092127
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 6
+tuner/round: 5
+tuner/trial_id: 0451
+Score: 0.01768859103322029
+
+Trial 0157 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 6
+dense_layer_2: 52
+lr: 0.00017801162815935618
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0087
+Score: 0.017688648775219917
+
+Trial 0298 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 14
+dense_layer_2: 56
+lr: 0.0003025399884560565
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017689302563667297
+
+Trial 0511 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 4
+dense_layer_2: 16
+lr: 0.0022952785069731293
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0486
+Score: 0.01768953539431095
+
+Trial 0528 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 1
+dense_layer_2: 16
+lr: 0.0008379773586656663
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0499
+Score: 0.01768983155488968
+
+Trial 0509 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 24
+lr: 0.06292877805988815
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0494
+Score: 0.017690246924757957
+
+Trial 0560 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 13
+dense_layer_2: 60
+lr: 0.002813697226173568
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017690593376755714
+
+Trial 0538 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.00012587159057488265
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 5
+tuner/round: 2
+tuner/trial_id: 0527
+Score: 0.01769062876701355
+
+Trial 0212 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 36
+lr: 0.020302967202359155
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0139
+Score: 0.01769157499074936
+
+Trial 0496 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 7
+dense_layer_2: 32
+lr: 0.004436274317374155
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017691917717456818
+
+Trial 0654 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 14
+dense_layer_2: 56
+lr: 0.0006997859165657789
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.01769324019551277
+
+Trial 0392 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 7
+dense_layer_2: 44
+lr: 0.0002790266051799644
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0319
+Score: 0.017693934962153435
+
+Trial 0403 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 12
+dense_layer_2: 36
+lr: 0.020798149921164303
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0320
+Score: 0.017693953588604927
+
+Trial 0448 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 7
+dense_layer_2: 60
+lr: 0.043167942827933514
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 6
+tuner/round: 4
+tuner/trial_id: 0439
+Score: 0.017694462090730667
+
+Trial 0443 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 10
+dense_layer_2: 24
+lr: 0.007898720050559046
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 6
+tuner/round: 3
+tuner/trial_id: 0419
+Score: 0.01769579015672207
+
+Trial 0516 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 5
+dense_layer_2: 36
+lr: 0.0011064119879941126
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0469
+Score: 0.017696233466267586
+
+Trial 0178 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 7
+dense_layer_2: 56
+lr: 0.00011073698617898405
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0121
+Score: 0.017696645110845566
+
+Trial 0595 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 1
+dense_layer_2: 36
+lr: 0.0003672239234648079
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0574
+Score: 0.017696797847747803
+
+Trial 0526 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 8
+dense_layer_2: 28
+lr: 0.00040709295941032507
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0501
+Score: 0.017698151990771294
+
+Trial 0519 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 1
+dense_layer_2: 40
+lr: 0.0053590184628629235
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0459
+Score: 0.0176983755081892
+
+Trial 0079 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 12
+dense_layer_2: 44
+lr: 0.0005296076400036078
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01769927702844143
+
+Trial 0031 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.00048703265532136286
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.0176995899528265
+
+Trial 0504 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 6
+dense_layer_2: 16
+lr: 0.0018004769634862269
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.01769998110830784
+
+Trial 0272 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 7
+dense_layer_2: 60
+lr: 0.02493039694734109
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 7
+tuner/round: 4
+tuner/trial_id: 0269
+Score: 0.01770000159740448
+
+Trial 0195 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 3
+dense_layer_2: 56
+lr: 0.002272538844102245
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0106
+Score: 0.01770053431391716
+
+Trial 0005 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 8
+dense_layer_2: 56
+lr: 0.002895197685172625
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01770147681236267
+
+Trial 0682 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 2
+dense_layer_2: 24
+lr: 0.0006478805858350568
+tuner/epochs: 200
+tuner/initial_epoch: 0
+tuner/bracket: 0
+tuner/round: 0
+Score: 0.01770169474184513
+
+Trial 0163 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 2
+dense_layer_2: 40
+lr: 0.0011554004293724857
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0043
+Score: 0.017701826989650726
+
+Trial 0661 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 6
+dense_layer_2: 32
+lr: 0.0002020442744908531
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 2
+tuner/round: 1
+tuner/trial_id: 0651
+Score: 0.017701977863907814
+
+Trial 0276 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 12
+dense_layer_2: 44
+lr: 0.0005296076400036078
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 7
+tuner/round: 4
+tuner/trial_id: 0264
+Score: 0.01770230010151863
+
+Trial 0113 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 10
+dense_layer_2: 32
+lr: 0.1555450083821522
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01770247332751751
+
+Trial 0577 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 2
+dense_layer_2: 16
+lr: 0.0008764062303375351
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.01770314760506153
+
+Trial 0421 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 11
+dense_layer_2: 24
+lr: 0.06666629260464667
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0381
+Score: 0.017703302204608917
+
+Trial 0444 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 6
+dense_layer_2: 20
+lr: 0.0005059286838244467
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 6
+tuner/round: 3
+tuner/trial_id: 0434
+Score: 0.017703302204608917
+
+Trial 0624 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 8
+dense_layer_2: 16
+lr: 0.00041086397558538643
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.017703460529446602
+
+Trial 0686 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 1
+dense_layer_2: 12
+lr: 0.003101533633667971
+tuner/epochs: 200
+tuner/initial_epoch: 0
+tuner/bracket: 0
+tuner/round: 0
+Score: 0.01770351640880108
+
+Trial 0062 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 11
+dense_layer_2: 36
+lr: 0.06852083106761248
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017703818157315254
+
+Trial 0185 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 1
+dense_layer_2: 28
+lr: 0.005916081251725983
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0011
+Score: 0.017704665660858154
+
+Trial 0425 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 11
+dense_layer_2: 20
+lr: 0.0003330804103556569
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0387
+Score: 0.01770559512078762
+
+Trial 0209 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 3
+dense_layer_2: 36
+lr: 0.09987482604134149
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0125
+Score: 0.01770622469484806
+
+Trial 0003 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 14
+dense_layer_2: 24
+lr: 0.00020711876277015162
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01770727150142193
+
+Trial 0312 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 10
+dense_layer_2: 24
+lr: 0.007898720050559046
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01770770363509655
+
+Trial 0359 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 13
+dense_layer_2: 12
+lr: 0.14142990611306805
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01770787686109543
+
+Trial 0503 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 10
+dense_layer_2: 28
+lr: 0.005329942448391463
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017708132043480873
+
+Trial 0524 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 6
+dense_layer_2: 16
+lr: 0.0018004769634862269
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0504
+Score: 0.017708351835608482
+
+Trial 0364 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 10
+dense_layer_2: 24
+lr: 0.00042899692095052234
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017708398401737213
+
+Trial 0615 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 14
+dense_layer_2: 16
+lr: 0.0019222046495052266
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.017709502950310707
+
+Trial 0446 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.022939970651017542
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 6
+tuner/round: 4
+tuner/trial_id: 0435
+Score: 0.01770991086959839
+
+Trial 0611 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 4
+dense_layer_2: 52
+lr: 0.00019072248668392926
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.017710357904434204
+
+Trial 0593 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 2
+dense_layer_2: 16
+lr: 0.0008764062303375351
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0577
+Score: 0.01771061308681965
+
+Trial 0373 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 6
+dense_layer_2: 16
+lr: 0.03091880055131341
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0302
+Score: 0.017711423337459564
+
+Trial 0638 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 15
+dense_layer_2: 56
+lr: 0.00010448886329256202
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 3
+tuner/round: 2
+tuner/trial_id: 0633
+Score: 0.01771165058016777
+
+Trial 0639 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 13
+dense_layer_2: 36
+lr: 0.0008642267145987646
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 3
+tuner/round: 2
+tuner/trial_id: 0636
+Score: 0.017711903899908066
+
+Trial 0144 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 6
+dense_layer_2: 40
+lr: 0.10519485742558497
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0084
+Score: 0.017712248489260674
+
+Trial 0029 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 8
+dense_layer_2: 32
+lr: 0.0487892819549149
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017712296918034554
+
+Trial 0582 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 12
+dense_layer_2: 48
+lr: 0.06196153335264722
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0579
+Score: 0.01771295629441738
+
+Trial 0108 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 4
+dense_layer_2: 48
+lr: 0.004238517805599747
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017712997272610664
+
+Trial 0453 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 7
+dense_layer_2: 36
+lr: 0.03414300365571262
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 6
+tuner/round: 5
+tuner/trial_id: 0449
+Score: 0.017713278532028198
+
+Trial 0307 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 11
+dense_layer_2: 20
+lr: 0.00023462970016826113
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017713526263833046
+
+Trial 0306 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 1
+dense_layer_2: 8
+lr: 0.0017495350984063217
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017714407294988632
+
+Trial 0554 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 1
+dense_layer_2: 16
+lr: 0.0028007332577344676
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017714476212859154
+
+Trial 0283 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 4
+dense_layer_2: 60
+lr: 0.0005277747456078653
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 7
+tuner/round: 5
+tuner/trial_id: 0275
+Score: 0.01771499216556549
+
+Trial 0408 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 11
+dense_layer_2: 44
+lr: 0.0012504262150251461
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0317
+Score: 0.01771533116698265
+
+Trial 0047 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 15
+dense_layer_2: 36
+lr: 0.0003022342306867771
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01771615259349346
+
+Trial 0235 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 7
+dense_layer_2: 56
+lr: 0.00011073698617898405
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0178
+Score: 0.01771642081439495
+
+Trial 0501 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 8
+dense_layer_2: 28
+lr: 0.00040709295941032507
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.01771644875407219
+
+Trial 0279 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 15
+dense_layer_2: 24
+lr: 0.036632814323135365
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 7
+tuner/round: 5
+tuner/trial_id: 0271
+Score: 0.017716744914650917
+
+Trial 0244 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 5
+dense_layer_2: 12
+lr: 0.00012205451790122185
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0187
+Score: 0.017717424780130386
+
+Trial 0649 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 14
+dense_layer_2: 40
+lr: 0.002476783009042674
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.01772068254649639
+
+Trial 0017 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.03792193321512394
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01772075518965721
+
+Trial 0192 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.00027265762564957126
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0058
+Score: 0.01772090047597885
+
+Trial 0176 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 4
+dense_layer_2: 60
+lr: 0.006975727655114008
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0070
+Score: 0.017721889540553093
+
+Trial 0574 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 1
+dense_layer_2: 36
+lr: 0.0003672239234648079
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.01772220991551876
+
+Trial 0320 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 12
+dense_layer_2: 36
+lr: 0.020798149921164303
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017723137512803078
+
+Trial 0376 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 1
+dense_layer_2: 44
+lr: 0.19179338799826853
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0356
+Score: 0.017723921686410904
+
+Trial 0070 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 4
+dense_layer_2: 60
+lr: 0.006975727655114008
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017724458128213882
+
+Trial 0335 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 15
+dense_layer_2: 28
+lr: 0.00041843907209497457
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017724476754665375
+
+Trial 0431 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 10
+dense_layer_2: 24
+lr: 0.00042899692095052234
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0400
+Score: 0.01772473193705082
+
+Trial 0348 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 15
+dense_layer_2: 28
+lr: 0.0008561545772838867
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017724867910146713
+
+Trial 0547 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 4
+dense_layer_2: 16
+lr: 0.021388585536361845
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 5
+tuner/round: 4
+tuner/trial_id: 0543
+Score: 0.01772490330040455
+
+Trial 0167 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.00048703265532136286
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0031
+Score: 0.017725767567753792
+
+Trial 0470 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.00012587159057488265
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017726141959428787
+
+Trial 0499 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 1
+dense_layer_2: 16
+lr: 0.0008379773586656663
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.01772630400955677
+
+Trial 0030 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 2
+dense_layer_2: 40
+lr: 0.0007506637795351596
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01772785373032093
+
+Trial 0680 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 6
+dense_layer_2: 48
+lr: 0.00939996473272952
+tuner/epochs: 200
+tuner/initial_epoch: 0
+tuner/bracket: 0
+tuner/round: 0
+Score: 0.017729656770825386
+
+Trial 0471 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 12
+dense_layer_2: 12
+lr: 0.0007359324696831136
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.01773088425397873
+
+Trial 0525 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 10
+dense_layer_2: 28
+lr: 0.005329942448391463
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0503
+Score: 0.01773098297417164
+
+Trial 0187 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 5
+dense_layer_2: 12
+lr: 0.00012205451790122185
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0114
+Score: 0.01773112453520298
+
+Trial 0561 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 2
+dense_layer_2: 20
+lr: 0.003608594164812847
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017731504514813423
+
+Trial 0183 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 56
+lr: 0.0003906857576488224
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0066
+Score: 0.017732609063386917
+
+Trial 0153 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 9
+dense_layer_2: 32
+lr: 0.02968459633616645
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0135
+Score: 0.01773296482861042
+
+Trial 0121 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 7
+dense_layer_2: 56
+lr: 0.00011073698617898405
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017733044922351837
+
+Trial 0074 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 5
+dense_layer_2: 60
+lr: 0.024060178631191968
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017733052372932434
+
+Trial 0162 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 4
+dense_layer_2: 60
+lr: 0.0005277747456078653
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0130
+Score: 0.01773323491215706
+
+Trial 0685 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 15
+dense_layer_2: 32
+lr: 0.0032764619102414586
+tuner/epochs: 200
+tuner/initial_epoch: 0
+tuner/bracket: 0
+tuner/round: 0
+Score: 0.017734002321958542
+
+Trial 0535 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 14
+dense_layer_2: 20
+lr: 0.0012100927908991611
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 5
+tuner/round: 2
+tuner/trial_id: 0522
+Score: 0.01773400790989399
+
+Trial 0131 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 10
+dense_layer_2: 20
+lr: 0.03711322182892042
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01773407682776451
+
+Trial 0404 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 15
+dense_layer_2: 28
+lr: 0.00041843907209497457
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0335
+Score: 0.017734384164214134
+
+Trial 0510 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 10
+dense_layer_2: 16
+lr: 0.011451683533604205
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0463
+Score: 0.017734481021761894
+
+Trial 0358 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 14
+dense_layer_2: 44
+lr: 0.00025121494297868216
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017735032364726067
+
+Trial 0051 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 6
+dense_layer_2: 16
+lr: 0.003975020788914373
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017735090106725693
+
+Trial 0099 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 5
+dense_layer_2: 20
+lr: 0.0018910885758968623
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017736341804265976
+
+Trial 0179 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 5
+dense_layer_2: 60
+lr: 0.024060178631191968
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0074
+Score: 0.01773654855787754
+
+Trial 0586 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 12
+dense_layer_2: 12
+lr: 0.00010381380311929732
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0568
+Score: 0.017736611887812614
+
+Trial 0285 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 5
+dense_layer_2: 60
+lr: 0.024060178631191968
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 7
+tuner/round: 6
+tuner/trial_id: 0280
+Score: 0.017737101763486862
+
+Trial 0553 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 2
+dense_layer_2: 32
+lr: 0.2550142955224397
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.01773746684193611
+
+Trial 0428 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 11
+dense_layer_2: 20
+lr: 0.00023462970016826113
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0401
+Score: 0.01774081401526928
+
+Trial 0402 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 1
+dense_layer_2: 8
+lr: 0.0017495350984063217
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0306
+Score: 0.017741579562425613
+
+Trial 0324 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 11
+dense_layer_2: 32
+lr: 0.00016411443960191697
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01774159073829651
+
+Trial 0168 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 8
+dense_layer_2: 56
+lr: 0.002895197685172625
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0005
+Score: 0.017744047567248344
+
+Trial 0632 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 12
+dense_layer_2: 16
+lr: 0.03460710685821207
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 3
+tuner/round: 1
+tuner/trial_id: 0622
+Score: 0.01774565689265728
+
+Trial 0066 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 56
+lr: 0.0003906857576488224
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01774638704955578
+
+Trial 0245 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 56
+lr: 0.0003906857576488224
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0183
+Score: 0.01774699054658413
+
+Trial 0254 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 13
+dense_layer_2: 52
+lr: 0.029375342467115567
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0227
+Score: 0.017748061567544937
+
+Trial 0261 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.03792193321512394
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0218
+Score: 0.01774856634438038
+
+Trial 0589 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 7
+dense_layer_2: 4
+lr: 0.005436402069675584
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0557
+Score: 0.017749879509210587
+
+Trial 0232 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 10
+dense_layer_2: 24
+lr: 0.003537518609371205
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0206
+Score: 0.017750412225723267
+
+Trial 0250 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 5
+dense_layer_2: 20
+lr: 0.00012901888244893855
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0202
+Score: 0.017750892788171768
+
+Trial 0464 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 10
+dense_layer_2: 28
+lr: 0.007896413013912303
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.01775137335062027
+
+Trial 0287 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 6
+dense_layer_2: 40
+lr: 0.10519485742558497
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 7
+tuner/round: 7
+tuner/trial_id: 0284
+Score: 0.01775285042822361
+
+Trial 0202 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 5
+dense_layer_2: 20
+lr: 0.00012901888244893855
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0069
+Score: 0.01775324158370495
+
+Trial 0563 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 1
+dense_layer_2: 28
+lr: 0.001695838188302641
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.01775338500738144
+
+Trial 0552 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 14
+dense_layer_2: 32
+lr: 0.018066616790076144
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.01775430515408516
+
+Trial 0236 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 3
+dense_layer_2: 56
+lr: 0.002272538844102245
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0195
+Score: 0.017754871398210526
+
+Trial 0643 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 12
+dense_layer_2: 16
+lr: 0.03460710685821207
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 3
+tuner/round: 3
+tuner/trial_id: 0641
+Score: 0.017755117267370224
+
+Trial 0286 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 4
+dense_layer_2: 60
+lr: 0.0005277747456078653
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 7
+tuner/round: 6
+tuner/trial_id: 0283
+Score: 0.017757272347807884
+
+Trial 0174 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 15
+dense_layer_2: 36
+lr: 0.0003022342306867771
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0047
+Score: 0.017757678404450417
+
+Trial 0317 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 11
+dense_layer_2: 44
+lr: 0.0012504262150251461
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017758598551154137
+
+Trial 0205 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 6
+dense_layer_2: 40
+lr: 0.002449484792948935
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0075
+Score: 0.017759593203663826
+
+Trial 0412 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 2
+dense_layer_2: 36
+lr: 0.0007323458147810467
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0304
+Score: 0.017759956419467926
+
+Trial 0533 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 6
+dense_layer_2: 48
+lr: 0.06542096781193747
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 5
+tuner/round: 2
+tuner/trial_id: 0505
+Score: 0.017760824412107468
+
+Trial 0650 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 6
+dense_layer_2: 16
+lr: 0.001100648664771539
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.017761385068297386
+
+Trial 0296 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 1
+dense_layer_2: 12
+lr: 0.003367086382812307
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01776166260242462
+
+Trial 0332 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 44
+lr: 0.010811655541673893
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017762720584869385
+
+Trial 0417 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 11
+dense_layer_2: 32
+lr: 0.00016411443960191697
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0407
+Score: 0.017764125019311905
+
+Trial 0018 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 13
+dense_layer_2: 52
+lr: 0.029375342467115567
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017764221876859665
+
+Trial 0011 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 1
+dense_layer_2: 28
+lr: 0.005916081251725983
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017764685675501823
+
+Trial 0334 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 4
+dense_layer_2: 28
+lr: 0.0022633825629656203
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017764780670404434
+
+Trial 0033 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 3
+dense_layer_2: 48
+lr: 0.00018455852586633282
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017764847725629807
+
+Trial 0628 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 1
+dense_layer_2: 56
+lr: 0.0344227398331205
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 3
+tuner/round: 1
+tuner/trial_id: 0620
+Score: 0.017764905467629433
+
+Trial 0424 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 10
+dense_layer_2: 4
+lr: 0.0002817419964986374
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0379
+Score: 0.01776549592614174
+
+Trial 0489 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 10
+dense_layer_2: 12
+lr: 0.0020917535037547575
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017765669152140617
+
+Trial 0304 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 2
+dense_layer_2: 36
+lr: 0.0007323458147810467
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01776580885052681
+
+Trial 0321 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 3
+dense_layer_2: 24
+lr: 0.03692702787334358
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017766611650586128
+
+Trial 0114 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 5
+dense_layer_2: 12
+lr: 0.00012205451790122185
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017767339944839478
+
+Trial 0124 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 15
+dense_layer_2: 4
+lr: 0.017073021751956775
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017767392098903656
+
+Trial 0241 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.00027265762564957126
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0192
+Score: 0.017768321558833122
+
+Trial 0523 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 7
+dense_layer_2: 32
+lr: 0.004436274317374155
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0496
+Score: 0.017768334597349167
+
+Trial 0226 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 8
+dense_layer_2: 40
+lr: 0.00023151715228710208
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0151
+Score: 0.017770498991012573
+
+Trial 0623 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 15
+dense_layer_2: 44
+lr: 0.0019759368452653787
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.017771705985069275
+
+Trial 0331 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 12
+dense_layer_2: 40
+lr: 0.0002500991618836612
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017771776765584946
+
+Trial 0397 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 14
+dense_layer_2: 56
+lr: 0.0003025399884560565
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0298
+Score: 0.01777203194797039
+
+Trial 0132 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 7
+dense_layer_2: 36
+lr: 0.00156375498349469
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017772067338228226
+
+Trial 0461 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 7
+dense_layer_2: 60
+lr: 0.00278291343377836
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.01777321845293045
+
+Trial 0518 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 2
+dense_layer_2: 8
+lr: 0.007882410634789746
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0474
+Score: 0.017773475497961044
+
+Trial 0498 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 15
+dense_layer_2: 32
+lr: 0.08120163931902522
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017773594707250595
+
+Trial 0259 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 10
+dense_layer_2: 44
+lr: 0.00048703265532136286
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0243
+Score: 0.017773840576410294
+
+Trial 0159 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 11
+dense_layer_2: 56
+lr: 0.0403802440956854
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0042
+Score: 0.01777428202331066
+
+Trial 0186 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 3
+dense_layer_2: 48
+lr: 0.00018455852586633282
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0033
+Score: 0.017777465283870697
+
+Trial 0161 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 2
+dense_layer_2: 32
+lr: 0.0005417899839182101
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0022
+Score: 0.017778098583221436
+
+Trial 0430 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 15
+dense_layer_2: 28
+lr: 0.0008561545772838867
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0405
+Score: 0.017779653891921043
+
+Trial 0237 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 2
+dense_layer_2: 40
+lr: 0.0011554004293724857
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0163
+Score: 0.017779691144824028
+
+Trial 0681 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 1
+dense_layer_2: 32
+lr: 0.00026626363123426785
+tuner/epochs: 200
+tuner/initial_epoch: 0
+tuner/bracket: 0
+tuner/round: 0
+Score: 0.017780615016818047
+
+Trial 0555 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 12
+dense_layer_2: 12
+lr: 0.007279403182232127
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017781725153326988
+
+Trial 0050 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 14
+dense_layer_2: 40
+lr: 0.0004968227437125636
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017782123759388924
+
+Trial 0393 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 5
+dense_layer_2: 36
+lr: 0.0011266461758695776
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0350
+Score: 0.01778281107544899
+
+Trial 0154 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 4
+dense_layer_2: 12
+lr: 0.0028362950929491162
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0056
+Score: 0.01778295822441578
+
+Trial 0190 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 14
+dense_layer_2: 40
+lr: 0.0004968227437125636
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0050
+Score: 0.017783792689442635
+
+Trial 0204 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 4
+dense_layer_2: 44
+lr: 0.00024951197320944424
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0118
+Score: 0.017785601317882538
+
+Trial 0189 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 7
+dense_layer_2: 36
+lr: 0.00156375498349469
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0132
+Score: 0.01778637245297432
+
+Trial 0001 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 13
+dense_layer_2: 16
+lr: 0.08007995497802634
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017787141725420952
+
+Trial 0480 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 12
+dense_layer_2: 8
+lr: 0.0003473678433740527
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017787834629416466
+
+Trial 0562 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 1
+dense_layer_2: 48
+lr: 0.001405084764530165
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.01778840832412243
+
+Trial 0282 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 15
+dense_layer_2: 36
+lr: 0.0003022342306867771
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 7
+tuner/round: 5
+tuner/trial_id: 0274
+Score: 0.017789015546441078
+
+Trial 0477 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 4
+dense_layer_2: 32
+lr: 0.0001909116236190611
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017790663987398148
+
+Trial 0588 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 12
+dense_layer_2: 4
+lr: 0.0004059307519351239
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0559
+Score: 0.017792293801903725
+
+Trial 0409 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 1
+dense_layer_2: 12
+lr: 0.003367086382812307
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0296
+Score: 0.01779332011938095
+
+Trial 0629 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 6
+dense_layer_2: 44
+lr: 0.02866653751154164
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 3
+tuner/round: 1
+tuner/trial_id: 0612
+Score: 0.01779392547905445
+
+Trial 0601 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 11
+dense_layer_2: 48
+lr: 0.004428016773515589
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 4
+tuner/round: 2
+tuner/trial_id: 0590
+Score: 0.01779436133801937
+
+Trial 0337 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 5
+dense_layer_2: 44
+lr: 0.0002667774155316275
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01779579371213913
+
+Trial 0058 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.00027265762564957126
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017796901986002922
+
+Trial 0316 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 10
+dense_layer_2: 32
+lr: 0.04182978156886526
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01779787801206112
+
+Trial 0077 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 4
+dense_layer_2: 28
+lr: 0.006645052385977275
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01779906265437603
+
+Trial 0675 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 6
+dense_layer_2: 48
+lr: 0.06474235495441416
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 1
+tuner/round: 1
+tuner/trial_id: 0671
+Score: 0.01780015043914318
+
+Trial 0473 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 12
+dense_layer_2: 52
+lr: 0.0035577649893700812
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017800873145461082
+
+Trial 0644 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 12
+dense_layer_2: 32
+lr: 0.00032604934706044854
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 3
+tuner/round: 3
+tuner/trial_id: 0640
+Score: 0.017803765833377838
+
+Trial 0389 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 12
+dense_layer_2: 20
+lr: 0.05081982303663561
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0303
+Score: 0.017805663868784904
+
+Trial 0305 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 3
+dense_layer_2: 44
+lr: 0.00014010796436399048
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017806120216846466
+
+Trial 0230 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 20
+lr: 0.016356125898069552
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0214
+Score: 0.017807627096772194
+
+Trial 0239 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 3
+dense_layer_2: 36
+lr: 0.09987482604134149
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0209
+Score: 0.017807694151997566
+
+Trial 0438 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 10
+dense_layer_2: 56
+lr: 0.00021037451102716564
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 6
+tuner/round: 3
+tuner/trial_id: 0422
+Score: 0.017808115109801292
+
+Trial 0257 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 9
+dense_layer_2: 32
+lr: 0.02968459633616645
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0246
+Score: 0.01781114749610424
+
+Trial 0098 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 15
+dense_layer_2: 52
+lr: 0.004351059428354155
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017811333760619164
+
+Trial 0106 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 3
+dense_layer_2: 56
+lr: 0.002272538844102245
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01781502366065979
+
+Trial 0546 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 10
+dense_layer_2: 40
+lr: 0.00033970134812212816
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 5
+tuner/round: 3
+tuner/trial_id: 0532
+Score: 0.017816010862588882
+
+Trial 0370 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 10
+dense_layer_2: 56
+lr: 0.004205653339260307
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017816420644521713
+
+Trial 0014 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 5
+dense_layer_2: 16
+lr: 0.0012444059287567873
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01781645230948925
+
+Trial 0199 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.007013467900636734
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0006
+Score: 0.017817093059420586
+
+Trial 0445 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 4
+dense_layer_2: 24
+lr: 0.006849428305844978
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 6
+tuner/round: 3
+tuner/trial_id: 0426
+Score: 0.017817867919802666
+
+Trial 0363 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 15
+dense_layer_2: 52
+lr: 0.00011602473013553252
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01781843602657318
+
+Trial 0416 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 6
+dense_layer_2: 32
+lr: 0.0453650245112223
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0396
+Score: 0.017820343375205994
+
+Trial 0369 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 5
+dense_layer_2: 52
+lr: 0.015596714578948602
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01782303862273693
+
+Trial 0220 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 8
+dense_layer_2: 24
+lr: 0.03684848909999194
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0148
+Score: 0.01782497763633728
+
+Trial 0152 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 2
+dense_layer_2: 28
+lr: 0.12180087942296168
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0134
+Score: 0.01782788150012493
+
+Trial 0252 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 12
+dense_layer_2: 40
+lr: 0.03892257668228935
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0231
+Score: 0.017830412834882736
+
+Trial 0194 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 15
+dense_layer_2: 52
+lr: 0.004351059428354155
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0098
+Score: 0.017835494130849838
+
+Trial 0385 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 11
+dense_layer_2: 20
+lr: 0.00012630912513284312
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0329
+Score: 0.01783672347664833
+
+Trial 0200 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 2
+dense_layer_2: 40
+lr: 0.0009204722450409242
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0129
+Score: 0.01783682405948639
+
+Trial 0353 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 2
+dense_layer_2: 24
+lr: 0.00155862916523137
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01783738285303116
+
+Trial 0038 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 3
+dense_layer_2: 56
+lr: 0.34782954025631413
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017839273437857628
+
+Trial 0201 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 6
+dense_layer_2: 56
+lr: 0.00182894914311348
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0000
+Score: 0.01784287579357624
+
+Trial 0217 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 10
+dense_layer_2: 20
+lr: 0.03711322182892042
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0180
+Score: 0.017842942848801613
+
+Trial 0110 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 12
+dense_layer_2: 40
+lr: 0.02399730114673691
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017843633890151978
+
+Trial 0177 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 2
+dense_layer_2: 40
+lr: 0.0007506637795351596
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0030
+Score: 0.017844142392277718
+
+Trial 0391 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 3
+dense_layer_2: 60
+lr: 0.057756200413569735
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0347
+Score: 0.01784716546535492
+
+Trial 0160 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 7
+dense_layer_2: 8
+lr: 0.0010191668155377597
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0046
+Score: 0.01784786768257618
+
+Trial 0492 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 15
+dense_layer_2: 16
+lr: 0.002172487170413737
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.01784803718328476
+
+Trial 0006 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.007013467900636734
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01784970425069332
+
+Trial 0129 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 2
+dense_layer_2: 40
+lr: 0.0009204722450409242
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017850538715720177
+
+Trial 0000 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 6
+dense_layer_2: 56
+lr: 0.00182894914311348
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017852317541837692
+
+Trial 0225 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 1
+dense_layer_2: 56
+lr: 0.23028927443395747
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0146
+Score: 0.017853528261184692
+
+Trial 0665 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 13
+dense_layer_2: 32
+lr: 0.09445583066925839
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 2
+tuner/round: 2
+tuner/trial_id: 0657
+Score: 0.01785748079419136
+
+Trial 0346 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 10
+dense_layer_2: 36
+lr: 0.007675461695388164
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01785786636173725
+
+Trial 0365 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 1
+dense_layer_2: 52
+lr: 0.05149134982812101
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01786261983215809
+
+Trial 0580 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 11
+dense_layer_2: 44
+lr: 0.2788160256841575
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.017867648974061012
+
+Trial 0069 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 5
+dense_layer_2: 20
+lr: 0.00012901888244893855
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01787066087126732
+
+Trial 0053 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 3
+dense_layer_2: 28
+lr: 0.005082474117861739
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017873277887701988
+
+Trial 0249 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 8
+dense_layer_2: 56
+lr: 0.002895197685172625
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0168
+Score: 0.017873287200927734
+
+Trial 0118 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 4
+dense_layer_2: 44
+lr: 0.00024951197320944424
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017882727086544037
+
+Trial 0506 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 3
+dense_layer_2: 20
+lr: 0.1257701846622558
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0484
+Score: 0.01788354106247425
+
+Trial 0299 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 1
+dense_layer_2: 60
+lr: 0.014946690073884208
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017884984612464905
+
+Trial 0075 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 6
+dense_layer_2: 40
+lr: 0.002449484792948935
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017885295674204826
+
+Trial 0170 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 11
+dense_layer_2: 36
+lr: 0.06852083106761248
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0062
+Score: 0.017893170937895775
+
+Trial 0410 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 44
+lr: 0.010811655541673893
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0332
+Score: 0.017894074320793152
+
+Trial 0467 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 15
+dense_layer_2: 16
+lr: 0.17472575566032397
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017894402146339417
+
+Trial 0411 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 4
+dense_layer_2: 28
+lr: 0.0022633825629656203
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0334
+Score: 0.017894964665174484
+
+Trial 0045 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 10
+dense_layer_2: 24
+lr: 0.003537518609371205
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01790490932762623
+
+Trial 0592 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 13
+dense_layer_2: 60
+lr: 0.002813697226173568
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 4
+tuner/round: 1
+tuner/trial_id: 0560
+Score: 0.01790783926844597
+
+Trial 0007 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 15
+dense_layer_2: 24
+lr: 0.036632814323135365
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01791093498468399
+
+Trial 0458 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 40
+lr: 0.26927314319276746
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017925066873431206
+
+Trial 0128 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 6
+dense_layer_2: 40
+lr: 0.00232038962990162
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017926454544067383
+
+Trial 0156 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 6
+dense_layer_2: 32
+lr: 0.06018683626059955
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0096
+Score: 0.01792786829173565
+
+Trial 0210 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 6
+dense_layer_2: 16
+lr: 0.0008780217335773351
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0023
+Score: 0.01792900077998638
+
+Trial 0125 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 3
+dense_layer_2: 36
+lr: 0.09987482604134149
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01793159916996956
+
+Trial 0406 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 14
+dense_layer_2: 44
+lr: 0.00025121494297868216
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0358
+Score: 0.017933601513504982
+
+Trial 0023 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 6
+dense_layer_2: 16
+lr: 0.0008780217335773351
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01794455014169216
+
+Trial 0133 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 4
+dense_layer_2: 8
+lr: 0.011055345992839458
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01794467866420746
+
+Trial 0354 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 4
+dense_layer_2: 48
+lr: 0.002041799208895111
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01794586144387722
+
+Trial 0139 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 36
+lr: 0.020302967202359155
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.017952032387256622
+
+Trial 0487 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 10
+dense_layer_2: 56
+lr: 0.005406473330350362
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.017953217029571533
+
+Trial 0311 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 2
+dense_layer_2: 36
+lr: 0.005516248610797607
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017956441268324852
+
+Trial 0193 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 4
+dense_layer_2: 28
+lr: 0.006645052385977275
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0077
+Score: 0.017957644537091255
+
+Trial 0413 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 3
+dense_layer_2: 24
+lr: 0.03692702787334358
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0321
+Score: 0.01795993186533451
+
+Trial 0414 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 11
+dense_layer_2: 36
+lr: 0.030748325007687885
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0374
+Score: 0.017967043444514275
+
+Trial 0367 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 8
+dense_layer_2: 52
+lr: 0.007727583725875503
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.017974378541111946
+
+Trial 0662 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 13
+dense_layer_2: 40
+lr: 0.0066749120640270535
+tuner/epochs: 100
+tuner/initial_epoch: 50
+tuner/bracket: 2
+tuner/round: 1
+tuner/trial_id: 0648
+Score: 0.017978306859731674
+
+Trial 0664 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 8
+dense_layer_2: 32
+lr: 0.06166691893089217
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 2
+tuner/round: 2
+tuner/trial_id: 0658
+Score: 0.01798636093735695
+
+Trial 0558 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 12
+dense_layer_2: 20
+lr: 0.015886142908884796
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.01798851415514946
+
+Trial 0088 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 15
+dense_layer_2: 20
+lr: 0.2414870668231547
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01799335703253746
+
+Trial 0037 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 20
+lr: 0.016356125898069552
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018001791089773178
+
+Trial 0142 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 13
+dense_layer_2: 12
+lr: 0.24474887115369603
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018007658421993256
+
+Trial 0656 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 9
+dense_layer_2: 16
+lr: 0.007518014823456175
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.018007731065154076
+
+Trial 0002 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 1
+dense_layer_2: 8
+lr: 0.0029111744139562177
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018009742721915245
+
+Trial 0169 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 10
+dense_layer_2: 32
+lr: 0.1555450083821522
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0113
+Score: 0.018011977896094322
+
+Trial 0258 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 6
+dense_layer_2: 56
+lr: 0.0007608211695617264
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0221
+Score: 0.018012138083577156
+
+Trial 0182 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 5
+dense_layer_2: 20
+lr: 0.0018910885758968623
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0099
+Score: 0.018014825880527496
+
+Trial 0539 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 5
+dense_layer_2: 60
+lr: 0.0012437386044251203
+tuner/epochs: 25
+tuner/initial_epoch: 13
+tuner/bracket: 5
+tuner/round: 2
+tuner/trial_id: 0521
+Score: 0.018021389842033386
+
+Trial 0432 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 10
+dense_layer_2: 52
+lr: 0.0006065070708335181
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 6
+tuner/round: 2
+tuner/trial_id: 0395
+Score: 0.018021902069449425
+
+Trial 0024 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 13
+dense_layer_2: 44
+lr: 0.004346943993947178
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018025627359747887
+
+Trial 0080 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 2
+dense_layer_2: 44
+lr: 0.024246213959695905
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018027624115347862
+
+Trial 0191 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 13
+dense_layer_2: 16
+lr: 0.08007995497802634
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0001
+Score: 0.01803216151893139
+
+Trial 0267 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 1
+dense_layer_2: 36
+lr: 0.020302967202359155
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 7
+tuner/round: 3
+tuner/trial_id: 0234
+Score: 0.018035119399428368
+
+Trial 0300 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 10
+dense_layer_2: 20
+lr: 0.004684051132128898
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.018057571724057198
+
+Trial 0380 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 15
+dense_layer_2: 32
+lr: 0.09198326376376792
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0292
+Score: 0.01805996522307396
+
+Trial 0341 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 2
+dense_layer_2: 56
+lr: 0.00017663354243598102
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01806524395942688
+
+Trial 0063 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 14
+dense_layer_2: 60
+lr: 0.1815079848828461
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01806563138961792
+
+Trial 0123 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 10
+dense_layer_2: 36
+lr: 0.005296855983160131
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01806757226586342
+
+Trial 0295 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 13
+dense_layer_2: 12
+lr: 0.004114439249574501
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01806792803108692
+
+Trial 0196 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 5
+dense_layer_2: 16
+lr: 0.0012444059287567873
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0014
+Score: 0.018080661073327065
+
+Trial 0520 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 10
+dense_layer_2: 52
+lr: 0.005597283319867509
+tuner/epochs: 13
+tuner/initial_epoch: 7
+tuner/bracket: 5
+tuner/round: 1
+tuner/trial_id: 0497
+Score: 0.018089041113853455
+
+Trial 0150 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 7
+dense_layer_2: 36
+lr: 0.02658958391056738
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0064
+Score: 0.0180906280875206
+
+Trial 0116 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 2
+dense_layer_2: 48
+lr: 0.00027091315139976334
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018093237653374672
+
+Trial 0215 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 13
+dense_layer_2: 12
+lr: 0.24474887115369603
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0142
+Score: 0.018101166933774948
+
+Trial 0322 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 15
+dense_layer_2: 28
+lr: 0.009797404173672697
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.018108755350112915
+
+Trial 0188 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 15
+dense_layer_2: 4
+lr: 0.017073021751956775
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0124
+Score: 0.018108785152435303
+
+Trial 0019 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 14
+dense_layer_2: 40
+lr: 0.019804864198338244
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018115324899554253
+
+Trial 0684 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 7
+dense_layer_2: 56
+lr: 0.6297362580630473
+tuner/epochs: 200
+tuner/initial_epoch: 0
+tuner/bracket: 0
+tuner/round: 0
+Score: 0.018119538202881813
+
+Trial 0082 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 14
+dense_layer_2: 28
+lr: 0.0019490079439705463
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018125109374523163
+
+Trial 0630 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 5
+dense_layer_2: 24
+lr: 0.01812146693055081
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 3
+tuner/round: 1
+tuner/trial_id: 0626
+Score: 0.01812596060335636
+
+Trial 0008 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 11
+dense_layer_2: 52
+lr: 0.03231452758902372
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01813802309334278
+
+Trial 0181 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 6
+dense_layer_2: 16
+lr: 0.003975020788914373
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0051
+Score: 0.01814141497015953
+
+Trial 0089 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 11
+dense_layer_2: 24
+lr: 0.19939561372357975
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01815367490053177
+
+Trial 0010 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 12
+dense_layer_2: 32
+lr: 0.0028848906762224194
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01816021464765072
+
+Trial 0085 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 15
+dense_layer_2: 60
+lr: 0.007174948950517886
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01816781982779503
+
+Trial 0308 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 13
+dense_layer_2: 48
+lr: 0.40059497963071133
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.018168723210692406
+
+Trial 0339 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 11
+dense_layer_2: 44
+lr: 0.014720903930840022
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.01817293092608452
+
+Trial 0039 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 3
+dense_layer_2: 16
+lr: 0.002594455490274377
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01817932538688183
+
+Trial 0054 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 13
+dense_layer_2: 28
+lr: 0.009790957295509493
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01818057708442211
+
+Trial 0105 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 13
+dense_layer_2: 44
+lr: 0.0023466878568006943
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018185922876000404
+
+Trial 0219 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 12
+dense_layer_2: 40
+lr: 0.02399730114673691
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 7
+tuner/round: 2
+tuner/trial_id: 0198
+Score: 0.018201833590865135
+
+Trial 0044 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 15
+dense_layer_2: 20
+lr: 0.03707873410868616
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018216559663414955
+
+Trial 0211 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 4
+dense_layer_2: 8
+lr: 0.011055345992839458
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0133
+Score: 0.018230130895972252
+
+Trial 0103 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 8
+dense_layer_2: 16
+lr: 0.006931931667151131
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018268445506691933
+
+Trial 0173 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 4
+dense_layer_2: 48
+lr: 0.004238517805599747
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0108
+Score: 0.01827007159590721
+
+Trial 0111 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 4
+dense_layer_2: 60
+lr: 0.04353604738423072
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01827763207256794
+
+Trial 0083 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 9
+dense_layer_2: 40
+lr: 0.00039869606917906485
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018290573731064796
+
+Trial 0631 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 10
+dense_layer_2: 28
+lr: 0.39587153842971584
+tuner/epochs: 50
+tuner/initial_epoch: 25
+tuner/bracket: 3
+tuner/round: 1
+tuner/trial_id: 0619
+Score: 0.018290700390934944
+
+Trial 0127 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 8
+dense_layer_2: 8
+lr: 0.015626675763474387
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01832309551537037
+
+Trial 0399 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 13
+dense_layer_2: 12
+lr: 0.14142990611306805
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0359
+Score: 0.018325364217162132
+
+Trial 0081 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 3
+dense_layer_2: 20
+lr: 0.00013502498063615594
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018338102847337723
+
+Trial 0025 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 15
+dense_layer_2: 28
+lr: 0.0015341114894963017
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01837417669594288
+
+Trial 0126 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 11
+dense_layer_2: 56
+lr: 0.19493849837931584
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018376825377345085
+
+Trial 0015 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 11
+dense_layer_2: 24
+lr: 0.001088894246201702
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018394486978650093
+
+Trial 0078 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 12
+dense_layer_2: 48
+lr: 0.00448969820835739
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018400590866804123
+
+Trial 0326 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 10
+dense_layer_2: 36
+lr: 0.1403300662402783
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.018411440774798393
+
+Trial 0013 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 8
+dense_layer_2: 44
+lr: 0.3023879768366328
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018434904515743256
+
+Trial 0165 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 8
+dense_layer_2: 4
+lr: 0.0036914506444917354
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0061
+Score: 0.018514953553676605
+
+Trial 0208 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 6
+dense_layer_2: 40
+lr: 0.00232038962990162
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0128
+Score: 0.018516704440116882
+
+Trial 0293 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 12
+dense_layer_2: 48
+lr: 0.2729051055642424
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.018572280183434486
+
+Trial 0197 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 3
+dense_layer_2: 56
+lr: 0.34782954025631413
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0038
+Score: 0.01862972602248192
+
+Trial 0040 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 9
+dense_layer_2: 40
+lr: 0.32883678576397857
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01864032819867134
+
+Trial 0394 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 3
+dense_layer_2: 56
+lr: 0.07559607779712685
+tuner/epochs: 7
+tuner/initial_epoch: 4
+tuner/bracket: 6
+tuner/round: 1
+tuner/trial_id: 0357
+Score: 0.01872478425502777
+
+Trial 0149 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 4
+dense_layer_2: 20
+lr: 0.35935833671003375
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0090
+Score: 0.01873139850795269
+
+Trial 0035 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 2
+dense_layer_2: 12
+lr: 0.014600055873585422
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.018736906349658966
+
+Trial 0203 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 3
+dense_layer_2: 28
+lr: 0.005082474117861739
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0053
+Score: 0.018802715465426445
+
+Trial 0141 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 3
+dense_layer_2: 40
+lr: 0.23472814645190784
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01901226118206978
+
+Trial 0104 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 8
+dense_layer_2: 16
+lr: 0.01394576143092092
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.01918671280145645
+
+Trial 0147 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 6
+dense_layer_2: 48
+lr: 0.03792613338893929
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0052
+Score: 0.019205108284950256
+
+Trial 0107 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 10
+dense_layer_2: 40
+lr: 0.0033085694432017413
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.019275007769465446
+
+Trial 0117 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 15
+dense_layer_2: 12
+lr: 0.005675545485005458
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.019304834306240082
+
+Trial 0009 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 3
+dense_layer_2: 16
+lr: 0.021399650637077224
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.02037988044321537
+
+Trial 0338 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 8
+dense_layer_2: 24
+lr: 0.27421264808960577
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.02071954868733883
+
+Trial 0291 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 9
+dense_layer_2: 48
+lr: 0.24753025051469377
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.02095298282802105
+
+Trial 0100 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 10
+dense_layer_2: 60
+lr: 0.3157742234824886
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.023024575784802437
+
+Trial 0213 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 15
+dense_layer_2: 20
+lr: 0.2414870668231547
+tuner/epochs: 4
+tuner/initial_epoch: 2
+tuner/bracket: 7
+tuner/round: 1
+tuner/trial_id: 0088
+Score: 0.023517778143286705
+
+Trial 0687 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 11
+dense_layer_2: 56
+lr: 0.28119521928798086
+tuner/epochs: 200
+tuner/initial_epoch: 0
+tuner/bracket: 0
+tuner/round: 0
+Score: 0.027959175407886505
+
+Trial 0678 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 7
+dense_layer_2: 8
+lr: 0.024145121872881405
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 1
+tuner/round: 1
+tuner/trial_id: 0668
+Score: 0.05864715203642845
+
+Trial 0668 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 7
+dense_layer_2: 8
+lr: 0.024145121872881405
+tuner/epochs: 100
+tuner/initial_epoch: 0
+tuner/bracket: 1
+tuner/round: 0
+Score: 0.058660998940467834
+
+Trial 0460 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 12
+dense_layer_2: 8
+lr: 0.017204733781724504
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.05870272219181061
+
+Trial 0093 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 11
+dense_layer_2: 8
+lr: 0.06298444369724249
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.05881756916642189
+
+Trial 0342 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 11
+dense_layer_2: 16
+lr: 0.4667584084801265
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.05881951004266739
+
+Trial 0020 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 1
+dense_layer_2: 8
+lr: 0.0026292527439113456
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.058821529150009155
+
+Trial 0036 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 11
+dense_layer_2: 8
+lr: 0.0008312914854948164
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.05882846936583519
+
+Trial 0057 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 3
+dense_layer_2: 4
+lr: 0.002816074546828989
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.05885360762476921
+
+Trial 0361 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 8
+dense_layer_2: 56
+lr: 0.3193646254982836
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.05889752879738808
+
+Trial 0021 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 10
+dense_layer_2: 8
+lr: 0.011665992705498342
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.058921657502651215
+
+Trial 0371 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 15
+dense_layer_2: 8
+lr: 0.027638259948335346
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.058926988393068314
+
+Trial 0049 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 7
+dense_layer_2: 56
+lr: 0.39963184840099547
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.05897284671664238
+
+Trial 0112 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 5
+dense_layer_2: 24
+lr: 0.27479275507080925
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.059513937681913376
+
+Trial 0140 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 8
+dense_layer_2: 4
+lr: 0.011626515434251857
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.06010308489203453
+
+Trial 0137 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 13
+dense_layer_2: 12
+lr: 0.13588361708218422
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.06034547835588455
+
+Trial 0095 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 10
+dense_layer_2: 36
+lr: 0.5284359922430357
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.06196600943803787
+
+Trial 0071 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 1
+dense_layer_2: 36
+lr: 0.00025121187554878163
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.06731975823640823
+
+Trial 0472 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 11
+dense_layer_2: 20
+lr: 0.09419562467937173
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.07687046378850937
+
+Trial 0502 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 1
+dense_layer_2: 12
+lr: 0.30535308532810035
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.07729364186525345
+
+Trial 0101 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 5
+dense_layer_2: 20
+lr: 0.5388501366897289
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.0858955904841423
+
+Trial 0068 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 1
+dense_layer_2: 12
+lr: 0.00015304276025071846
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.1021442860364914
+
+Trial 0323 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 1
+dense_layer_2: 12
+lr: 0.45919963725838964
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.11801893264055252
+
+Trial 0679 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 1
+dense_layer_2: 12
+lr: 0.35689637208432773
+tuner/epochs: 200
+tuner/initial_epoch: 100
+tuner/bracket: 1
+tuner/round: 1
+tuner/trial_id: 0670
+Score: 0.11803692579269409
+
+Trial 0670 summary
+Hyperparameters:
+dense_layer_1: 8
+conv_layer_1: 1
+dense_layer_2: 12
+lr: 0.35689637208432773
+tuner/epochs: 100
+tuner/initial_epoch: 0
+tuner/bracket: 1
+tuner/round: 0
+Score: 0.11806844174861908
+
+Trial 0109 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 5
+dense_layer_2: 4
+lr: 0.0638933113487564
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.11877277493476868
+
+Trial 0576 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 1
+dense_layer_2: 4
+lr: 0.00014327009462535522
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.11877700686454773
+
+Trial 0314 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 6
+dense_layer_2: 20
+lr: 0.43165595049013983
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.11952749639749527
+
+Trial 0072 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 14
+dense_layer_2: 56
+lr: 0.39868926927361403
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.11992257088422775
+
+Trial 0290 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 4
+dense_layer_2: 32
+lr: 0.7454410018193589
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.12003035098314285
+
+Trial 0333 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 12
+dense_layer_2: 20
+lr: 0.17153254775415694
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.12120321393013
+
+Trial 0475 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 15
+dense_layer_2: 12
+lr: 0.0001909761359509633
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.12130019068717957
+
+Trial 0578 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 13
+dense_layer_2: 4
+lr: 0.0013686251088868718
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.12131023406982422
+
+Trial 0476 summary
+Hyperparameters:
+dense_layer_1: 7
+conv_layer_1: 9
+dense_layer_2: 12
+lr: 0.0011045690641399617
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.12136329710483551
+
+Trial 0076 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 12
+dense_layer_2: 8
+lr: 0.0667842270347455
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.1213952973484993
+
+Trial 0478 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 6
+dense_layer_2: 8
+lr: 0.00037813992131413966
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.12139963358640671
+
+Trial 0067 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 13
+dense_layer_2: 4
+lr: 0.0022107002974688372
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.12169895321130753
+
+Trial 0120 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 11
+dense_layer_2: 16
+lr: 0.37040568513412886
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.1218051090836525
+
+Trial 0094 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 5
+dense_layer_2: 8
+lr: 0.01053598725649264
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.1221887618303299
+
+Trial 0086 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 1
+dense_layer_2: 16
+lr: 0.00028550142624653206
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.12246829271316528
+
+Trial 0466 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 4
+dense_layer_2: 28
+lr: 0.15181977485633882
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.14011697471141815
+
+Trial 0645 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 8
+dense_layer_2: 12
+lr: 0.0001638272784198406
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.14014439284801483
+
+Trial 0328 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 15
+dense_layer_2: 4
+lr: 0.0023991553217038303
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.14021436870098114
+
+Trial 0115 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 13
+dense_layer_2: 4
+lr: 0.10259771763381867
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.14067630469799042
+
+Trial 0569 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 7
+dense_layer_2: 16
+lr: 0.5132149697503784
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.1627277433872223
+
+Trial 0092 summary
+Hyperparameters:
+dense_layer_1: 2
+conv_layer_1: 5
+dense_layer_2: 4
+lr: 0.00010015789044448049
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.1813899278640747
+
+Trial 0073 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 11
+dense_layer_2: 4
+lr: 0.03090706997322785
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.22167332470417023
+
+Trial 0625 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 3
+dense_layer_2: 8
+lr: 0.22525451524707502
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.22167371213436127
+
+Trial 0294 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 15
+dense_layer_2: 48
+lr: 0.5863958845877649
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.22174802422523499
+
+Trial 0351 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 11
+dense_layer_2: 20
+lr: 0.7716197113552462
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.22226470708847046
+
+Trial 0674 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 1
+dense_layer_2: 4
+lr: 0.13770738210684041
+tuner/epochs: 100
+tuner/initial_epoch: 0
+tuner/bracket: 1
+tuner/round: 0
+Score: 0.24054333567619324
+
+Trial 0055 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 11
+dense_layer_2: 8
+lr: 0.1521641282199327
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.2437550127506256
+
+Trial 0564 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 12
+dense_layer_2: 4
+lr: 0.0001472658600531188
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.2437773197889328
+
+Trial 0027 summary
+Hyperparameters:
+dense_layer_1: 3
+conv_layer_1: 8
+dense_layer_2: 4
+lr: 0.00010748431375056851
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.24377796053886414
+
+Trial 0366 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 5
+dense_layer_2: 4
+lr: 0.00012032279524043031
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.24378341436386108
+
+Trial 0004 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 15
+dense_layer_2: 24
+lr: 0.6172232452026725
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0012 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 7
+dense_layer_2: 4
+lr: 0.3273024852407893
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0016 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 1
+dense_layer_2: 24
+lr: 0.7058923864851131
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0026 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 7
+dense_layer_2: 24
+lr: 0.5912277538167278
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0032 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 10
+dense_layer_2: 4
+lr: 0.1640922959220418
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0041 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 11
+dense_layer_2: 12
+lr: 0.3171813685734472
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0059 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 10
+dense_layer_2: 56
+lr: 0.6323781053194168
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0060 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 9
+dense_layer_2: 28
+lr: 0.8376698053376633
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0091 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 11
+dense_layer_2: 36
+lr: 0.5082524340689367
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0097 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 2
+dense_layer_2: 48
+lr: 0.455571331082985
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0119 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 14
+dense_layer_2: 32
+lr: 0.3911067959539505
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0122 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 11
+dense_layer_2: 24
+lr: 0.8014149978828244
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0136 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 6
+dense_layer_2: 44
+lr: 0.6060044566618089
+tuner/epochs: 2
+tuner/initial_epoch: 0
+tuner/bracket: 7
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0336 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 11
+dense_layer_2: 44
+lr: 0.7639049617181509
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0345 summary
+Hyperparameters:
+dense_layer_1: 12
+conv_layer_1: 12
+dense_layer_2: 32
+lr: 0.7396665491333196
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0349 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 13
+dense_layer_2: 4
+lr: 0.4501957218938039
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0355 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 4
+dense_layer_2: 52
+lr: 0.4363887524100311
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0360 summary
+Hyperparameters:
+dense_layer_1: 16
+conv_layer_1: 1
+dense_layer_2: 4
+lr: 0.00011193113649459951
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0368 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 14
+dense_layer_2: 28
+lr: 0.8983936520261329
+tuner/epochs: 4
+tuner/initial_epoch: 0
+tuner/bracket: 6
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0479 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 2
+dense_layer_2: 16
+lr: 0.69855287589028
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0481 summary
+Hyperparameters:
+dense_layer_1: 6
+conv_layer_1: 1
+dense_layer_2: 56
+lr: 0.45338666869561395
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0491 summary
+Hyperparameters:
+dense_layer_1: 5
+conv_layer_1: 11
+dense_layer_2: 44
+lr: 0.6935352458345232
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0493 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 11
+dense_layer_2: 56
+lr: 0.8584505634844891
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0500 summary
+Hyperparameters:
+dense_layer_1: 10
+conv_layer_1: 5
+dense_layer_2: 56
+lr: 0.9887921965432045
+tuner/epochs: 7
+tuner/initial_epoch: 0
+tuner/bracket: 5
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0556 summary
+Hyperparameters:
+dense_layer_1: 14
+conv_layer_1: 10
+dense_layer_2: 4
+lr: 0.0019192712182446732
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0572 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 9
+dense_layer_2: 4
+lr: 0.5092450258784411
+tuner/epochs: 13
+tuner/initial_epoch: 0
+tuner/bracket: 4
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0618 summary
+Hyperparameters:
+dense_layer_1: 13
+conv_layer_1: 14
+dense_layer_2: 40
+lr: 0.6944513364041356
+tuner/epochs: 25
+tuner/initial_epoch: 0
+tuner/bracket: 3
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0646 summary
+Hyperparameters:
+dense_layer_1: 9
+conv_layer_1: 14
+dense_layer_2: 8
+lr: 0.7932736053095945
+tuner/epochs: 50
+tuner/initial_epoch: 0
+tuner/bracket: 2
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0666 summary
+Hyperparameters:
+dense_layer_1: 4
+conv_layer_1: 11
+dense_layer_2: 28
+lr: 0.7016584843380158
+tuner/epochs: 100
+tuner/initial_epoch: 0
+tuner/bracket: 1
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0669 summary
+Hyperparameters:
+dense_layer_1: 15
+conv_layer_1: 1
+dense_layer_2: 24
+lr: 0.5690151514786369
+tuner/epochs: 100
+tuner/initial_epoch: 0
+tuner/bracket: 1
+tuner/round: 0
+Score: 0.34422338008880615
+
+Trial 0673 summary
+Hyperparameters:
+dense_layer_1: 11
+conv_layer_1: 11
+dense_layer_2: 24
+lr: 0.3453693451497386
+tuner/epochs: 100
+tuner/initial_epoch: 0
+tuner/bracket: 1
+tuner/round: 0
+Score: 0.34422338008880615
+
+
+Best Hyperparameters:
+
+{'dense_layer_1': 6,
+ 'conv_layer_1': 12,
+ 'dense_layer_2': 40,
+ 'lr': 0.03892257668228935,
+ 'tuner/epochs': 7,
+ 'tuner/initial_epoch': 4,
+ 'tuner/bracket': 7,
+ 'tuner/round': 2,
+ 'tuner/trial_id': '0145'}
