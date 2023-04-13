@@ -3,6 +3,21 @@ Results in deep_learning\config_4
 Showing 689 best trials
 Objective(name="val_loss", direction="min")
 
+Search space summary and model layers
+[
+    Dense layer: 16 - 128 (1 step)
+    MaxPooling1D: 2 - 16
+]
+[
+    Convulution layer: 4 - 60 filters, 1 - 15 kernel size (1 step)
+]
+MaxPooling1D: 15
+[
+    Dense layer: 4 - 60 (4 steps)
+    Reshape: X - 4
+    MaxPooling1D
+]
+
 Trial 0231 summary
 Hyperparameters:
 dense_layer_1: 6
