@@ -103,3 +103,4 @@ def train(training_x, val_x, training_y, val_y, random_state=None):
     )
     tuner.search_space_summary()
     outer_cv.search(training_x, val_x, epochs=200, validation_data=(training_y, val_y), callbacks=[early_stopping_cb])
+    return outer_cv
