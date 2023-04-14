@@ -5,6 +5,7 @@ import tensorflow as tf
 import keras_tuner
 from tensorflow import keras
 from keras_tuner_cv.outer_cv import OuterCV
+from keras_tuner_cv.inner_cv import inner_cv
 from sklearn.model_selection import KFold
 
 # Deep Learning
@@ -12,7 +13,7 @@ def build_model(hp):
     model = keras.Sequential()
 
     model.add(InputLayer(input_shape=(2401, 1)))
-    fst_dense_layer = hp.Int("dense_layer_1", min_value=2, max_value=16, step=1)
+    fst_dense_layer = hp.Int("dense_layer_1", min_value=6, max_value=126, step=20)
     model.add(
         Dense(
             fst_dense_layer * 8,
@@ -25,7 +26,7 @@ def build_model(hp):
         )
     )
 
-    conv_layer = hp.Int("conv_layer_1", min_value=1, max_value=15, step=1)
+    conv_layer = hp.Int("conv_layer_1", min_value=12, max_value=64, step=4)
     model.add(
         Conv1D(
             conv_layer * 4, 
@@ -40,7 +41,7 @@ def build_model(hp):
         )
     )
 
-    second_dense_units = hp.Int("dense_layer_2", min_value=4, max_value=60, step=4)
+    second_dense_units = hp.Int("dense_layer_2", min_value=40, max_value=80, step=10)
     model.add(
             Dense(
             units=second_dense_units,
@@ -61,7 +62,7 @@ def build_model(hp):
     )
 
     # Define the optimizer learning rate as a hyperparameter.
-    learning_rate = hp.Float("lr", min_value=1e-4, max_value=1, sampling="log")
+    learning_rate = hp.Float("lr", min_value=1e-3, max_value=1, sampling="log")
     model.compile(
         optimizer=keras.optimizers.Adam(learning_rate=learning_rate),
         loss="mse",
@@ -81,35 +82,36 @@ def build_model(hp):
 
 
 def train(training_x, val_x, training_y, val_y, random_state=None):
-    # Hyperband ?
-    # cv = KFold(n_splits=10, random_state=random_state, shuffle=True)
+    cv = KFold(n_splits=4, random_state=random_state, shuffle=True)
     early_stopping_cb = tf.keras.callbacks.EarlyStopping(monitor='val_loss', min_delta=0.001, patience=3, restore_best_weights=True, start_from_epoch=5, verbose=1)
 
-    # outer_cv = OuterCV(
-    #     cv,
-    #     keras_tuner.Hyperband,
+    outer_cv = inner_cv(keras_tuner.Hyperband)(
+        build_model,
+        cv,
+        save_history=True,
+        save_output=False,
+        restore_best=True,
+        objective="val_loss",
+        max_epochs=200,
+        factor=6,
+        hyperband_iterations=1,
+        max_retries_per_trial=0,
+        overwrite=True,
+        directory="deep_learning",
+        project_name="cv_search_space_2",
+    )
+    # tuner = keras_tuner.Hyperband(
     #     hypermodel=build_model,
     #     objective="val_loss",
     #     max_epochs=200,
-    #     factor=4,
+    #     factor=6,
     #     hyperband_iterations=1,
     #     max_retries_per_trial=0,
+    #     executions_per_trial=1,
     #     overwrite=True,
     #     directory="deep_learning",
-    #     project_name="config_4",
+    #     project_name="config_5",
     # )
-    tuner = keras_tuner.Hyperband(
-        hypermodel=build_model,
-        objective="val_loss",
-        max_epochs=200,
-        factor=4,
-        hyperband_iterations=1,
-        max_retries_per_trial=0,
-        executions_per_trial=1,
-        overwrite=True,
-        directory="deep_learning",
-        project_name="config_4",
-    )
-    tuner.search_space_summary()
-    tuner.search(training_x, val_x, epochs=200, validation_data=(training_y, val_y), callbacks=[early_stopping_cb])
-    return tuner
+    # tuner.search_space_summary()
+    outer_cv.search(training_x, val_x, epochs=200, validation_data=(training_y, val_y), callbacks=[early_stopping_cb])
+    return outer_cv
