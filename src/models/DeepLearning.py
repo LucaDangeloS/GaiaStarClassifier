@@ -41,7 +41,7 @@ def build_model(hp):
         )
     )
 
-    second_dense_units = hp.Int("dense_layer_2", min_value=40, max_value=80, step=10)
+    second_dense_units = hp.Int("dense_layer_2", min_value=40, max_value=80, step=8) # Always need to be a multiple of 4!
     model.add(
             Dense(
             units=second_dense_units,
