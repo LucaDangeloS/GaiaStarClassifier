@@ -13,10 +13,10 @@ def build_model(hp):
     model = keras.Sequential()
 
     model.add(InputLayer(input_shape=(2401, 1)))
-    fst_dense_layer = hp.Int("dense_layer_1", min_value=6, max_value=126, step=20)
+    fst_dense_layer = hp.Int("dense_layer_1", min_value=6, max_value=36, step=3) # Multiplied by 4
     model.add(
         Dense(
-            fst_dense_layer * 8,
+            fst_dense_layer * 4,
             activation="relu"
         ),
     )
@@ -26,7 +26,7 @@ def build_model(hp):
         )
     )
 
-    conv_layer = hp.Int("conv_layer_1", min_value=12, max_value=64, step=4)
+    conv_layer = hp.Int("conv_layer_1", min_value=12, max_value=30, step=3) # Multiplied by 4
     model.add(
         Conv1D(
             conv_layer * 4, 
@@ -41,10 +41,10 @@ def build_model(hp):
         )
     )
 
-    second_dense_units = hp.Int("dense_layer_2", min_value=40, max_value=80, step=8) # Always need to be a multiple of 4!
+    second_dense_units = hp.Int("dense_layer_2", min_value=8, max_value=12, step=1) # Multiplied by 4
     model.add(
             Dense(
-            units=second_dense_units,
+            units=second_dense_units * 4,
             activation="relu",
         )
     )
@@ -100,6 +100,20 @@ def train(training_x, val_x, training_y, val_y, random_state=None):
         directory="deep_learning",
         project_name="cv_search_space_2",
     )
+    # outer_cv = OuterCV(
+    #     cv,
+    #     keras_tuner.Hyperband,
+    #     hypermodel=build_model,
+    #     objective="val_loss",
+    #     max_epochs=200,
+    #     factor=6,
+    #     hyperband_iterations=1,
+    #     max_retries_per_trial=0,
+    #     overwrite=True,
+    #     directory="deep_learning",
+    #     project_name="config_5",
+    # )
+
     # tuner = keras_tuner.Hyperband(
     #     hypermodel=build_model,
     #     objective="val_loss",
