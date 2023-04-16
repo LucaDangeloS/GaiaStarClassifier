@@ -69,21 +69,13 @@ def build_model(hp):
         metrics=["mae", "mse"],
     )
 
-    # print("Hyperparameters:")
-    # print(f"filters_1={hp.get('filters_1')}")
-    # print(f"pool_size_1={hp.get('pool_size_1')}")
-    # print(f"filters_2={hp.get('filters_2')}")
-    # print(f"kernel_size_1={hp.get('kernel_size_1')}")
-    # print(f"units_2={dense_units}")
-    # print(f"lr={learning_rate}")
-
     return model
 
 
 
 def train(training_x, val_x, training_y, val_y, random_state=None):
     cv = KFold(n_splits=4, random_state=random_state, shuffle=True)
-    early_stopping_cb = tf.keras.callbacks.EarlyStopping(monitor='val_loss', min_delta=0.001, patience=3, restore_best_weights=True, start_from_epoch=5, verbose=1)
+    early_stopping_cb = tf.keras.callbacks.EarlyStopping(monitor='val_loss', min_delta=0.0005, patience=3, restore_best_weights=True, start_from_epoch=3, verbose=1)
 
     outer_cv = inner_cv(keras_tuner.Hyperband)(
         build_model,
@@ -96,9 +88,10 @@ def train(training_x, val_x, training_y, val_y, random_state=None):
         factor=6,
         hyperband_iterations=1,
         max_retries_per_trial=0,
-        overwrite=True,
+        # overwrite=True,
         directory="deep_learning",
         project_name="cv_search_space_2",
+        load_on_begin=True
     )
     # outer_cv = OuterCV(
     #     cv,
@@ -109,7 +102,7 @@ def train(training_x, val_x, training_y, val_y, random_state=None):
     #     factor=6,
     #     hyperband_iterations=1,
     #     max_retries_per_trial=0,
-    #     overwrite=True,
+    ##     overwrite=True,
     #     directory="deep_learning",
     #     project_name="config_5",
     # )

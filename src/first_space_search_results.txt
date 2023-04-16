@@ -9,7 +9,7 @@ Search space summary and model layers
     MaxPooling1D: 2 - 16
 ]
 [
-    Convulution layer: 4 - 60 filters, 1 - 15 kernel size (1 step)
+    Convolution layer: 4 - 60 filters, 1 - 15 kernel size (1 step)
 ]
 MaxPooling1D: 15
 [

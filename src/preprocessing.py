@@ -151,7 +151,7 @@ class DataLoader():
         self.y_train = np.array(self.y_train)
         self.y_val = np.array(self.y_val)
 
-    def normalize_input():
+    def normalize_input(self):
         # Normalize x
         self.x[:, :, 0] = normalize(self.x[:, :, 0], axis=1)
         try:
