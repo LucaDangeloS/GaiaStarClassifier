@@ -5,7 +5,12 @@ Hyperparameters search space:
 	lr: {'min': 0.001, 'max': 1.0, 'step': None, 'sampling': 'log'}
 Cross validation folds: 4
 Early stopping patience: 3
-
+Early stopping delta: 0.001
+Early stopping start epoch: 5
+Training Time: 13h
+No input data normalization
+Filled missing data with median
+Tuner: Hyperband with factor 3
 
 Best model config:
 	Trial id: 0028
