@@ -133,8 +133,8 @@ def build_large_model(hp):
 
     return model
 
-def train(training_x, val_x, training_y, val_y, build_model_fn, random_state=None):
-    cv = KFold(n_splits=10, random_state=random_state, shuffle=True)
+def train(training_x, val_x, training_y, val_y, build_model_fn, iteration, random_state=None):
+    cv = KFold(n_splits=8, random_state=random_state, shuffle=True)
     early_stopping_cb = tf.keras.callbacks.EarlyStopping(monitor='val_loss', min_delta=0.0005, patience=3, restore_best_weights=True, start_from_epoch=1, verbose=1)
 
     outer_cv = inner_cv(keras_tuner.Hyperband)(
@@ -143,6 +143,7 @@ def train(training_x, val_x, training_y, val_y, build_model_fn, random_state=Non
         save_history=True,
         save_output=False,
         restore_best=True,
+
         objective="val_loss",
         max_epochs=200,
         factor=3,
@@ -150,7 +151,7 @@ def train(training_x, val_x, training_y, val_y, build_model_fn, random_state=Non
         max_retries_per_trial=1,
         # overwrite=True,
         directory="deep_learning",
-        project_name="cv_search_space_1"
+        project_name=f"cv_search_space_{iteration}"
     )
     # outer_cv = OuterCV(
     #     cv,
@@ -178,6 +179,23 @@ def train(training_x, val_x, training_y, val_y, build_model_fn, random_state=Non
     #     directory="deep_learning",
     #     project_name="config_5",
     # )
+
+    # Bayesian
+    # outer_cv = inner_cv(keras_tuner.BayesianOptimization)(
+    #     build_model_fn,
+    #     cv,
+    #     save_history=True,
+    #     save_output=False,
+    #     restore_best=True,
+
+    #     objective="val_loss",
+    #     alpha=0.0001,
+    #     beta=2.6,
+    #     seed=random_state,
+    #     directory="deep_learning",
+    #     project_name="cv_search_space_4"
+    # )
+
     # tuner.search_space_summary()
     outer_cv.search(training_x, val_x, epochs=200, validation_data=(training_y, val_y), callbacks=[early_stopping_cb])
     return outer_cv
