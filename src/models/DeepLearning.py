@@ -147,6 +147,7 @@ def train(training_x, val_x, training_y, val_y, build_model_fn, iteration, rando
         objective="val_loss",
         max_epochs=200,
         factor=3,
+        seed=random_state,
         hyperband_iterations=2,
         max_retries_per_trial=1,
         # overwrite=True,
