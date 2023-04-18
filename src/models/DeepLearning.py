@@ -154,29 +154,31 @@ def train(training_x, val_x, training_y, val_y, build_model_fn, iteration, rando
         directory="deep_learning",
         project_name=f"cv_search_space_{iteration}"
     )
+
     # outer_cv = OuterCV(
     #     cv,
     #     keras_tuner.Hyperband,
     #     hypermodel=build_model_fn,
     #     objective="val_loss",
     #     max_epochs=200,
-    #     factor=6,
+    #     factor=3,
+    #     seed=random_state,
     #     hyperband_iterations=1,
     #     max_retries_per_trial=0,
-    ##     overwrite=True,
+    # #     overwrite=True,
     #     directory="deep_learning",
-    #     project_name="config_5",
+    #     project_name="cv_search_space_1",
     # )
 
     # tuner = keras_tuner.Hyperband(
     #     hypermodel=build_model_fn,
     #     objective="val_loss",
     #     max_epochs=200,
-    #     factor=6,
+    #     factor=3,
+        # seed=random_state,
     #     hyperband_iterations=1,
     #     max_retries_per_trial=0,
     #     executions_per_trial=1,
-    #     overwrite=True,
     #     directory="deep_learning",
     #     project_name="config_5",
     # )
@@ -197,6 +199,5 @@ def train(training_x, val_x, training_y, val_y, build_model_fn, iteration, rando
     #     project_name="cv_search_space_4"
     # )
 
-    # tuner.search_space_summary()
     outer_cv.search(training_x, val_x, epochs=200, validation_data=(training_y, val_y), callbacks=[early_stopping_cb])
     return outer_cv
