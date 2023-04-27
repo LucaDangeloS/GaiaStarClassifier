@@ -16,8 +16,8 @@ from models.DeepLearning import build_large_model
 
 from preprocessing import *
 
-client = WebClient(token=os.getenv("PUSH_TOKEN"))
 load_dotenv()
+client = WebClient(token=os.getenv("PUSH_TOKEN"))
 RANDOM_STATE = 42
 DATASET_FILE = os.getenv("DATASET_FILE")
 
