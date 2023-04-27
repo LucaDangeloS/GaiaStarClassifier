@@ -50,6 +50,37 @@ def main():
     model2.summary()
 
     #####################
+
+    try:
+        resulting_models = train(
+            model_data.x_train[:, :, 0],
+            model_data.y_train,
+            model_data.x_test[:, :, 0],
+            model_data.y_test,
+            build_model,
+            1,
+            random_state=RANDOM_STATE,
+        )
+        notification = {
+            "channel": os.getenv("PUSH_CONVERSATION_ID"),
+            "text": "Finished training small model 1"
+        }
+    except Exception as e:
+        notification = {
+            "channel": os.getenv("PUSH_CONVERSATION_ID"),
+            "text": "Error training small model 1"
+        }
+        print(f"Error: {e}")
+
+    try:
+        client.chat_postMessage(
+            **notification
+        )
+    except SlackApiError as e:
+        print(f"Error: {e}")
+
+
+    #####################
     try:
         resulting_models = train(
             model_data.x_train[:, :, 0],
@@ -62,12 +93,12 @@ def main():
         )
         notification = {
             "channel": os.getenv("PUSH_CONVERSATION_ID"),
-            "text": "Finished training large model"
+            "text": "Finished training large model 1"
         }
     except Exception as e:
         notification = {
             "channel": os.getenv("PUSH_CONVERSATION_ID"),
-            "text": "Error training large model"
+            "text": "Error training large model 1"
         }
         print(f"Error: {e}")
 
@@ -99,6 +130,10 @@ def main():
 
 if __name__ == "__main__":
     try:
+        notify(client, {
+            "channel": os.getenv("PUSH_CONVERSATION_ID"),
+            "text": "Beginning training"
+        })
         main()
     except Exception as e:
         print(f"Error: {e}")
