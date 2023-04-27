@@ -21,7 +21,7 @@ load_dotenv()
 RANDOM_STATE = 42
 DATASET_FILE = os.getenv("DATASET_FILE")
 
-def notify(message):
+def notify(client, message):
     try:
         client.chat_postMessage(
             **message
@@ -71,7 +71,7 @@ def main():
         }
         print(f"Error: {e}")
 
-    notify(notification)
+    notify(client, notification)
 
     #####################
     try:
@@ -95,14 +95,14 @@ def main():
         }
         print(f"Error: {e}")
 
-    notify(notification)
+    notify(client, notification)
 
 if __name__ == "__main__":
     try:
         main()
     except Exception as e:
         print(f"Error: {e}")
-        notify({
+        notify(client, {
             "channel": os.getenv("PUSH_CONVERSATION_ID"),
             "text": f"Error: {e}"
         })
