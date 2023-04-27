@@ -201,3 +201,26 @@ def train(training_x, val_x, training_y, val_y, build_model_fn, iteration, rando
 
     outer_cv.search(training_x, val_x, epochs=200, validation_data=(training_y, val_y), callbacks=[early_stopping_cb])
     return outer_cv
+
+
+def train_bayesian(training_x, val_x, training_y, val_y, build_model_fn, iteration, random_state=None):
+    cv = KFold(n_splits=8, random_state=random_state, shuffle=True)
+    early_stopping_cb = tf.keras.callbacks.EarlyStopping(monitor='val_loss', min_delta=0.0005, patience=3, restore_best_weights=True, start_from_epoch=1, verbose=1)
+
+    outer_cv = inner_cv(keras_tuner.BayesianOptimization)(
+        build_model_fn,
+        cv,
+        save_history=True,
+        save_output=False,
+        restore_best=True,
+
+        objective="val_loss",
+        alpha=0.0001,
+        beta=2.6,
+        seed=random_state,
+        directory="deep_learning",
+        project_name=f"cv_search_space_{iteration}"
+    )
+
+    outer_cv.search(training_x, val_x, epochs=200, validation_data=(training_y, val_y), callbacks=[early_stopping_cb])
+    return outer_cv
