@@ -9,7 +9,8 @@ import numpy as np
 def build_approach_1():
     return {
         'C': [0.01, 0.1, 1, 10], 
-        'gamma': ['scale', 'auto'],
+        'degree': [2, 3],
+        'gamma': [1, 0.1],
         'kernel': ['linear', 'rbf', 'poly']
     }
 
@@ -33,7 +34,7 @@ def train(training_x, val_x, training_y, val_y, build_model_fn, jobs, random_sta
             param_grid=build_model_fn(), 
             cv=cv_folds,
             scoring='neg_mean_absolute_error',
-            verbose=2,
+            verbose=3,
             refit=True,
             n_jobs=-1,
             error_score='raise',
