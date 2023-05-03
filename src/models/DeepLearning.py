@@ -71,11 +71,12 @@ def build_model(hp):
 
     return model
 
-def build_large_model(hp):
+
+def build_model_focused(hp):
     model = keras.Sequential()
 
     model.add(InputLayer(input_shape=(2401, 1)))
-    fst_dense_layer = hp.Int("dense_layer_1", min_value=3, max_value=36, step=3) # Multiplied by 4
+    fst_dense_layer = hp.Int("dense_layer_1", min_value=19, max_value=23, step=1) # Multiplied by 4
     model.add(
         Dense(
             fst_dense_layer * 4,
@@ -88,7 +89,7 @@ def build_large_model(hp):
         )
     )
 
-    conv_layer = hp.Int("conv_layer_1", min_value=3, max_value=30, step=3) # Multiplied by 4
+    conv_layer = hp.Int("conv_layer_1", min_value=12, max_value=26, step=1) # Multiplied by 4
     model.add(
         Conv1D(
             conv_layer * 4, 
@@ -103,7 +104,7 @@ def build_large_model(hp):
         )
     )
 
-    second_dense_units = hp.Int("dense_layer_2", min_value=4, max_value=16, step=1) # Multiplied by 4
+    second_dense_units = hp.Int("dense_layer_2", min_value=6, max_value=13, step=1) # Multiplied by 4
     model.add(
             Dense(
             units=second_dense_units * 4,
@@ -124,7 +125,7 @@ def build_large_model(hp):
     )
 
     # Define the optimizer learning rate as a hyperparameter.
-    learning_rate = hp.Float("lr", min_value=1e-3, max_value=1e-1, sampling="log")
+    learning_rate = hp.Float("lr", min_value=1e-2, max_value=1e-1, sampling="log", step=5)
     model.compile(
         optimizer=keras.optimizers.Adam(learning_rate=learning_rate),
         loss="mse",
@@ -133,9 +134,14 @@ def build_large_model(hp):
 
     return model
 
+
 def train(training_x, val_x, training_y, val_y, build_model_fn, iteration, random_state=None):
     cv = KFold(n_splits=8, random_state=random_state, shuffle=True)
-    early_stopping_cb = tf.keras.callbacks.EarlyStopping(monitor='val_loss', min_delta=0.0005, patience=3, restore_best_weights=True, start_from_epoch=1, verbose=1)
+    early_stopping_cb = tf.keras.callbacks.EarlyStopping(monitor='val_loss', 
+        min_delta=0.0005, patience=3, 
+        restore_best_weights=True, start_from_epoch=0, 
+        verbose=1
+    )
 
     outer_cv = inner_cv(keras_tuner.Hyperband)(
         build_model_fn,
@@ -205,7 +211,11 @@ def train(training_x, val_x, training_y, val_y, build_model_fn, iteration, rando
 
 def train_bayesian(training_x, val_x, training_y, val_y, build_model_fn, iteration, random_state=None):
     cv = KFold(n_splits=8, random_state=random_state, shuffle=True)
-    early_stopping_cb = tf.keras.callbacks.EarlyStopping(monitor='val_loss', min_delta=0.0005, patience=3, restore_best_weights=True, start_from_epoch=1, verbose=1)
+    early_stopping_cb = tf.keras.callbacks.EarlyStopping(monitor='val_loss', 
+        min_delta=0.0005, patience=3, 
+        restore_best_weights=True, start_from_epoch=1, 
+        verbose=1
+    )
 
     outer_cv = inner_cv(keras_tuner.BayesianOptimization)(
         build_model_fn,
