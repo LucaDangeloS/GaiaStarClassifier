@@ -12,9 +12,8 @@ import os
 from slack_sdk import WebClient
 from slack_sdk.errors import SlackApiError
 from models.DeepLearning import train_bayesian
-from models.DeepLearning import build_model, train
+from models.DeepLearning import build_model, train, build_model_focused
 import keras_tuner
-from models.DeepLearning import build_large_model
 
 from preprocessing import *
 
@@ -54,23 +53,23 @@ def main():
     #####################
 
     try:
-        resulting_models = train(
+        resulting_models = train_bayesian(
             model_data.x_train[:, :, 0],
             model_data.y_train,
             model_data.x_test[:, :, 0],
             model_data.y_test,
             build_model,
-            1,
+            3,
             random_state=RANDOM_STATE,
         )
         notification = {
             "channel": os.getenv("PUSH_CONVERSATION_ID"),
-            "text": "Finished training small model 1"
+            "text": "Finished training bayesian broad model"
         }
     except Exception as e:
         notification = {
             "channel": os.getenv("PUSH_CONVERSATION_ID"),
-            "text": "Error training small model 1"
+            "text": f"Error training bayesian broad model: \n{e}"
         }
         print(f"Error: {e}")
 
@@ -89,18 +88,18 @@ def main():
             model_data.y_train,
             model_data.x_test[:, :, 0],
             model_data.y_test,
-            build_large_model,
-            2,
+            build_model_focused,
+            4,
             random_state=RANDOM_STATE,
         )
         notification = {
             "channel": os.getenv("PUSH_CONVERSATION_ID"),
-            "text": "Finished training large model 1"
+            "text": "Finished training focused model"
         }
     except Exception as e:
         notification = {
             "channel": os.getenv("PUSH_CONVERSATION_ID"),
-            "text": "Error training large model 1"
+            "text": f"Error training focused model: \n{e}"
         }
         print(f"Error: {e}")
 
@@ -113,18 +112,18 @@ def main():
             model_data.y_train,
             model_data.x_test[:, :, 0],
             model_data.y_test,
-            build_large_model,
-            3,
+            build_model_focused,
+            5,
             random_state=RANDOM_STATE,
         )
         notification = {
             "channel": os.getenv("PUSH_CONVERSATION_ID"),
-            "text": "Finished training large model 2"
+            "text": "Finished training bayesian focused model"
         }
     except Exception as e:
         notification = {
             "channel": os.getenv("PUSH_CONVERSATION_ID"),
-            "text": "Error training large model 2"
+            "text": f"Error training bayesian focused model: \n{e}"
         }
         print(f"Error: {e}")
 
