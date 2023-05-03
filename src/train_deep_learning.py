@@ -46,7 +46,7 @@ def main():
 
 
     hp2 = keras_tuner.HyperParameters()
-    model2 = build_large_model(hp2)
+    model2 = build_model_focused(hp2)
     model2.build(input_shape=(None, 2401, 1))
     model2.summary()
 
