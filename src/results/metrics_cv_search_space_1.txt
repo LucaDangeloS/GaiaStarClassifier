@@ -1,0 +1,1748 @@
+Hyperparameters search space:
+	dense_layer_1: {'min': 12, 'max': 24, 'step': 3, 'sampling': 'linear'}
+	conv_layer_1: {'min': 15, 'max': 27, 'step': 3, 'sampling': 'linear'}
+	dense_layer_2: {'min': 9, 'max': 13, 'step': 1, 'sampling': 'linear'}
+	lr: {'min': 0.001, 'max': 0.1, 'step': None, 'sampling': 'log'}
+Cross validation folds: 8
+Early stopping patience: 3
+Early stopping start epoch: 1
+Early stopping delta: 0.0005
+Training Time: 3D
+No input data normalization
+Filled missing data with median
+Tuner: Hyperband with factor 3
+
+Best model config:
+	Trial id: 0080
+	Mean val_loss: 0.01549140
+	Std val_loss: +/- 0.00019815
+	dense_layer_1: 21
+	conv_layer_1: 24
+	dense_layer_2: 12
+	lr: 0.022556211284225535
+	tuner/epochs: 3
+	tuner/initial_epoch: 0
+	tuner/bracket: 4
+	tuner/round: 0
+
+
+Trial 0080:
+	Mean val_loss: 0.01549140
+	Std val_loss: +/- 0.00019815
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.022556211284225535, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0215:
+	Mean val_loss: 0.01543006
+	Std val_loss: +/- 0.00026223
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.0233432606594211, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0260:
+	Mean val_loss: 0.01546262
+	Std val_loss: +/- 0.00024128
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.01935528984417598, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0302:
+	Mean val_loss: 0.01555548
+	Std val_loss: +/- 0.00023362
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.029185317760266415, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0252:
+	Mean val_loss: 0.01552944
+	Std val_loss: +/- 0.00032755
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.032029709329173, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0109:
+	Mean val_loss: 0.01553673
+	Std val_loss: +/- 0.00032824
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 27, 'dense_layer_2': 10, 'lr': 0.022697303624002848, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0131:
+	Mean val_loss: 0.01542942
+	Std val_loss: +/- 0.00045954
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.017311246306854194, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0116:
+	Mean val_loss: 0.01560928
+	Std val_loss: +/- 0.00030054
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.025674422564504223, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0269:
+	Mean val_loss: 0.01552499
+	Std val_loss: +/- 0.00039322
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.01697170731341606, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0246:
+	Mean val_loss: 0.01559030
+	Std val_loss: +/- 0.00032982
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.01617612182594877, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0049:
+	Mean val_loss: 0.01545590
+	Std val_loss: +/- 0.00049481
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.02378558206931083, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0307:
+	Mean val_loss: 0.01566490
+	Std val_loss: +/- 0.00033814
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.05408347666390224, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0134:
+	Mean val_loss: 0.01549432
+	Std val_loss: +/- 0.00051531
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.026475252972756488, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0164:
+	Mean val_loss: 0.01565387
+	Std val_loss: +/- 0.00037177
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.03120899982089573, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0194:
+	Mean val_loss: 0.01568866
+	Std val_loss: +/- 0.00034651
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.013822274593552758, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0074:
+	Mean val_loss: 0.01576252
+	Std val_loss: +/- 0.00029846
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.014608991119630974, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0072:
+	Mean val_loss: 0.01566961
+	Std val_loss: +/- 0.00040824
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 27, 'dense_layer_2': 10, 'lr': 0.012872737477703167, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0096:
+	Mean val_loss: 0.01580468
+	Std val_loss: +/- 0.00030432
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.015453316687064681, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0233:
+	Mean val_loss: 0.01566383
+	Std val_loss: +/- 0.00047661
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.018228072765774175, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0153:
+	Mean val_loss: 0.01579748
+	Std val_loss: +/- 0.00034819
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.0154976703990679, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0124:
+	Mean val_loss: 0.01584441
+	Std val_loss: +/- 0.00030137
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.005217018910251233, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0167:
+	Mean val_loss: 0.01573869
+	Std val_loss: +/- 0.00040804
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.00602836972293706, 'tuner/epochs': 200, 'tuner/initial_epoch': 0, 'tuner/bracket': 0, 'tuner/round': 0}
+
+Trial 0211:
+	Mean val_loss: 0.01579401
+	Std val_loss: +/- 0.00036275
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.018940250585117665, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0183:
+	Mean val_loss: 0.01574385
+	Std val_loss: +/- 0.00041406
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.0028752007894035673, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0185:
+	Mean val_loss: 0.01573064
+	Std val_loss: +/- 0.00045745
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.01073016218061893, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0151:
+	Mean val_loss: 0.01577007
+	Std val_loss: +/- 0.00044800
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.005217911845630866, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0209:
+	Mean val_loss: 0.01567411
+	Std val_loss: +/- 0.00056119
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.02182626819790627, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0121:
+	Mean val_loss: 0.01568438
+	Std val_loss: +/- 0.00055129
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.01996334459987542, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0075:
+	Mean val_loss: 0.01563310
+	Std val_loss: +/- 0.00060319
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.03477910772285578, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0267:
+	Mean val_loss: 0.01591925
+	Std val_loss: +/- 0.00032756
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.0011364986767232019, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0258:
+	Mean val_loss: 0.01571930
+	Std val_loss: +/- 0.00054032
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.022222274680883697, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0048:
+	Mean val_loss: 0.01562265
+	Std val_loss: +/- 0.00064104
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.0175813351659003, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0218:
+	Mean val_loss: 0.01562009
+	Std val_loss: +/- 0.00065171
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.052066522455113305, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0132:
+	Mean val_loss: 0.01571712
+	Std val_loss: +/- 0.00056743
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.024681224550210348, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0241:
+	Mean val_loss: 0.01598941
+	Std val_loss: +/- 0.00030091
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.0022928985357868535, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0229:
+	Mean val_loss: 0.01566693
+	Std val_loss: +/- 0.00062438
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.019128955188577268, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0105:
+	Mean val_loss: 0.01599554
+	Std val_loss: +/- 0.00030772
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.0024174309730405135, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0029:
+	Mean val_loss: 0.01575974
+	Std val_loss: +/- 0.00054457
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.010874771484415556, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0306:
+	Mean val_loss: 0.01573148
+	Std val_loss: +/- 0.00057760
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.030039157763138154, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0091:
+	Mean val_loss: 0.01597536
+	Std val_loss: +/- 0.00033859
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.04485708249434565, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0122:
+	Mean val_loss: 0.01574760
+	Std val_loss: +/- 0.00057580
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 27, 'dense_layer_2': 10, 'lr': 0.005691214031067917, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0070:
+	Mean val_loss: 0.01599886
+	Std val_loss: +/- 0.00034692
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 24, 'dense_layer_2': 11, 'lr': 0.012633033032926032, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0265:
+	Mean val_loss: 0.01576768
+	Std val_loss: +/- 0.00058719
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.03374956338405009, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0103:
+	Mean val_loss: 0.01572992
+	Std val_loss: +/- 0.00062528
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.03183999734106204, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0168:
+	Mean val_loss: 0.01594293
+	Std val_loss: +/- 0.00042582
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.002994500394570928, 'tuner/epochs': 200, 'tuner/initial_epoch': 0, 'tuner/bracket': 0, 'tuner/round': 0}
+
+Trial 0161:
+	Mean val_loss: 0.01597438
+	Std val_loss: +/- 0.00039933
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.016478704855744066, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0297:
+	Mean val_loss: 0.01594697
+	Std val_loss: +/- 0.00042734
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.004250525730906734, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0073:
+	Mean val_loss: 0.01595958
+	Std val_loss: +/- 0.00042314
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.002533484174818943, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0129:
+	Mean val_loss: 0.01584268
+	Std val_loss: +/- 0.00054056
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.015315675711345933, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0182:
+	Mean val_loss: 0.01585966
+	Std val_loss: +/- 0.00052600
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 9, 'lr': 0.002207489348301985, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0318:
+	Mean val_loss: 0.01585805
+	Std val_loss: +/- 0.00053908
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.01719120591054936, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0123:
+	Mean val_loss: 0.01568835
+	Std val_loss: +/- 0.00071436
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.02841699402938804, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0176:
+	Mean val_loss: 0.01585451
+	Std val_loss: +/- 0.00055043
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.033178639809267114, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0339:
+	Mean val_loss: 0.01574156
+	Std val_loss: +/- 0.00066651
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.029055753539980262, 'tuner/epochs': 200, 'tuner/initial_epoch': 0, 'tuner/bracket': 0, 'tuner/round': 0}
+
+Trial 0141:
+	Mean val_loss: 0.01584148
+	Std val_loss: +/- 0.00057284
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 24, 'dense_layer_2': 9, 'lr': 0.018188525449890844, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0022:
+	Mean val_loss: 0.01599103
+	Std val_loss: +/- 0.00042342
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.009719978423652109, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0171:
+	Mean val_loss: 0.01578275
+	Std val_loss: +/- 0.00063434
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.025263113627939468, 'tuner/epochs': 200, 'tuner/initial_epoch': 0, 'tuner/bracket': 0, 'tuner/round': 0}
+
+Trial 0193:
+	Mean val_loss: 0.01609147
+	Std val_loss: +/- 0.00034993
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 27, 'dense_layer_2': 9, 'lr': 0.0017990542548463632, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0013:
+	Mean val_loss: 0.01587363
+	Std val_loss: +/- 0.00057092
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.002449483373216793, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0253:
+	Mean val_loss: 0.01587302
+	Std val_loss: +/- 0.00057610
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.047092048768827256, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0067:
+	Mean val_loss: 0.01597069
+	Std val_loss: +/- 0.00048078
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.0134650033602513, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0101:
+	Mean val_loss: 0.01586479
+	Std val_loss: +/- 0.00059593
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.0024042541566021754, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0157:
+	Mean val_loss: 0.01594232
+	Std val_loss: +/- 0.00052073
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 9, 'lr': 0.011467157763922037, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0186:
+	Mean val_loss: 0.01599738
+	Std val_loss: +/- 0.00047223
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.009064135578205235, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0281:
+	Mean val_loss: 0.01588103
+	Std val_loss: +/- 0.00059177
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.049750533664227714, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0293:
+	Mean val_loss: 0.01601697
+	Std val_loss: +/- 0.00045664
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.08322314824301019, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0327:
+	Mean val_loss: 0.01596489
+	Std val_loss: +/- 0.00051370
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.0025529484165240225, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0308:
+	Mean val_loss: 0.01600956
+	Std val_loss: +/- 0.00048182
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.002772798879792949, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0006:
+	Mean val_loss: 0.01597890
+	Std val_loss: +/- 0.00051743
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.023360487671257025, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0289:
+	Mean val_loss: 0.01615252
+	Std val_loss: +/- 0.00036720
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.002441449361472237, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0238:
+	Mean val_loss: 0.01599307
+	Std val_loss: +/- 0.00053258
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.008538822116089292, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0014:
+	Mean val_loss: 0.01592201
+	Std val_loss: +/- 0.00060475
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.01453129317743269, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0008:
+	Mean val_loss: 0.01606247
+	Std val_loss: +/- 0.00046793
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.03964886305018652, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0152:
+	Mean val_loss: 0.01585692
+	Std val_loss: +/- 0.00067558
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.030178768757091082, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0177:
+	Mean val_loss: 0.01597803
+	Std val_loss: +/- 0.00055830
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 11, 'lr': 0.03384793084931738, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0250:
+	Mean val_loss: 0.01611288
+	Std val_loss: +/- 0.00042977
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.06906861347036468, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0054:
+	Mean val_loss: 0.01591280
+	Std val_loss: +/- 0.00062985
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.007358058711559768, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0015:
+	Mean val_loss: 0.01596783
+	Std val_loss: +/- 0.00058431
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.05704251931830293, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0104:
+	Mean val_loss: 0.01581060
+	Std val_loss: +/- 0.00074785
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 10, 'lr': 0.027567445342449117, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0268:
+	Mean val_loss: 0.01591981
+	Std val_loss: +/- 0.00064424
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 13, 'lr': 0.00828246903098755, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0045:
+	Mean val_loss: 0.01577895
+	Std val_loss: +/- 0.00078771
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.02512407935788564, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0256:
+	Mean val_loss: 0.01585986
+	Std val_loss: +/- 0.00070804
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.07964892979213052, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0120:
+	Mean val_loss: 0.01613494
+	Std val_loss: +/- 0.00044175
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 10, 'lr': 0.04502504730324185, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0199:
+	Mean val_loss: 0.01593788
+	Std val_loss: +/- 0.00064839
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.01430113474396025, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0205:
+	Mean val_loss: 0.01618785
+	Std val_loss: +/- 0.00040798
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.006315792406669426, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0290:
+	Mean val_loss: 0.01611803
+	Std val_loss: +/- 0.00047896
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 10, 'lr': 0.020213824090681037, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0278:
+	Mean val_loss: 0.01582879
+	Std val_loss: +/- 0.00076948
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.013960407115272237, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0081:
+	Mean val_loss: 0.01579685
+	Std val_loss: +/- 0.00080144
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.03468188516545172, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0162:
+	Mean val_loss: 0.01603028
+	Std val_loss: +/- 0.00056925
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 13, 'lr': 0.009196308750140528, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0286:
+	Mean val_loss: 0.01584978
+	Std val_loss: +/- 0.00075234
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 11, 'lr': 0.013619706701840657, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0028:
+	Mean val_loss: 0.01599101
+	Std val_loss: +/- 0.00061477
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.016721944783785414, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0271:
+	Mean val_loss: 0.01601184
+	Std val_loss: +/- 0.00059591
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.05864842412780541, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0275:
+	Mean val_loss: 0.01605358
+	Std val_loss: +/- 0.00055430
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 11, 'lr': 0.002458321717641159, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0292:
+	Mean val_loss: 0.01600647
+	Std val_loss: +/- 0.00060157
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.010682222911493946, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0009:
+	Mean val_loss: 0.01592372
+	Std val_loss: +/- 0.00069442
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.010277342442932573, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0198:
+	Mean val_loss: 0.01601242
+	Std val_loss: +/- 0.00062110
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 11, 'lr': 0.012916183462591185, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0149:
+	Mean val_loss: 0.01603842
+	Std val_loss: +/- 0.00060155
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 24, 'dense_layer_2': 9, 'lr': 0.00581434737371341, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0071:
+	Mean val_loss: 0.01580941
+	Std val_loss: +/- 0.00083405
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.045695791551915874, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0180:
+	Mean val_loss: 0.01616883
+	Std val_loss: +/- 0.00048119
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 24, 'dense_layer_2': 13, 'lr': 0.0011667547945716362, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0324:
+	Mean val_loss: 0.01597071
+	Std val_loss: +/- 0.00068352
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.008053201250101635, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0007:
+	Mean val_loss: 0.01605088
+	Std val_loss: +/- 0.00061779
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.003627696509537662, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0102:
+	Mean val_loss: 0.01609024
+	Std val_loss: +/- 0.00058278
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.0029797004944555967, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0188:
+	Mean val_loss: 0.01600910
+	Std val_loss: +/- 0.00067256
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.06423597973604284, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0160:
+	Mean val_loss: 0.01612419
+	Std val_loss: +/- 0.00056133
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.003936783053224942, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0301:
+	Mean val_loss: 0.01603607
+	Std val_loss: +/- 0.00064981
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 11, 'lr': 0.010105225052329685, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0082:
+	Mean val_loss: 0.01627806
+	Std val_loss: +/- 0.00041081
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.0011697013417309727, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0201:
+	Mean val_loss: 0.01623042
+	Std val_loss: +/- 0.00046512
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 18, 'dense_layer_2': 13, 'lr': 0.0010138304529386548, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0150:
+	Mean val_loss: 0.01616263
+	Std val_loss: +/- 0.00053697
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.0024792777118791422, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0025:
+	Mean val_loss: 0.01603779
+	Std val_loss: +/- 0.00066447
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.05507461185174967, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0019:
+	Mean val_loss: 0.01606842
+	Std val_loss: +/- 0.00064014
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.0014948684422968163, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0223:
+	Mean val_loss: 0.01595337
+	Std val_loss: +/- 0.00075815
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 9, 'lr': 0.011842572503478156, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0127:
+	Mean val_loss: 0.01600620
+	Std val_loss: +/- 0.00070806
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.008783907168895424, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0216:
+	Mean val_loss: 0.01602842
+	Std val_loss: +/- 0.00068947
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.0025818125045666955, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0277:
+	Mean val_loss: 0.01597979
+	Std val_loss: +/- 0.00075089
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.0013423673657073053, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0088:
+	Mean val_loss: 0.01603635
+	Std val_loss: +/- 0.00069827
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.0017434296612052914, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0055:
+	Mean val_loss: 0.01588322
+	Std val_loss: +/- 0.00085263
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.04155575622558665, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0137:
+	Mean val_loss: 0.01620563
+	Std val_loss: +/- 0.00053260
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.0701783861170917, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0138:
+	Mean val_loss: 0.01616120
+	Std val_loss: +/- 0.00058982
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.0015961134439917703, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0330:
+	Mean val_loss: 0.01616384
+	Std val_loss: +/- 0.00060726
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.07653115864541046, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0060:
+	Mean val_loss: 0.01585971
+	Std val_loss: +/- 0.00091773
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 24, 'dense_layer_2': 9, 'lr': 0.014508254070262416, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0159:
+	Mean val_loss: 0.01616413
+	Std val_loss: +/- 0.00061493
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.00672349583281083, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0047:
+	Mean val_loss: 0.01596684
+	Std val_loss: +/- 0.00082101
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 27, 'dense_layer_2': 10, 'lr': 0.023171482887858308, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0037:
+	Mean val_loss: 0.01610983
+	Std val_loss: +/- 0.00068797
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.013291852527485803, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0228:
+	Mean val_loss: 0.01619000
+	Std val_loss: +/- 0.00061707
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.008418468643183515, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0314:
+	Mean val_loss: 0.01611590
+	Std val_loss: +/- 0.00069692
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.04713373094066093, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0034:
+	Mean val_loss: 0.01610355
+	Std val_loss: +/- 0.00071235
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 27, 'dense_layer_2': 9, 'lr': 0.014517231809036133, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0001:
+	Mean val_loss: 0.01615611
+	Std val_loss: +/- 0.00065987
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.0013607174450468629, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0163:
+	Mean val_loss: 0.01630597
+	Std val_loss: +/- 0.00052071
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.0018774696705689475, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0242:
+	Mean val_loss: 0.01622954
+	Std val_loss: +/- 0.00060592
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.06472244610211508, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0191:
+	Mean val_loss: 0.01613382
+	Std val_loss: +/- 0.00070793
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.0012606513583397593, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0257:
+	Mean val_loss: 0.01617054
+	Std val_loss: +/- 0.00067227
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.004387832812079844, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0169:
+	Mean val_loss: 0.01628305
+	Std val_loss: +/- 0.00056120
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.002026525193223223, 'tuner/epochs': 200, 'tuner/initial_epoch': 0, 'tuner/bracket': 0, 'tuner/round': 0}
+
+Trial 0148:
+	Mean val_loss: 0.01610054
+	Std val_loss: +/- 0.00074597
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.009596496158057221, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0000:
+	Mean val_loss: 0.01638006
+	Std val_loss: +/- 0.00046780
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.003497444477863496, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0338:
+	Mean val_loss: 0.01622913
+	Std val_loss: +/- 0.00062513
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 9, 'lr': 0.0013992090204543886, 'tuner/epochs': 200, 'tuner/initial_epoch': 0, 'tuner/bracket': 0, 'tuner/round': 0}
+
+Trial 0340:
+	Mean val_loss: 0.01606514
+	Std val_loss: +/- 0.00079038
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.00699990138172639, 'tuner/epochs': 200, 'tuner/initial_epoch': 0, 'tuner/bracket': 0, 'tuner/round': 0}
+
+Trial 0332:
+	Mean val_loss: 0.01627375
+	Std val_loss: +/- 0.00059325
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.001202075262469187, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0011:
+	Mean val_loss: 0.01620237
+	Std val_loss: +/- 0.00066780
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.0014527180385656084, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0010:
+	Mean val_loss: 0.01612437
+	Std val_loss: +/- 0.00075549
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 21, 'dense_layer_2': 12, 'lr': 0.0025071332274895688, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0239:
+	Mean val_loss: 0.01577898
+	Std val_loss: +/- 0.00110264
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.03920143237423156, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0089:
+	Mean val_loss: 0.01613514
+	Std val_loss: +/- 0.00074962
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.009894020786161412, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0276:
+	Mean val_loss: 0.01602289
+	Std val_loss: +/- 0.00087016
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.013858703174839795, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0092:
+	Mean val_loss: 0.01615043
+	Std val_loss: +/- 0.00074528
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.043841512665664654, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0315:
+	Mean val_loss: 0.01620136
+	Std val_loss: +/- 0.00070660
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.002194515594264755, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0319:
+	Mean val_loss: 0.01612865
+	Std val_loss: +/- 0.00077950
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.011684126260235345, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0336:
+	Mean val_loss: 0.01641817
+	Std val_loss: +/- 0.00049365
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.0012505963378046333, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0321:
+	Mean val_loss: 0.01619746
+	Std val_loss: +/- 0.00071732
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.0063637193633402315, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0111:
+	Mean val_loss: 0.01611962
+	Std val_loss: +/- 0.00080986
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 9, 'lr': 0.07547858572537947, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0126:
+	Mean val_loss: 0.01603166
+	Std val_loss: +/- 0.00089832
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.07109784706913827, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0172:
+	Mean val_loss: 0.01626532
+	Std val_loss: +/- 0.00066919
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.0068201482897982816, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0046:
+	Mean val_loss: 0.01604857
+	Std val_loss: +/- 0.00089505
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 13, 'lr': 0.011418581028573094, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0210:
+	Mean val_loss: 0.01636203
+	Std val_loss: +/- 0.00058195
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.005464517608368102, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0272:
+	Mean val_loss: 0.01650376
+	Std val_loss: +/- 0.00044541
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.006529927317508998, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0331:
+	Mean val_loss: 0.01588488
+	Std val_loss: +/- 0.00107131
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.015041993987227916, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0108:
+	Mean val_loss: 0.01621861
+	Std val_loss: +/- 0.00074233
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.017113591594825957, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0279:
+	Mean val_loss: 0.01615776
+	Std val_loss: +/- 0.00081106
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.08442441188786275, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0341:
+	Mean val_loss: 0.01647002
+	Std val_loss: +/- 0.00050345
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.0011831890118090148, 'tuner/epochs': 200, 'tuner/initial_epoch': 0, 'tuner/bracket': 0, 'tuner/round': 0}
+
+Trial 0016:
+	Mean val_loss: 0.01628775
+	Std val_loss: +/- 0.00068790
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.003623815491328145, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0187:
+	Mean val_loss: 0.01636341
+	Std val_loss: +/- 0.00062950
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 24, 'dense_layer_2': 11, 'lr': 0.03956370567137552, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0056:
+	Mean val_loss: 0.01623878
+	Std val_loss: +/- 0.00076322
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.0012015957297929576, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0142:
+	Mean val_loss: 0.01616444
+	Std val_loss: +/- 0.00085110
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.003584911744295724, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0020:
+	Mean val_loss: 0.01619757
+	Std val_loss: +/- 0.00082122
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.0631126532577922, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0158:
+	Mean val_loss: 0.01597786
+	Std val_loss: +/- 0.00104591
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.018144908224752638, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0316:
+	Mean val_loss: 0.01621306
+	Std val_loss: +/- 0.00082882
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.009952818649930886, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0184:
+	Mean val_loss: 0.01641623
+	Std val_loss: +/- 0.00063402
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.00267575799033698, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0004:
+	Mean val_loss: 0.01615250
+	Std val_loss: +/- 0.00090788
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.009749332269823054, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0031:
+	Mean val_loss: 0.01623834
+	Std val_loss: +/- 0.00082552
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.003243806953412315, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0337:
+	Mean val_loss: 0.01616751
+	Std val_loss: +/- 0.00090587
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.0056645001235808784, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0059:
+	Mean val_loss: 0.01644758
+	Std val_loss: +/- 0.00063068
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.0010957237595130018, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0086:
+	Mean val_loss: 0.01598241
+	Std val_loss: +/- 0.00109692
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.021765065892749874, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0303:
+	Mean val_loss: 0.01618127
+	Std val_loss: +/- 0.00090267
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.010472536977192323, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0287:
+	Mean val_loss: 0.01632757
+	Std val_loss: +/- 0.00075845
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 21, 'dense_layer_2': 12, 'lr': 0.004135073377828112, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0288:
+	Mean val_loss: 0.01626246
+	Std val_loss: +/- 0.00082581
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.06983017262485212, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0090:
+	Mean val_loss: 0.01626692
+	Std val_loss: +/- 0.00082805
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.0012219683223014509, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0085:
+	Mean val_loss: 0.01613452
+	Std val_loss: +/- 0.00096826
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 21, 'dense_layer_2': 12, 'lr': 0.07098325702001616, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0195:
+	Mean val_loss: 0.01641864
+	Std val_loss: +/- 0.00068909
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.003474966846710524, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0178:
+	Mean val_loss: 0.01636153
+	Std val_loss: +/- 0.00075245
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.006205473688566979, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0147:
+	Mean val_loss: 0.01647345
+	Std val_loss: +/- 0.00064634
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.0012272497908151854, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0099:
+	Mean val_loss: 0.01648215
+	Std val_loss: +/- 0.00065935
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.002267564015715118, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0107:
+	Mean val_loss: 0.01639083
+	Std val_loss: +/- 0.00075576
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.004706052466815514, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0196:
+	Mean val_loss: 0.01648055
+	Std val_loss: +/- 0.00067443
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.0025851209391411375, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0114:
+	Mean val_loss: 0.01603787
+	Std val_loss: +/- 0.00113053
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.019003838058425905, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0179:
+	Mean val_loss: 0.01646234
+	Std val_loss: +/- 0.00071253
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.002818875460062022, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0212:
+	Mean val_loss: 0.01613276
+	Std val_loss: +/- 0.00104800
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 10, 'lr': 0.010176040617332672, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0295:
+	Mean val_loss: 0.01633090
+	Std val_loss: +/- 0.00085169
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 9, 'lr': 0.005648786702753175, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0002:
+	Mean val_loss: 0.01603620
+	Std val_loss: +/- 0.00115007
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 13, 'lr': 0.01715074355925934, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0309:
+	Mean val_loss: 0.01639149
+	Std val_loss: +/- 0.00080009
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 13, 'lr': 0.002752458609534336, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0299:
+	Mean val_loss: 0.01613474
+	Std val_loss: +/- 0.00106490
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.01598010883526855, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0093:
+	Mean val_loss: 0.01615220
+	Std val_loss: +/- 0.00104785
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.0727915929887585, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0084:
+	Mean val_loss: 0.01619688
+	Std val_loss: +/- 0.00101846
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.009094607513410072, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0202:
+	Mean val_loss: 0.01635830
+	Std val_loss: +/- 0.00086305
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.006447895604701137, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0165:
+	Mean val_loss: 0.01604737
+	Std val_loss: +/- 0.00117434
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.03630830306280138, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0222:
+	Mean val_loss: 0.01629749
+	Std val_loss: +/- 0.00094027
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.011436585757729791, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0304:
+	Mean val_loss: 0.01650718
+	Std val_loss: +/- 0.00073411
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.0014281301445455594, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0325:
+	Mean val_loss: 0.01643636
+	Std val_loss: +/- 0.00080970
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.0015793162425933424, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0280:
+	Mean val_loss: 0.01645198
+	Std val_loss: +/- 0.00079561
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.0431417050822969, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0062:
+	Mean val_loss: 0.01624066
+	Std val_loss: +/- 0.00100893
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.009018995105384195, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0189:
+	Mean val_loss: 0.01644532
+	Std val_loss: +/- 0.00082734
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.0016228147542912763, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0036:
+	Mean val_loss: 0.01642187
+	Std val_loss: +/- 0.00085651
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.00926543735982781, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0294:
+	Mean val_loss: 0.01648878
+	Std val_loss: +/- 0.00079061
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 10, 'lr': 0.0013140192846909258, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0200:
+	Mean val_loss: 0.01651994
+	Std val_loss: +/- 0.00077064
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.0012945018545781042, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0263:
+	Mean val_loss: 0.01613832
+	Std val_loss: +/- 0.00116842
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.011278115647537267, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0170:
+	Mean val_loss: 0.01637713
+	Std val_loss: +/- 0.00094301
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.0014825697034879094, 'tuner/epochs': 200, 'tuner/initial_epoch': 0, 'tuner/bracket': 0, 'tuner/round': 0}
+
+Trial 0018:
+	Mean val_loss: 0.01626619
+	Std val_loss: +/- 0.00105874
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.003021384939866327, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0051:
+	Mean val_loss: 0.01624203
+	Std val_loss: +/- 0.00108626
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.003484786063390684, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0236:
+	Mean val_loss: 0.01633984
+	Std val_loss: +/- 0.00100174
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.054288709406839594, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0052:
+	Mean val_loss: 0.01645194
+	Std val_loss: +/- 0.00089788
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 12, 'lr': 0.011923025957496143, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0017:
+	Mean val_loss: 0.01635692
+	Std val_loss: +/- 0.00100335
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.0011510936029076842, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0068:
+	Mean val_loss: 0.01653185
+	Std val_loss: +/- 0.00082984
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.008402218420646586, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0217:
+	Mean val_loss: 0.01688854
+	Std val_loss: +/- 0.00049298
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.001545783809235739, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0208:
+	Mean val_loss: 0.01660723
+	Std val_loss: +/- 0.00079258
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 21, 'dense_layer_2': 12, 'lr': 0.002768446987796565, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0125:
+	Mean val_loss: 0.01647730
+	Std val_loss: +/- 0.00092341
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.0026903225345699814, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0214:
+	Mean val_loss: 0.01654786
+	Std val_loss: +/- 0.00085576
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.007285160191603134, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0094:
+	Mean val_loss: 0.01647520
+	Std val_loss: +/- 0.00093549
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 9, 'lr': 0.020364776020975462, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0190:
+	Mean val_loss: 0.01622515
+	Std val_loss: +/- 0.00118915
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.009731468041505693, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0079:
+	Mean val_loss: 0.01620852
+	Std val_loss: +/- 0.00121309
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.06695608114388132, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0343:
+	Mean val_loss: 0.01643824
+	Std val_loss: +/- 0.00099463
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 27, 'dense_layer_2': 9, 'lr': 0.0042274417852433445, 'tuner/epochs': 200, 'tuner/initial_epoch': 0, 'tuner/bracket': 0, 'tuner/round': 0}
+
+Trial 0310:
+	Mean val_loss: 0.01633627
+	Std val_loss: +/- 0.00109779
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.003190483519213392, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0143:
+	Mean val_loss: 0.01591615
+	Std val_loss: +/- 0.00153664
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.02435656436123381, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0065:
+	Mean val_loss: 0.01656075
+	Std val_loss: +/- 0.00089623
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.002318365718947422, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0078:
+	Mean val_loss: 0.01666263
+	Std val_loss: +/- 0.00079665
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.002333905935392085, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0255:
+	Mean val_loss: 0.01625432
+	Std val_loss: +/- 0.00120701
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.061203407100980906, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0221:
+	Mean val_loss: 0.01653346
+	Std val_loss: +/- 0.00097283
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.0024359196179105855, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0135:
+	Mean val_loss: 0.01660235
+	Std val_loss: +/- 0.00090475
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.0013330462666120918, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0166:
+	Mean val_loss: 0.01622645
+	Std val_loss: +/- 0.00129421
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.011703487423767818, 'tuner/epochs': 200, 'tuner/initial_epoch': 0, 'tuner/bracket': 0, 'tuner/round': 0}
+
+Trial 0313:
+	Mean val_loss: 0.01623904
+	Std val_loss: +/- 0.00129242
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.007556016677344258, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0323:
+	Mean val_loss: 0.01623072
+	Std val_loss: +/- 0.00130433
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 24, 'dense_layer_2': 11, 'lr': 0.017199099695109802, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0204:
+	Mean val_loss: 0.01635506
+	Std val_loss: +/- 0.00118601
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.051118591193798295, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0261:
+	Mean val_loss: 0.01652370
+	Std val_loss: +/- 0.00102162
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.0042187339359067095, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0061:
+	Mean val_loss: 0.01644999
+	Std val_loss: +/- 0.00110031
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.04998618957680847, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0192:
+	Mean val_loss: 0.01629902
+	Std val_loss: +/- 0.00125410
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.06156805850411143, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0226:
+	Mean val_loss: 0.01651264
+	Std val_loss: +/- 0.00104439
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.004703116290931317, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0251:
+	Mean val_loss: 0.01674370
+	Std val_loss: +/- 0.00081402
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.09925419577869304, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0012:
+	Mean val_loss: 0.01653271
+	Std val_loss: +/- 0.00102798
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.06678619769811224, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0270:
+	Mean val_loss: 0.01650076
+	Std val_loss: +/- 0.00108453
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 13, 'lr': 0.0020074958222208025, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0039:
+	Mean val_loss: 0.01662762
+	Std val_loss: +/- 0.00097162
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.0013620859636047247, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0100:
+	Mean val_loss: 0.01652194
+	Std val_loss: +/- 0.00107813
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.012636986569451938, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0243:
+	Mean val_loss: 0.01641960
+	Std val_loss: +/- 0.00118807
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.00917553703397245, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0030:
+	Mean val_loss: 0.01657377
+	Std val_loss: +/- 0.00104361
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.0010805627988186072, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0259:
+	Mean val_loss: 0.01652561
+	Std val_loss: +/- 0.00110649
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 21, 'dense_layer_2': 12, 'lr': 0.00889531227382006, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0023:
+	Mean val_loss: 0.01654642
+	Std val_loss: +/- 0.00109518
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 11, 'lr': 0.001395510628578222, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0296:
+	Mean val_loss: 0.01657647
+	Std val_loss: +/- 0.00107193
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 9, 'lr': 0.0017964973262828187, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0266:
+	Mean val_loss: 0.01659558
+	Std val_loss: +/- 0.00105418
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.005965635319317611, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0026:
+	Mean val_loss: 0.01660706
+	Std val_loss: +/- 0.00104692
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 11, 'lr': 0.0013874425681542552, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0042:
+	Mean val_loss: 0.01663555
+	Std val_loss: +/- 0.00104418
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.00201508126711304, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0322:
+	Mean val_loss: 0.01649866
+	Std val_loss: +/- 0.00118443
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.009374195595247522, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0173:
+	Mean val_loss: 0.01674607
+	Std val_loss: +/- 0.00094834
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.0010128784635326427, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0117:
+	Mean val_loss: 0.01630147
+	Std val_loss: +/- 0.00142210
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.0010787422320532732, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0254:
+	Mean val_loss: 0.01650602
+	Std val_loss: +/- 0.00122466
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.011691672510331659, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0024:
+	Mean val_loss: 0.01644267
+	Std val_loss: +/- 0.00129574
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.010830332724197738, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0175:
+	Mean val_loss: 0.01645557
+	Std val_loss: +/- 0.00130217
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.0027616097885653393, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0203:
+	Mean val_loss: 0.01663903
+	Std val_loss: +/- 0.00111949
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.08453355630521281, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0144:
+	Mean val_loss: 0.01703254
+	Std val_loss: +/- 0.00072921
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.004251982974278176, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0106:
+	Mean val_loss: 0.01648134
+	Std val_loss: +/- 0.00128217
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 13, 'lr': 0.003396785425006228, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0248:
+	Mean val_loss: 0.01669123
+	Std val_loss: +/- 0.00107711
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 24, 'dense_layer_2': 11, 'lr': 0.0014741303738729525, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0285:
+	Mean val_loss: 0.01640975
+	Std val_loss: +/- 0.00138200
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.0032650301626459643, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0235:
+	Mean val_loss: 0.01668509
+	Std val_loss: +/- 0.00111093
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.004588776713267708, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0041:
+	Mean val_loss: 0.01649779
+	Std val_loss: +/- 0.00131515
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.01300398010371077, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0273:
+	Mean val_loss: 0.01660149
+	Std val_loss: +/- 0.00121232
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.006282249171411534, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0097:
+	Mean val_loss: 0.01655525
+	Std val_loss: +/- 0.00125873
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.0025018644577016577, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0244:
+	Mean val_loss: 0.01676661
+	Std val_loss: +/- 0.00104854
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.011540862153980924, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0133:
+	Mean val_loss: 0.01669887
+	Std val_loss: +/- 0.00111841
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.006071044349038083, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0112:
+	Mean val_loss: 0.01679838
+	Std val_loss: +/- 0.00102075
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.06217392027958209, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0063:
+	Mean val_loss: 0.01638522
+	Std val_loss: +/- 0.00143577
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 9, 'lr': 0.011242761992917714, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0040:
+	Mean val_loss: 0.01642227
+	Std val_loss: +/- 0.00139965
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.007393219895594406, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0139:
+	Mean val_loss: 0.01655333
+	Std val_loss: +/- 0.00127105
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 24, 'dense_layer_2': 13, 'lr': 0.002428507083812497, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0005:
+	Mean val_loss: 0.01655835
+	Std val_loss: +/- 0.00127138
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.006752863927347823, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0249:
+	Mean val_loss: 0.01636514
+	Std val_loss: +/- 0.00149566
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.00769656242538304, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0021:
+	Mean val_loss: 0.01643493
+	Std val_loss: +/- 0.00144496
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.014866048211473927, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0146:
+	Mean val_loss: 0.01693452
+	Std val_loss: +/- 0.00094650
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.0012822047097751782, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0136:
+	Mean val_loss: 0.01686345
+	Std val_loss: +/- 0.00103352
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.0017431478309981377, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0038:
+	Mean val_loss: 0.01644096
+	Std val_loss: +/- 0.00150830
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 12, 'lr': 0.012015815881560685, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0237:
+	Mean val_loss: 0.01672890
+	Std val_loss: +/- 0.00124196
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.001327333413101067, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0291:
+	Mean val_loss: 0.01647086
+	Std val_loss: +/- 0.00151298
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 9, 'lr': 0.045316308333620686, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0231:
+	Mean val_loss: 0.01690496
+	Std val_loss: +/- 0.00111899
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.005700367307339484, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0234:
+	Mean val_loss: 0.01636742
+	Std val_loss: +/- 0.00168758
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.06845608739459466, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0128:
+	Mean val_loss: 0.01656847
+	Std val_loss: +/- 0.00149845
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.0011202631862509904, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0155:
+	Mean val_loss: 0.01658178
+	Std val_loss: +/- 0.00150195
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 27, 'dense_layer_2': 12, 'lr': 0.011028041055859009, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0317:
+	Mean val_loss: 0.01687183
+	Std val_loss: +/- 0.00121411
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.05697090356037686, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0156:
+	Mean val_loss: 0.01678071
+	Std val_loss: +/- 0.00133266
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.004015468154912499, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0027:
+	Mean val_loss: 0.01670609
+	Std val_loss: +/- 0.00144282
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 24, 'dense_layer_2': 13, 'lr': 0.09699187416454207, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0069:
+	Mean val_loss: 0.01651518
+	Std val_loss: +/- 0.00163990
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.003555649369416632, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0076:
+	Mean val_loss: 0.01671414
+	Std val_loss: +/- 0.00146640
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 13, 'lr': 0.006601146406744396, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0230:
+	Mean val_loss: 0.01654881
+	Std val_loss: +/- 0.00164540
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.0028839092033162805, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0282:
+	Mean val_loss: 0.01730889
+	Std val_loss: +/- 0.00089416
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 11, 'lr': 0.00682955108726642, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0118:
+	Mean val_loss: 0.01642992
+	Std val_loss: +/- 0.00179433
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.042100234247976, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0283:
+	Mean val_loss: 0.01655038
+	Std val_loss: +/- 0.00167570
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 12, 'lr': 0.006100028712515399, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0264:
+	Mean val_loss: 0.01684643
+	Std val_loss: +/- 0.00139286
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.005205423493251473, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0035:
+	Mean val_loss: 0.01685034
+	Std val_loss: +/- 0.00139351
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.06316082000245692, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0033:
+	Mean val_loss: 0.01683067
+	Std val_loss: +/- 0.00142368
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.08623436067374464, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0219:
+	Mean val_loss: 0.01712560
+	Std val_loss: +/- 0.00115348
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.09243464236936877, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0298:
+	Mean val_loss: 0.01664362
+	Std val_loss: +/- 0.00165653
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.0019831788348775928, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0333:
+	Mean val_loss: 0.01691027
+	Std val_loss: +/- 0.00143569
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.0019749386334659723, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0032:
+	Mean val_loss: 0.01738900
+	Std val_loss: +/- 0.00099476
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.004448908237159882, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0206:
+	Mean val_loss: 0.01686349
+	Std val_loss: +/- 0.00152599
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.0067172331740877125, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0326:
+	Mean val_loss: 0.01738604
+	Std val_loss: +/- 0.00104491
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.0010252965830995944, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0240:
+	Mean val_loss: 0.01678288
+	Std val_loss: +/- 0.00170963
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.009251684050233848, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0245:
+	Mean val_loss: 0.01705975
+	Std val_loss: +/- 0.00143849
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 21, 'dense_layer_2': 12, 'lr': 0.0026283751135769092, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0312:
+	Mean val_loss: 0.01705910
+	Std val_loss: +/- 0.00145957
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.004018528921404816, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0213:
+	Mean val_loss: 0.01719254
+	Std val_loss: +/- 0.00134064
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 9, 'lr': 0.0012464433922294569, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0284:
+	Mean val_loss: 0.01677632
+	Std val_loss: +/- 0.00179676
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.005312719277854492, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0050:
+	Mean val_loss: 0.01702451
+	Std val_loss: +/- 0.00159076
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.0017850071151495693, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0207:
+	Mean val_loss: 0.01704053
+	Std val_loss: +/- 0.00160469
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.0019132531181808054, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0262:
+	Mean val_loss: 0.01699608
+	Std val_loss: +/- 0.00165200
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.0047665225881001316, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0329:
+	Mean val_loss: 0.01682612
+	Std val_loss: +/- 0.00190838
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.0016960331830446725, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0066:
+	Mean val_loss: 0.01686815
+	Std val_loss: +/- 0.00189370
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 9, 'lr': 0.001339354898986708, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0098:
+	Mean val_loss: 0.01678965
+	Std val_loss: +/- 0.00202063
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 10, 'lr': 0.011528186955807004, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0197:
+	Mean val_loss: 0.01689856
+	Std val_loss: +/- 0.00191918
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.013622225247846436, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0300:
+	Mean val_loss: 0.01668845
+	Std val_loss: +/- 0.00215480
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.011920283709567088, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0227:
+	Mean val_loss: 0.01709600
+	Std val_loss: +/- 0.00174938
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 9, 'lr': 0.001018885398410015, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0053:
+	Mean val_loss: 0.01666857
+	Std val_loss: +/- 0.00220917
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.004306536472482468, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0077:
+	Mean val_loss: 0.01714450
+	Std val_loss: +/- 0.00174588
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.001567123683813819, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0140:
+	Mean val_loss: 0.01707282
+	Std val_loss: +/- 0.00182304
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.0022102350500721613, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0113:
+	Mean val_loss: 0.01704402
+	Std val_loss: +/- 0.00188097
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.003345144104619739, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0154:
+	Mean val_loss: 0.01654898
+	Std val_loss: +/- 0.00239379
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 9, 'lr': 0.07124507269165055, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0043:
+	Mean val_loss: 0.01757819
+	Std val_loss: +/- 0.00139115
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.08330111780465996, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0342:
+	Mean val_loss: 0.01720847
+	Std val_loss: +/- 0.00176475
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 13, 'lr': 0.008212513916942193, 'tuner/epochs': 200, 'tuner/initial_epoch': 0, 'tuner/bracket': 0, 'tuner/round': 0}
+
+Trial 0181:
+	Mean val_loss: 0.01710885
+	Std val_loss: +/- 0.00188358
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 9, 'lr': 0.0010541938827101967, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0083:
+	Mean val_loss: 0.01743825
+	Std val_loss: +/- 0.00163183
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.0030290765989813666, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0224:
+	Mean val_loss: 0.01687488
+	Std val_loss: +/- 0.00219610
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 10, 'lr': 0.005195980279086541, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0274:
+	Mean val_loss: 0.01700847
+	Std val_loss: +/- 0.00225338
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 27, 'dense_layer_2': 13, 'lr': 0.006397222967790205, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0334:
+	Mean val_loss: 0.01763992
+	Std val_loss: +/- 0.00180111
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.09541808634019357, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0247:
+	Mean val_loss: 0.01727794
+	Std val_loss: +/- 0.00218738
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.0826364669841943, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0130:
+	Mean val_loss: 0.01735467
+	Std val_loss: +/- 0.00212566
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.07555256663284973, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0115:
+	Mean val_loss: 0.01714919
+	Std val_loss: +/- 0.00242353
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.001991653030624638, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0335:
+	Mean val_loss: 0.01727875
+	Std val_loss: +/- 0.00246204
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.0020253845754746595, 'tuner/epochs': 67, 'tuner/initial_epoch': 0, 'tuner/bracket': 1, 'tuner/round': 0}
+
+Trial 0110:
+	Mean val_loss: 0.01751817
+	Std val_loss: +/- 0.00233450
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.0019050092161986072, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0225:
+	Mean val_loss: 0.01681973
+	Std val_loss: +/- 0.00308097
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 9, 'lr': 0.007425639515658108, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0220:
+	Mean val_loss: 0.01798938
+	Std val_loss: +/- 0.00196845
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.09915292348733767, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0058:
+	Mean val_loss: 0.01760799
+	Std val_loss: +/- 0.00285737
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.0635106274365463, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0145:
+	Mean val_loss: 0.01759228
+	Std val_loss: +/- 0.00304500
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 15, 'dense_layer_2': 9, 'lr': 0.09910079564566131, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0232:
+	Mean val_loss: 0.01756151
+	Std val_loss: +/- 0.00312363
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 12, 'lr': 0.002043585258514261, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0119:
+	Mean val_loss: 0.01798826
+	Std val_loss: +/- 0.00281302
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 24, 'dense_layer_2': 13, 'lr': 0.0015837681631797366, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0057:
+	Mean val_loss: 0.01748912
+	Std val_loss: +/- 0.00332154
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.002421696251742364, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0095:
+	Mean val_loss: 0.01834087
+	Std val_loss: +/- 0.00265493
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.00688702391905252, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0174:
+	Mean val_loss: 0.01803317
+	Std val_loss: +/- 0.00305470
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.0027648986844846586, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0087:
+	Mean val_loss: 0.01771584
+	Std val_loss: +/- 0.00347445
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 21, 'dense_layer_2': 12, 'lr': 0.0055949076084220815, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0305:
+	Mean val_loss: 0.01840923
+	Std val_loss: +/- 0.00328609
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 27, 'dense_layer_2': 9, 'lr': 0.0010285438182890765, 'tuner/epochs': 8, 'tuner/initial_epoch': 0, 'tuner/bracket': 3, 'tuner/round': 0}
+
+Trial 0003:
+	Mean val_loss: 0.01825817
+	Std val_loss: +/- 0.00366850
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.001216554101262462, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0311:
+	Mean val_loss: 0.01758082
+	Std val_loss: +/- 0.00471345
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 21, 'dense_layer_2': 13, 'lr': 0.014107576377897073, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0064:
+	Mean val_loss: 0.01758779
+	Std val_loss: +/- 0.00516355
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.006272926608040048, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0044:
+	Mean val_loss: 0.02034207
+	Std val_loss: +/- 0.01124051
+	Hyperparameters: {'dense_layer_1': 15, 'conv_layer_1': 24, 'dense_layer_2': 12, 'lr': 0.003096964067056956, 'tuner/epochs': 3, 'tuner/initial_epoch': 0, 'tuner/bracket': 4, 'tuner/round': 0}
+
+Trial 0320:
+	Mean val_loss: 0.02231647
+	Std val_loss: +/- 0.01553512
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 27, 'dense_layer_2': 11, 'lr': 0.07435938698470362, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
+Trial 0328:
+	Mean val_loss: 0.02369488
+	Std val_loss: +/- 0.01564234
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 24, 'dense_layer_2': 10, 'lr': 0.09216686015479021, 'tuner/epochs': 23, 'tuner/initial_epoch': 0, 'tuner/bracket': 2, 'tuner/round': 0}
+
