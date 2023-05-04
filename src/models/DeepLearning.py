@@ -65,7 +65,7 @@ def build_model(hp):
     learning_rate = hp.Float("lr", min_value=1e-3, max_value=1e-1, sampling="log")
     model.compile(
         optimizer=keras.optimizers.Adam(learning_rate=learning_rate),
-        loss="mse",
+        loss="mae",
         metrics=["mae", "mse"],
     )
 
@@ -128,7 +128,7 @@ def build_model_focused(hp):
     learning_rate = hp.Float("lr", min_value=1e-2, max_value=1e-1, sampling="log", step=5)
     model.compile(
         optimizer=keras.optimizers.Adam(learning_rate=learning_rate),
-        loss="mse",
+        loss="mae",
         metrics=["mae", "mse"],
     )
 
@@ -160,50 +160,6 @@ def train(training_x, val_x, training_y, val_y, build_model_fn, iteration, rando
         directory="deep_learning",
         project_name=f"cv_search_space_{iteration}"
     )
-
-    # outer_cv = OuterCV(
-    #     cv,
-    #     keras_tuner.Hyperband,
-    #     hypermodel=build_model_fn,
-    #     objective="val_loss",
-    #     max_epochs=200,
-    #     factor=3,
-    #     seed=random_state,
-    #     hyperband_iterations=1,
-    #     max_retries_per_trial=0,
-    # #     overwrite=True,
-    #     directory="deep_learning",
-    #     project_name="cv_search_space_1",
-    # )
-
-    # tuner = keras_tuner.Hyperband(
-    #     hypermodel=build_model_fn,
-    #     objective="val_loss",
-    #     max_epochs=200,
-    #     factor=3,
-        # seed=random_state,
-    #     hyperband_iterations=1,
-    #     max_retries_per_trial=0,
-    #     executions_per_trial=1,
-    #     directory="deep_learning",
-    #     project_name="config_5",
-    # )
-
-    # Bayesian
-    # outer_cv = inner_cv(keras_tuner.BayesianOptimization)(
-    #     build_model_fn,
-    #     cv,
-    #     save_history=True,
-    #     save_output=False,
-    #     restore_best=True,
-
-    #     objective="val_loss",
-    #     alpha=0.0001,
-    #     beta=2.6,
-    #     seed=random_state,
-    #     directory="deep_learning",
-    #     project_name="cv_search_space_4"
-    # )
 
     outer_cv.search(training_x, val_x, epochs=200, validation_data=(training_y, val_y), callbacks=[early_stopping_cb])
     return outer_cv
