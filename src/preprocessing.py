@@ -1,4 +1,4 @@
-from sklearn.preprocessing import normalize, MinMaxScaler
+from sklearn.preprocessing import normalize, MinMaxScaler, RobustScaler
 from sklearn.impute import IterativeImputer
 from sklearn.model_selection import train_test_split
 import numpy as np
@@ -107,11 +107,12 @@ class DataLoader():
     y_test = []
     y_val = []
 
+    # See https://scikit-learn.org/stable/modules/preprocessing.html#scaling-data-with-outliers
     def __init__(self):
-        self.teff_scaler = MinMaxScaler(feature_range=(0, 1))
-        self.logg_scales = MinMaxScaler(feature_range=(0, 1))
-        self.feh_scaler = MinMaxScaler(feature_range=(0, 1))
-        self.alpha_scaler = MinMaxScaler(feature_range=(0, 1))
+        self.teff_scaler = RobustScaler(with_centering=True, with_scaling=True)
+        self.logg_scales = RobustScaler(with_centering=True, with_scaling=True)
+        self.feh_scaler = RobustScaler(with_centering=True, with_scaling=True)
+        self.alpha_scaler = RobustScaler(with_centering=True, with_scaling=True)
 
     def fit_scalers(self, data):
         self.teff_scaler.fit(data['teff'].values.reshape(-1, 1))
@@ -121,10 +122,12 @@ class DataLoader():
 
     def normalize_output(self, y):
         x = y.copy()
+        print(y)
         x[:, 0] = self.teff_scaler.transform(x[:, 0].reshape(-1, 1)).reshape(-1)
         x[:, 1] = self.logg_scales.transform(x[:, 1].reshape(-1, 1)).reshape(-1)
         x[:, 2] = self.feh_scaler.transform(x[:, 2].reshape(-1, 1)).reshape(-1)
         x[:, 3] = self.alpha_scaler.transform(x[:, 3].reshape(-1, 1)).reshape(-1)
+        print(x)
         return x
 
     def inverse_normalize_output(self, y):
