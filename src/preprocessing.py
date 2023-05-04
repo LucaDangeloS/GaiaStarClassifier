@@ -94,34 +94,6 @@ def fill_missing_data(data, strategy_fn=fill_with_median):
 
 ###  ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ###
 
-
-teff_scaler = MinMaxScaler(feature_range=(0, 1))
-logg_scales = MinMaxScaler(feature_range=(0, 1))
-feh_scaler = MinMaxScaler(feature_range=(0, 1))
-alpha_scaler = MinMaxScaler(feature_range=(0, 1))
-
-def fit_scalers(data):
-	teff_scaler.fit(data['teff'].values.reshape(-1, 1))
-	logg_scales.fit(data['logg'].values.reshape(-1, 1))
-	feh_scaler.fit(data['fe_h'].values.reshape(-1, 1))
-	alpha_scaler.fit(data['alpha_fe'].values.reshape(-1, 1))
-
-def normalize_output(y):
-	x = y.copy()
-	x[:, 0] = teff_scaler.transform(x[:, 0].reshape(-1, 1)).reshape(-1)
-	x[:, 1] = logg_scales.transform(x[:, 1].reshape(-1, 1)).reshape(-1)
-	x[:, 2] = feh_scaler.transform(x[:, 2].reshape(-1, 1)).reshape(-1)
-	x[:, 3] = alpha_scaler.transform(x[:, 3].reshape(-1, 1)).reshape(-1)
-	return x
-
-def inverse_normalize_output(y):
-	x = y.copy()
-	x[:, 0] = teff_scaler.inverse_transform(x[:, 0].reshape(-1, 1)).reshape(-1)
-	x[:, 1] = logg_scales.inverse_transform(x[:, 1].reshape(-1, 1)).reshape(-1)
-	x[:, 2] = feh_scaler.inverse_transform(x[:, 2].reshape(-1, 1)).reshape(-1)
-	x[:, 3] = alpha_scaler.inverse_transform(x[:, 3].reshape(-1, 1)).reshape(-1)
-	return x
-
 class DataLoader():
     target_cols = target_cols
     x = np.array([])
@@ -135,11 +107,39 @@ class DataLoader():
     y_test = []
     y_val = []
 
+    def __init__(self):
+        self.teff_scaler = MinMaxScaler(feature_range=(0, 1))
+        self.logg_scales = MinMaxScaler(feature_range=(0, 1))
+        self.feh_scaler = MinMaxScaler(feature_range=(0, 1))
+        self.alpha_scaler = MinMaxScaler(feature_range=(0, 1))
+
+    def fit_scalers(self, data):
+        self.teff_scaler.fit(data['teff'].values.reshape(-1, 1))
+        self.logg_scales.fit(data['logg'].values.reshape(-1, 1))
+        self.feh_scaler.fit(data['fe_h'].values.reshape(-1, 1))
+        self.alpha_scaler.fit(data['alpha_fe'].values.reshape(-1, 1))
+
+    def normalize_output(self, y):
+        x = y.copy()
+        x[:, 0] = self.teff_scaler.transform(x[:, 0].reshape(-1, 1)).reshape(-1)
+        x[:, 1] = self.logg_scales.transform(x[:, 1].reshape(-1, 1)).reshape(-1)
+        x[:, 2] = self.feh_scaler.transform(x[:, 2].reshape(-1, 1)).reshape(-1)
+        x[:, 3] = self.alpha_scaler.transform(x[:, 3].reshape(-1, 1)).reshape(-1)
+        return x
+
+    def inverse_normalize_output(self, y):
+        x = y.copy()
+        x[:, 0] = self.teff_scaler.inverse_transform(x[:, 0].reshape(-1, 1)).reshape(-1)
+        x[:, 1] = self.logg_scales.inverse_transform(x[:, 1].reshape(-1, 1)).reshape(-1)
+        x[:, 2] = self.feh_scaler.inverse_transform(x[:, 2].reshape(-1, 1)).reshape(-1)
+        x[:, 3] = self.alpha_scaler.inverse_transform(x[:, 3].reshape(-1, 1)).reshape(-1)
+        return x
+
     def load_data(self, data: pd.DataFrame):
-        fit_scalers(data[self.target_cols])
+        self.fit_scalers(data[self.target_cols])
         self.x = stack_flux_measures_w_errors(data)
         self.y = data[target_cols].values
-        self.y = normalize_output(self.y)
+        self.y = self.normalize_output(self.y)
 
     def train_test_split(self, test_size=0.2, random_state=None):
         self.x_train, self.x_test, self.y_train, self.y_test = train_test_split(self.x, self.y, test_size=test_size, random_state=random_state)
