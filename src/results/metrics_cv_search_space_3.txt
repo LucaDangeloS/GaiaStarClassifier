@@ -1,0 +1,74 @@
+Hyperparameters search space:
+	dense_layer_1: {'min': 12, 'max': 24, 'step': 3, 'sampling': 'linear'}
+	conv_layer_1: {'min': 15, 'max': 27, 'step': 3, 'sampling': 'linear'}
+	dense_layer_2: {'min': 9, 'max': 13, 'step': 1, 'sampling': 'linear'}
+	lr: {'min': 0.001, 'max': 0.1, 'step': None, 'sampling': 'log'}
+Cross validation folds: 8
+Early stopping patience: 3
+Early stopping start epoch: 1
+Early stopping delta: 0.0005
+Training Time: 4h
+No input data normalization
+Filled missing data with median
+Tuner: Bayesian Optimization (alpha=0.0001, beta=2.6)
+
+Best model config:
+	Trial id: 02
+	Mean val_loss: 0.01555038
+	Std val_loss: +/- 0.00039727
+	dense_layer_1: 18
+	conv_layer_1: 18
+	dense_layer_2: 13
+	lr: 0.01715074355925934
+
+
+Trial 02:
+	Mean val_loss: 0.01555038
+	Std val_loss: +/- 0.00039727
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 13, 'lr': 0.01715074355925934}
+
+Trial 06:
+	Mean val_loss: 0.01543670
+	Std val_loss: +/- 0.00058305
+	Hyperparameters: {'dense_layer_1': 12, 'conv_layer_1': 15, 'dense_layer_2': 12, 'lr': 0.023360487671257025}
+
+Trial 09:
+	Mean val_loss: 0.01577756
+	Std val_loss: +/- 0.00063905
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 10, 'lr': 0.010277342442932573}
+
+Trial 07:
+	Mean val_loss: 0.01598861
+	Std val_loss: +/- 0.00054813
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 9, 'lr': 0.003627696509537662}
+
+Trial 03:
+	Mean val_loss: 0.01601544
+	Std val_loss: +/- 0.00073532
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 15, 'dense_layer_2': 13, 'lr': 0.001216554101262462}
+
+Trial 00:
+	Mean val_loss: 0.01596443
+	Std val_loss: +/- 0.00083677
+	Hyperparameters: {'dense_layer_1': 21, 'conv_layer_1': 15, 'dense_layer_2': 11, 'lr': 0.003497444477863496}
+
+Trial 04:
+	Mean val_loss: 0.01619459
+	Std val_loss: +/- 0.00061221
+	Hyperparameters: {'dense_layer_1': 18, 'conv_layer_1': 18, 'dense_layer_2': 10, 'lr': 0.009749332269823054}
+
+Trial 05:
+	Mean val_loss: 0.01616595
+	Std val_loss: +/- 0.00078539
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 11, 'lr': 0.006752863927347823}
+
+Trial 08:
+	Mean val_loss: 0.01615567
+	Std val_loss: +/- 0.00082577
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 21, 'dense_layer_2': 10, 'lr': 0.03964886305018652}
+
+Trial 01:
+	Mean val_loss: 0.01660807
+	Std val_loss: +/- 0.00096098
+	Hyperparameters: {'dense_layer_1': 24, 'conv_layer_1': 18, 'dense_layer_2': 11, 'lr': 0.0013607174450468629}
+
