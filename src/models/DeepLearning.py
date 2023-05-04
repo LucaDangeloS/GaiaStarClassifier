@@ -135,6 +135,9 @@ def build_model_focused(hp):
     return model
 
 
+def build_simplistic_model(hp):
+    pass
+
 def train(training_x, val_x, training_y, val_y, build_model_fn, iteration, random_state=None):
     cv = KFold(n_splits=8, random_state=random_state, shuffle=True)
     early_stopping_cb = tf.keras.callbacks.EarlyStopping(monitor='val_loss', 
